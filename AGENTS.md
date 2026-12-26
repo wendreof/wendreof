@@ -1,0 +1,27 @@
+# AGENTS.md
+
+GitHub profile repo: `README.md` renders at github.com/wendreof. Everything tracked here is public.
+
+## Non-negotiables
+
+- No email address (or `mailto:`) ever enters a tracked file — history was purged of all address variants; contact goes through `linkedin.com/in/wendreof` only.
+- Never add a `push` trigger to `waka.yml` — it commits to master, which retriggers itself in an infinite loop (the daily `17 3 * * *` cron is the intended schedule).
+- Never force-push `master` (the one exception — a history rewrite — already happened).
+
+## README rendering (GitHub sanitizer)
+
+- `<style>`/`<script>` are stripped. Panels live in code blocks, tables, or SVG images under `images/`. Inline `style="color:…"` survives and is the only styling lever — accents only.
+- Palette: bg `#0B0D14`, panel `#1A2035`, cyan `#00F0FF`, magenta `#FF2D95`, acid `#D7FF00`, text `#E8ECF4`, muted `#8A90B0`.
+- Badge URL encoding: `C#` → `C%23`, `+` → `%2B`, spaces → `%20`. Services that are globally down stay out: `github-profile-trophy.vercel.app`, `github-readme-activity-graph.vercel.app` (402).
+- GitHub's markdown-preview API rejects POSTs (WAF 403) — verify rendering by serving the repo over HTTP and screenshotting; `file://` is blocked in Playwright.
+
+## Layout
+
+- `master` — the profile. `output` — `github-snake.svg` / `github-snake-dark.svg`, written only by `snake.yml`; read-only for agents.
+- `.github/workflows/waka.yml` — daily stats commit. Secrets: `WAKATIME_API_KEY` (WakaTime **OAuth** token; account API keys get 403) and `GH_TOKEN` (classic PAT with `repo`+`user`; the default Actions token fails `GET /user`). Its `-blue` badge color is hardcoded upstream — theming requires a post-step.
+- `.github/workflows/snake.yml` — daily `37 3 * * *` + on push; publishes to `output`.
+
+## Verifying
+
+- `gh` is authenticated as `wendreof`; debug failed runs with `gh run view <id> --log-failed`.
+- Actions bot commits race local pushes — after a rejected push, rebase onto `origin/master` and retry.
