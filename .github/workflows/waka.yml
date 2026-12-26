@@ -1,0 +1,43 @@
+name: WakaTime stats
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+
+permissions:
+  contents: write
+
+jobs:
+  update-waka:
+    runs-on: ubuntu-latest
+    env:
+      HAS_WAKA_KEY: ${{ secrets.WAKATIME_API_KEY != '' }}
+    steps:
+      - name: Checkout
+        if: env.HAS_WAKA_KEY == 'true'
+        uses: actions/checkout@v4
+
+      - name: Update README section
+        if: env.HAS_WAKA_KEY == 'true'
+        uses: anmol098/waka-readme-stats@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          COMMIT_NAME: github-actions[bot]
+          COMMIT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          COMMIT_MSG: "chore: update WakaTime stats"
+          SHOW_COMMIT_INFO: "false"
+          SHOW_LINES_OF_CODE: "false"
+          SHOW_STATUS: "false"
+          SHOW_PROFILE_VIEW: "false"
+          SHOW_LANGUAGES: "true"
+          SHOW_EDITOR: "false"
+          SHOW_OS: "false"
+          HIDE_TITLE: "false"
+          CHART_COLOR: "00f0ff"
+
+      - name: Skip notice
+        if: env.HAS_WAKA_KEY != 'true'
+        run: echo "WAKATIME_API_KEY secret not set — skipping WakaTime section update."
