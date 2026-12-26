@@ -100,7 +100,40 @@ wendreo@webmotors:~/production$ _
 **⏱ WakaTime**
 
 <!--START_SECTION:waka-->
-> 📊 no data yet — install the WakaTime plugin in your editor to fill this section.
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C884%20hrs%2012%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2024%20mins-blue?style=flat)
+
+**🐱 My GitHub Data** 
+
+> 📦 457.7 kB Used in GitHub's Storage 
+ > 
+> 🏆 693 Contributions in the Year 2026
+ > 
+> 💼 Opted to Hire
+ > 
+> 📜 70 Public Repositories 
+ > 
+> 🔑 46 Private Repositories 
+ > 
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+No Activity Tracked This Week
+
+💻 Operating System: 
+No Activity Tracked This Week
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
+
+ Last Updated on 26/12/2026 04:35:56 UTC
 <!--END_SECTION:waka-->
 
 **🐍 Contribution snake**
