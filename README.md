@@ -11,7 +11,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0B0D14?style=flat-square&labelColor=00F0FF&logo=linkedin&logoColor=00F0FF)](https://www.linkedin.com/in/wendreof/)
 [![Medium](https://img.shields.io/badge/Medium-Read%20my%20articles-0B0D14?style=flat-square&labelColor=FF2D95&logo=medium&logoColor=FF2D95)](https://medium.com/@wendreof)
 [![VS Code Theme](https://img.shields.io/badge/VS%20Code-Ufo%20Theme-0B0D14?style=flat-square&labelColor=7C5CFC&logo=visualstudiocode&logoColor=7C5CFC)](https://marketplace.visualstudio.com/items?itemName=wendreof.ufo)
-[![Email](https://img.shields.io/badge/EMAIL-wendreo%40outlook.com-0B0D14?style=flat-square&labelColor=FF2D95)](mailto:wendreo@outlook.com)
 
 </div>
 
@@ -177,6 +176,6 @@ No AI Coding Activity Tracked This Week
 
 <br/>
 
-<sub><span style="color:#00f0ff">▮ SYSTEM ONLINE</span> · built by Wendreo Fernandes · Campinas, BR · <a href="mailto:wendreo@outlook.com">wendreo@outlook.com</a></sub>
+<sub><span style="color:#00f0ff">▮ SYSTEM ONLINE</span> · built by Wendreo Fernandes · Campinas, BR · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a></sub>
 
 </div>
