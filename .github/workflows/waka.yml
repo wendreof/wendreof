@@ -15,29 +15,35 @@ jobs:
     runs-on: ubuntu-latest
     env:
       HAS_WAKA_KEY: ${{ secrets.WAKATIME_API_KEY != '' }}
+      HAS_GH_TOKEN: ${{ secrets.GH_TOKEN != '' }}
     steps:
       - name: Checkout
-        if: env.HAS_WAKA_KEY == 'true'
+        if: env.HAS_WAKA_KEY == 'true' && env.HAS_GH_TOKEN == 'true'
         uses: actions/checkout@v4
 
       - name: Update README section
-        if: env.HAS_WAKA_KEY == 'true'
+        if: env.HAS_WAKA_KEY == 'true' && env.HAS_GH_TOKEN == 'true'
         uses: anmol098/waka-readme-stats@master
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          COMMIT_NAME: github-actions[bot]
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          PUSH_TOKEN: ${{ secrets.GH_TOKEN }}
+          COMMIT_USERNAME: github-actions[bot]
           COMMIT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
-          COMMIT_MSG: "chore: update WakaTime stats"
-          SHOW_COMMIT_INFO: "false"
-          SHOW_LINES_OF_CODE: "false"
-          SHOW_STATUS: "false"
-          SHOW_PROFILE_VIEW: "false"
-          SHOW_LANGUAGES: "true"
-          SHOW_EDITOR: "false"
-          SHOW_OS: "false"
-          HIDE_TITLE: "false"
-          CHART_COLOR: "00f0ff"
+          COMMIT_MESSAGE: "chore: update WakaTime stats"
+          SHOW_LANGUAGE: "true"
+          SHOW_PROJECTS: "false"
+          SHOW_EDITORS: "false"
+          SHOW_TIMEZONE: "false"
+          SHOW_COMMIT: "false"
+          SHOW_LANGUAGE_PER_REPO: "false"
+          SHOW_LOC_CHART: "false"
+          SHOW_DAYS_OF_WEEK: "false"
+          SHOW_PROFILE_VIEWS: "false"
+          BAR_COLOR: "#00f0ff"
+          TEXT_PRIMARY_COLOR: "#e8ecf4"
+          TEXT_SECONDARY_COLOR: "#8a90b0"
 
       - name: Skip notice
-        if: env.HAS_WAKA_KEY != 'true'
-        run: echo "WAKATIME_API_KEY secret not set — skipping WakaTime section update."
+        if: env.HAS_WAKA_KEY != 'true' || env.HAS_GH_TOKEN != 'true'
+        run: echo "Missing WAKATIME_API_KEY or GH_TOKEN secret — skipping WakaTime section update."
