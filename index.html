@@ -32,21 +32,28 @@
     <div class="bar">
       <a class="brand" href="#top"><img class="avatar" src="https://1.gravatar.com/avatar/4f6888d3cd05599256cc49971155652df375925e43f5384d0866bad0d4998668?size=256" alt="" width="40" height="40" />WENDREO_</a>
       <nav class="site-map" aria-labelledby="site-map-title">
-        <p class="site-map-title" id="site-map-title" data-i18n="siteMapTitle">On this page</p>
-        <a href="#top" data-i18n="navOverview">Overview</a>
-        <a href="#experience" data-i18n="navExperience">Experience</a>
-        <a href="#career" data-i18n="navCareer">Career Path</a>
-        <a href="#stack" data-i18n="navStack">Stack</a>
-        <a href="#projects" data-i18n="navProjects">Projects</a>
-        <a href="#education" data-i18n="navEducation">Education</a>
-        <a href="#activity" data-i18n="navActivity">Activity</a>
-        <a href="#credentials" data-i18n="navCred">Credentials</a>
+        <button class="site-map-toggle" type="button" popovertarget="site-map-links" popovertargetaction="toggle" aria-controls="site-map-links">
+          <span data-i18n="siteMapMenu">Menu</span>
+        </button>
+        <div class="site-map-links" id="site-map-links">
+          <p class="site-map-title" id="site-map-title" data-i18n="siteMapTitle">On this page</p>
+          <a href="#top" data-i18n="navOverview">Overview</a>
+          <a href="#experience" data-i18n="navExperience">Experience</a>
+          <a href="#career" data-i18n="navCareer">Career Path</a>
+          <a href="#stack" data-i18n="navStack">Stack</a>
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#education" data-i18n="navEducation">Education</a>
+          <a href="#activity" data-i18n="navActivity">Activity</a>
+          <a href="#credentials" data-i18n="navCred">Credentials</a>
+        </div>
       </nav>
       <div class="lang-toggle" role="group" aria-label="Language / Idioma">
         <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN-US</button>
         <button type="button" class="lang-btn" data-set-lang="pt" aria-pressed="false">PT-BR</button>
       </div>
-      <a class="btn" href="https://github.com/wendreof/resume_and_related/blob/main/curriculo.pdf" data-i18n="pdfBtn">Résumé (PDF)</a>
+      <a class="btn" href="https://github.com/wendreof/resume_and_related/blob/main/curriculo.pdf" aria-label="Résumé (PDF)" data-i18n-aria-label="pdfBtn">
+        <span class="pdf-full" data-i18n="pdfBtn">Résumé (PDF)</span><span class="pdf-short" aria-hidden="true">PDF</span>
+      </a>
     </div>
   </header>
 
@@ -345,7 +352,7 @@
   <script>
     var dict = {
       en: {
-        siteMapTitle: "On this page", navOverview: "Overview", navExperience: "Experience", navCareer: "Career Path",
+        siteMapTitle: "On this page", siteMapMenu: "Menu", navOverview: "Overview", navExperience: "Experience", navCareer: "Career Path",
         navStack: "Stack", navProjects: "Projects", navEducation: "Education", navActivity: "Activity",
         techHighlights: "Featured technologies",
         pdfBtn: "Résumé (PDF)",
@@ -401,7 +408,7 @@
         metaDesc: "Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil."
       },
       pt: {
-        siteMapTitle: "Nesta página", navOverview: "Visão geral", navExperience: "Experiência", navCareer: "Trajetória",
+        siteMapTitle: "Nesta página", siteMapMenu: "Menu", navOverview: "Visão geral", navExperience: "Experiência", navCareer: "Trajetória",
         navStack: "Tecnologias", navProjects: "Projetos", navEducation: "Formação", navActivity: "Atividade",
         techHighlights: "Tecnologias em destaque",
         pdfBtn: "Currículo (PDF)",
@@ -474,6 +481,10 @@
         var k = el.getAttribute("data-i18n-alt");
         if (d[k]) el.alt = d[k];
       });
+      document.querySelectorAll("[data-i18n-aria-label]").forEach(function (el) {
+        var k = el.getAttribute("data-i18n-aria-label");
+        if (d[k]) el.setAttribute("aria-label", d[k]);
+      });
       document.querySelectorAll("[data-i18n-src]").forEach(function (el) {
         var k = el.getAttribute("data-i18n-src");
         if (d[k]) el.setAttribute("src", d[k]);
@@ -495,8 +506,28 @@
     try { saved = localStorage.getItem("lang"); } catch (e) {}
     setLang(saved === "pt" ? "pt" : "en");
 
+    var siteMap = document.querySelector(".site-map");
+    var siteMapLinks = document.querySelector("#site-map-links");
+    var siteMapBreakpoint = window.matchMedia("(min-width: 1400px)");
+    function updateSiteMapLayout() {
+      if (siteMapBreakpoint.matches || !("popover" in HTMLElement.prototype)) {
+        siteMapLinks.removeAttribute("popover");
+        siteMap.classList.remove("is-collapsed");
+        return;
+      }
+      siteMapLinks.setAttribute("popover", "auto");
+      siteMap.classList.add("is-collapsed");
+    }
+    updateSiteMapLayout();
+    siteMapBreakpoint.addEventListener("change", updateSiteMapLayout);
+
     // Highlight the section crossing the center of the viewport.
     var navLinks = document.querySelectorAll("nav a[href^='#']");
+    navLinks.forEach(function (link) {
+      link.addEventListener("click", function () {
+        if ("popover" in HTMLElement.prototype && siteMapLinks.matches(":popover-open")) siteMapLinks.hidePopover();
+      });
+    });
     var sections = Array.prototype.map.call(navLinks, function (link) {
       return document.querySelector(link.getAttribute("href"));
     }).filter(Boolean);

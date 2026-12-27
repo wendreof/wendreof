@@ -28,6 +28,15 @@ nav a { color: var(--muted); text-decoration: none; }
 nav a { display: inline-flex; align-items: center; min-block-size: 44px; }
 nav a:hover { color: var(--text); }
 nav a[aria-current="location"] { color: var(--pink); font-weight: 700; }
+.site-map-toggle { display: none; align-items: center; min-block-size: 44px; padding: 0.5rem 0.75rem; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-family: var(--mono); font-size: 0.72rem; letter-spacing: 1px; text-transform: uppercase; cursor: pointer; }
+.site-map-toggle:hover { border-color: var(--pink); color: var(--pink); }
+.site-map-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.6rem; }
+.site-map.is-collapsed .site-map-toggle { display: inline-flex; }
+.site-map.is-collapsed .site-map-links { position: fixed; inset: auto; inset-block-start: 4.5rem; inset-inline-end: 1rem; inline-size: min(24rem, calc(100dvw - 2rem)); max-block-size: calc(100dvh - 6rem); display: flex; flex-direction: column; flex-wrap: nowrap; gap: 0.2rem; overflow: auto; overscroll-behavior: contain; margin: 0; padding: 0.8rem; border: 1px solid var(--line); border-radius: var(--radius-panel); background: rgb(10 10 12 / 0.97); }
+.site-map.is-collapsed .site-map-links:not(:popover-open) { display: none; }
+.site-map.is-collapsed .site-map-title { display: block; margin: 0 0 0.35rem 0.5rem; color: var(--muted); font-family: var(--mono); font-size: 0.68rem; letter-spacing: 1px; }
+.site-map.is-collapsed .site-map-links a { min-block-size: 44px; padding-inline: 0.6rem; }
+.pdf-short { display: none; }
 .btn { display: inline-block; font-family: var(--sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; color: var(--text); background: transparent; border: 1px solid var(--pink); padding: 0.65rem 1.4rem; cursor: pointer; }
 .btn.solid { background: var(--pink); color: #000; }
 .btn:hover { background: var(--pink); color: #000; }
@@ -159,16 +168,24 @@ table.edu td.year { font-family: var(--mono); color: var(--muted); white-space: 
 .certificate-grid { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
 .certificate-card > img { inline-size: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: calc(var(--radius-panel) - 4px); margin-block-end: 1rem; }
 @media (max-width: 720px) { .award-feature { grid-template-columns: 1fr; text-align: center; } .award-desc { margin-inline: auto; } .award-chips { justify-content: center; } }
-@media (max-width: 1399px) {
-  .bar nav.site-map { order: 3; inline-size: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0.25rem 1.1rem; scrollbar-width: thin; }
-  .bar nav.site-map a { flex: none; }
-}
 @media (max-width: 720px) {
-  .bar { gap: 0.25rem 0.8rem; padding-block: 0.55rem; }
-  .brand { font-size: 1.1rem; }
-  .lang-toggle { margin-inline-start: auto; }
-  .bar > .btn { min-block-size: 44px; display: inline-flex; align-items: center; }
+  .bar { gap: 0.25rem 0.45rem; padding-block: 0.55rem; }
+  .brand { gap: 0.4rem; font-size: 1rem; letter-spacing: 1px; }
+  .avatar { inline-size: 32px; block-size: 32px; }
+  .lang-toggle { margin-inline-start: 0; }
+  .lang-btn { padding: 0.4rem 0.45rem; font-size: 0.7rem; letter-spacing: 0.5px; }
+  .bar > .btn { min-block-size: 40px; display: inline-flex; align-items: center; padding: 0.5rem 0.65rem; }
   table.edu { min-inline-size: 560px; }
+}
+@media (max-width: 420px) {
+  .bar { gap: 0.25rem 0.3rem; }
+  .brand { gap: 0.3rem; font-size: 0.88rem; letter-spacing: 0.5px; }
+  .avatar { inline-size: 30px; block-size: 30px; }
+  .site-map-toggle { padding: 0.45rem 0.5rem; font-size: 0.66rem; letter-spacing: 0.5px; }
+  .lang-btn { padding: 0.35rem 0.3rem; font-size: 0.65rem; letter-spacing: 0; }
+  .bar > .btn { padding: 0.45rem 0.5rem; font-size: 0.65rem; letter-spacing: 0.5px; }
+  .pdf-full { display: none; }
+  .pdf-short { display: inline; }
 }
 @media (min-width: 1400px) {
   header.top { backdrop-filter: none; }
@@ -178,19 +195,12 @@ table.edu td.year { font-family: var(--mono); color: var(--muted); white-space: 
     inset-block-start: 50%;
     inset-inline-end: max(1rem, calc((100% - 1500px) / 2));
     z-index: 20;
-    display: flex;
-    flex-direction: column;
-    flex-wrap: nowrap;
-    align-items: stretch;
-    gap: 0.15rem;
+    display: block;
     inline-size: 9.375rem;
-    padding: 0.8rem 0.65rem;
     transform: translateY(-50%);
-    border: 1px solid var(--line);
-    border-inline-start: 2px solid var(--pink);
-    border-radius: var(--radius-panel);
-    background: rgb(10 10 12 / 0.96);
   }
+  .site-map-links { display: flex; flex-direction: column; flex-wrap: nowrap; gap: 0.15rem; inline-size: 9.375rem; padding: 0.8rem 0.65rem; border: 1px solid var(--line); border-inline-start: 2px solid var(--pink); border-radius: var(--radius-panel); background: rgb(10 10 12 / 0.96); }
+  .site-map-toggle { display: none; }
   .site-map-title {
     display: block;
     margin: 0 0 0.35rem 0.5rem;
