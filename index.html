@@ -34,7 +34,6 @@
     }
     * { box-sizing: border-box; }
     @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
     body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.55; }
     a { color: var(--pink); }
     :focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
@@ -160,11 +159,6 @@
       .bar > .btn { min-block-size: 44px; display: inline-flex; align-items: center; }
       table.edu { min-inline-size: 560px; }
     }
-    @media (prefers-reduced-motion: no-preference) {
-      .award-float { animation: floatY 3.2s ease-in-out infinite alternate; }
-      @keyframes floatY { from { transform: translateY(0); } to { transform: translateY(-8px); } }
-    }
-
     footer { margin-block-start: 4.5rem; padding-block: 2rem; border-block-start: 1px solid var(--line); text-align: center; font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
     footer .online { color: var(--pink); }
     footer a { text-decoration: none; }
@@ -334,7 +328,7 @@
       <section id="credentials" aria-labelledby="cred-h">
         <h2 id="cred-h"><span class="slash">//</span> <span data-i18n="credTitle">Credentials &amp; Awards</span></h2>
         <div class="award-feature">
-          <svg class="award-trophy award-float" viewBox="0 0 200 200" fill="none" stroke="#ff2d95" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Legacy Award trophy illustration">
+          <svg class="award-trophy" viewBox="0 0 200 200" fill="none" stroke="#ff2d95" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Legacy Award trophy illustration">
             <path d="M50 28h100v46c0 28-22 46-50 46s-50-18-50-46z" fill="#ff2d95" fill-opacity="0.12"/>
             <path d="M50 44C27 44 22 68 43 82M150 44c23 0 28 24 7 38"/>
             <polygon points="100,52 107,66 122,66 110,75 114,90 100,81 86,90 90,75 78,66 93,66" fill="#ff2d95" stroke="none"/>
