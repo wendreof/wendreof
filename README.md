@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=650&color=00F0FF&background=0B0D14&center=true&vCenter=true&width=720&height=48&lines=Building+reliable+backend+systems+with+.NET+and+AWS;9%2B+years+shipping+to+production;Cockpit+Wallet+%C2%B7+Pix+%C2%B7+Open+Finance;Always+measuring%2C+always+improving" alt="Typing: building reliable backend systems with .NET and AWS" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=650&color=00F0FF&background=0B0D14&center=true&vCenter=true&width=720&height=48&lines=Software+Engineer+%40+Webmotors;9%2B+years+shipping+to+production;Cockpit+Wallet+%C2%B7+Pix+%C2%B7+Open+Finance;Always+measuring%2C+always+improving" alt="Typing: building reliable backend systems with .NET and AWS" />
 
 <br/>
 
@@ -24,75 +24,7 @@ Software engineer with **9+ years** building products in **.NET, C# and AWS**. A
 
 ## 🛠 <span style="color:#ff2d95">//</span> STACK
 
-<table>
-<thead>
-<tr>
-<th scope="col">Category</th>
-<th scope="col">Technologies</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row"><span style="color:#00f0ff">▸ Backend</span></th>
-<td>
-<img alt=".NET" src="https://img.shields.io/badge/.NET-0B0D14?style=flat-square&labelColor=1A2035&logo=dotnet&logoColor=00F0FF" />
-<img alt="C#" src="https://img.shields.io/badge/C%23-0B0D14?style=flat-square&labelColor=1A2035&logo=csharp&logoColor=00F0FF" />
-<img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-0B0D14?style=flat-square&labelColor=1A2035" />
-<img alt="Microservices" src="https://img.shields.io/badge/Microservices-0B0D14?style=flat-square&labelColor=1A2035" />
-</td>
-</tr>
-<tr>
-<th scope="row"><span style="color:#ff2d95">▸ Cloud &amp; AI</span></th>
-<td>
-<img alt="AWS" src="https://img.shields.io/badge/AWS-0B0D14?style=flat-square&labelColor=1A2035&logo=amazonwebservices&logoColor=FF2D95" />
-<img alt="Amazon ECS" src="https://img.shields.io/badge/Amazon%20ECS-0B0D14?style=flat-square&labelColor=1A2035" />
-<img alt="CloudFormation" src="https://img.shields.io/badge/CloudFormation-0B0D14?style=flat-square&labelColor=1A2035" />
-<img alt="Amazon Bedrock" src="https://img.shields.io/badge/Amazon%20Bedrock-0B0D14?style=flat-square&labelColor=1A2035" />
-<img alt="AgentCore" src="https://img.shields.io/badge/AgentCore-0B0D14?style=flat-square&labelColor=1A2035" />
-</td>
-</tr>
-<tr>
-<th scope="row"><span style="color:#d7ff00">▸ Data</span></th>
-<td>
-<img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-0B0D14?style=flat-square&labelColor=1A2035&logo=microsoftsqlserver&logoColor=D7FF00" />
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-0B0D14?style=flat-square&labelColor=1A2035&logo=mysql&logoColor=D7FF00" />
-<img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-0B0D14?style=flat-square&labelColor=1A2035&logo=amazondynamodb&logoColor=D7FF00" />
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-0B0D14?style=flat-square&labelColor=1A2035&logo=mongodb&logoColor=D7FF00" />
-<img alt="Firebird" src="https://img.shields.io/badge/Firebird-0B0D14?style=flat-square&labelColor=1A2035" />
-<img alt="Databricks" src="https://img.shields.io/badge/Databricks-0B0D14?style=flat-square&labelColor=1A2035&logo=databricks&logoColor=D7FF00" />
-</td>
-</tr>
-<tr>
-<th scope="row"><span style="color:#00f0ff">▸ DevOps &amp; CI</span></th>
-<td>
-<img alt="Docker" src="https://img.shields.io/badge/Docker-0B0D14?style=flat-square&labelColor=1A2035&logo=docker&logoColor=00F0FF" />
-<img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-0B0D14?style=flat-square&labelColor=1A2035&logo=jenkins&logoColor=00F0FF" />
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-0B0D14?style=flat-square&labelColor=1A2035&logo=githubactions&logoColor=00F0FF" />
-<img alt="GitLab CI" src="https://img.shields.io/badge/GitLab%20CI-0B0D14?style=flat-square&labelColor=1A2035&logo=gitlab&logoColor=00F0FF" />
-</td>
-</tr>
-<tr>
-<th scope="row"><span style="color:#ff2d95">▸ Observability</span></th>
-<td>
-<img alt="Datadog" src="https://img.shields.io/badge/Datadog-0B0D14?style=flat-square&labelColor=1A2035&logo=datadog&logoColor=FF2D95" />
-<img alt="Grafana" src="https://img.shields.io/badge/Grafana-0B0D14?style=flat-square&labelColor=1A2035&logo=grafana&logoColor=FF2D95" />
-</td>
-</tr>
-<tr>
-<th scope="row"><span style="color:#d7ff00">▸ Mobile</span></th>
-<td>
-<img alt="Flutter" src="https://img.shields.io/badge/Flutter-0B0D14?style=flat-square&labelColor=1A2035&logo=flutter&logoColor=D7FF00" />
-</td>
-</tr>
-<tr>
-<th scope="row"><span style="color:#00f0ff">▸ Quality</span></th>
-<td>
-<img alt="xUnit" src="https://img.shields.io/badge/xUnit-0B0D14?style=flat-square&labelColor=1A2035" />
-<img alt="SonarQube" src="https://img.shields.io/badge/SonarQube-0B0D14?style=flat-square&labelColor=1A2035&logo=sonarqube&logoColor=00F0FF" />
-</td>
-</tr>
-</tbody>
-</table>
+<img src="images/stack.svg" alt="Stack panel. Backend: .NET, C#, TypeScript, REST APIs, Microservices. Cloud and AI: AWS, Amazon ECS, CloudFormation, Amazon Bedrock, AgentCore. Data: SQL Server, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git. Observability: Datadog, Grafana. Mobile: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Quality: xUnit, SonarQube. Concepts: Distributed Systems, Serverless Architecture, Clean Code." width="100%" />
 
 ## 📡 <span style="color:#00f0ff">//</span> MISSION LOG
 

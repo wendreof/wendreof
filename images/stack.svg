@@ -1,0 +1,145 @@
+<svg width="1200" height="560" viewBox="0 0 1200 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b0d14"/>
+      <stop offset="0.55" stop-color="#101423"/>
+      <stop offset="1" stop-color="#0d1020"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 40) rotate(55) scale(340 420)">
+      <stop stop-color="#00f0ff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowM" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1100 520) rotate(-120) scale(320 380)">
+      <stop stop-color="#ff2d95" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ff2d95" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rowScan" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00f0ff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1198" height="558" rx="16"/>
+    </clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .rowPulse { animation: rp 6s ease-in-out infinite; }
+        .r2 { animation-delay: 0.7s; } .r3 { animation-delay: 1.4s; } .r4 { animation-delay: 2.1s; }
+        .r5 { animation-delay: 2.8s; } .r6 { animation-delay: 3.5s; } .r7 { animation-delay: 4.2s; } .r8 { animation-delay: 4.9s; }
+        .scan { animation: scanMove 7s linear infinite; }
+      }
+      @keyframes rp { 0%, 100% { opacity: 1; } 50% { opacity: 0.76; } }
+      @keyframes scanMove { 0% { transform: translateY(-70px); } 100% { transform: translateY(590px); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="560" fill="url(#bg)"/>
+    <rect width="1200" height="560" fill="url(#glowC)"/>
+    <rect width="1200" height="560" fill="url(#glowM)"/>
+
+    <text x="64" y="56" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#00f0ff">STACK // TOOLS IN PRODUCTION</text>
+    <text x="1136" y="56" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#8a90b0">31 TECHNOLOGIES · 8 GROUPS</text>
+
+    <g stroke="#1a2035" stroke-width="1" opacity="0.7">
+      <path d="M64 134 H1136"/><path d="M64 188 H1136"/><path d="M64 242 H1136"/><path d="M64 296 H1136"/>
+      <path d="M64 350 H1136"/><path d="M64 404 H1136"/><path d="M64 458 H1136"/>
+    </g>
+
+    <!-- BACKEND cyan -->
+    <g class="rowPulse r1">
+      <text x="64" y="114" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ Backend</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
+        <g><rect x="300" y="92" width="68" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="334" y="114">.NET</text></g>
+        <g><rect x="380" y="92" width="68" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="414" y="114">C#</text></g>
+        <g><rect x="460" y="92" width="116" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="518" y="114">TypeScript</text></g>
+        <g><rect x="588" y="92" width="108" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="642" y="114">REST APIs</text></g>
+        <g><rect x="708" y="92" width="140" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="778" y="114">Microservices</text></g>
+      </g>
+    </g>
+
+    <!-- CLOUD & AI magenta -->
+    <g class="rowPulse r2">
+      <text x="64" y="168" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#ff2d95">▸ Cloud &amp; AI</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
+        <g><rect x="300" y="146" width="68" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="334" y="168">AWS</text></g>
+        <g><rect x="380" y="146" width="116" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="438" y="168">Amazon ECS</text></g>
+        <g><rect x="508" y="146" width="148" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="582" y="168">CloudFormation</text></g>
+        <g><rect x="668" y="146" width="148" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="742" y="168">Amazon Bedrock</text></g>
+        <g><rect x="828" y="146" width="116" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="886" y="168">AgentCore</text></g>
+      </g>
+    </g>
+
+    <!-- DATA acid -->
+    <g class="rowPulse r3">
+      <text x="64" y="222" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#d7ff00">▸ Data</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
+        <g><rect x="300" y="200" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="358" y="222">SQL Server</text></g>
+        <g><rect x="428" y="200" width="76" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="466" y="222">MySQL</text></g>
+        <g><rect x="516" y="200" width="108" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="570" y="222">DynamoDB</text></g>
+        <g><rect x="636" y="200" width="92" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="682" y="222">MongoDB</text></g>
+        <g><rect x="740" y="200" width="100" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="790" y="222">Firebird</text></g>
+        <g><rect x="852" y="200" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="910" y="222">Databricks</text></g>
+      </g>
+    </g>
+
+    <!-- DEVOPS & CI cyan -->
+    <g class="rowPulse r4">
+      <text x="64" y="276" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ DevOps &amp; CI</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
+        <g><rect x="300" y="254" width="84" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="342" y="276">Docker</text></g>
+        <g><rect x="396" y="254" width="92" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="442" y="276">Jenkins</text></g>
+        <g><rect x="500" y="254" width="148" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="574" y="276">GitHub Actions</text></g>
+        <g><rect x="660" y="254" width="100" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="710" y="276">GitLab CI</text></g>
+        <g><rect x="772" y="254" width="68" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="806" y="276">Git</text></g>
+      </g>
+    </g>
+
+    <!-- OBSERVABILITY magenta -->
+    <g class="rowPulse r5">
+      <text x="64" y="330" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#ff2d95">▸ Observability</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
+        <g><rect x="300" y="308" width="92" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="346" y="330">Datadog</text></g>
+        <g><rect x="404" y="308" width="92" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="450" y="330">Grafana</text></g>
+      </g>
+    </g>
+
+    <!-- MOBILE acid -->
+    <g class="rowPulse r6">
+      <text x="64" y="384" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#d7ff00">▸ Mobile</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
+        <g><rect x="300" y="362" width="92" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="346" y="384">Flutter</text></g>
+        <g><rect x="404" y="362" width="68" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="438" y="384">Dart</text></g>
+        <g><rect x="484" y="362" width="92" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="530" y="384">Android</text></g>
+        <g><rect x="588" y="362" width="68" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="622" y="384">iOS</text></g>
+        <g><rect x="668" y="362" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="726" y="384">Play Store</text></g>
+        <g><rect x="796" y="362" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="854" y="384">App Store</text></g>
+      </g>
+    </g>
+
+    <!-- QUALITY cyan -->
+    <g class="rowPulse r7">
+      <text x="64" y="438" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ Quality</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
+        <g><rect x="300" y="416" width="76" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="338" y="438">xUnit</text></g>
+        <g><rect x="388" y="416" width="108" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="442" y="438">SonarQube</text></g>
+      </g>
+    </g>
+
+    <!-- CONCEPTS muted dashed -->
+    <g class="rowPulse r8">
+      <text x="64" y="492" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#8a90b0">▸ Concepts</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#a8b3cf" text-anchor="middle">
+        <g><rect x="300" y="470" width="180" height="34" rx="6" fill="none" stroke="#8a90b0" stroke-opacity="0.7" stroke-dasharray="5 4"/><text x="390" y="492">Distributed Systems</text></g>
+        <g><rect x="492" y="470" width="220" height="34" rx="6" fill="none" stroke="#8a90b0" stroke-opacity="0.7" stroke-dasharray="5 4"/><text x="602" y="492">Serverless Architecture</text></g>
+        <g><rect x="724" y="470" width="116" height="34" rx="6" fill="none" stroke="#8a90b0" stroke-opacity="0.7" stroke-dasharray="5 4"/><text x="782" y="492">Clean Code</text></g>
+      </g>
+    </g>
+
+    <rect class="scan" width="1200" height="90" fill="url(#rowScan)" opacity="0.7"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="558" rx="16" stroke="#1a2035" stroke-width="2"/>
+  <path d="M1 60 V17 Q1 1 17 1 H70" stroke="#00f0ff" stroke-width="2.5" fill="none"/>
+  <path d="M1130 1 H1183 Q1199 1 1199 17 V60" stroke="#ff2d95" stroke-width="2.5" fill="none"/>
+</svg>
