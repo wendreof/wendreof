@@ -100,6 +100,17 @@ table.edu td.year { font-family: var(--mono); color: var(--muted); white-space: 
   border: 0 !important;
   white-space: nowrap !important;
 }
+.activity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 1rem; }
+.activity-card { display: flex; flex-direction: column; gap: 0.8rem; }
+.activity-card h3 { margin: 0; }
+.activity-source { margin: 0; color: var(--cyan); font-family: var(--mono); font-size: 0.78rem; letter-spacing: 2px; text-transform: uppercase; }
+.activity-metrics { display: grid; gap: 0.9rem; margin: 0; }
+.activity-metrics div { border-block-start: 1px solid var(--line); padding-block-start: 0.7rem; }
+.activity-metrics dt { color: var(--muted); font-family: var(--mono); font-size: 0.78rem; letter-spacing: 1px; text-transform: uppercase; }
+.activity-metrics dd { margin: 0.2rem 0 0; font-size: clamp(1.2rem, 1rem + 0.8vw, 1.7rem); font-weight: 800; }
+.activity-updated, .activity-note { margin: 0; color: var(--muted); font-size: 0.82rem; }
+.activity-profile-link { margin-block-start: auto; font-size: 0.85rem; font-weight: 700; text-decoration: none; }
+.activity-profile-link:hover { text-decoration: underline; }
 .cred-icon { display: block; margin-block-end: 1rem; }
 .cred-list { margin-block: 0.2rem 0; padding-inline-start: 1.1rem; color: #d4d4d8; }
 .cred-list li { margin-block-end: 0.3rem; }

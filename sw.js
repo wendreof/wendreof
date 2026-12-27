@@ -1,8 +1,9 @@
-var CACHE_NAME = "wendreof-profile-v6";
+var CACHE_NAME = "wendreof-profile-v8";
 var CORE_ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
+  "./activity-stats.json",
   "./manifest.webmanifest",
   "./images/icon.svg",
   "./images/profile-banner.svg",

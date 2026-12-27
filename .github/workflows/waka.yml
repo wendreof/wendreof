@@ -48,19 +48,22 @@ jobs:
           TEXT_PRIMARY_COLOR: "#e8ecf4"
           TEXT_SECONDARY_COLOR: "#8a90b0"
 
-      - name: Theme badges
+      - name: Theme badges and update activity snapshot
         if: env.HAS_WAKA_KEY == 'true' && env.HAS_GH_TOKEN == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
         run: |
           # The waka action pushes its own commit without advancing local HEAD,
           # so sync to origin/master before committing the badge theming.
           git fetch origin master
           git reset --hard FETCH_HEAD
           sed -i 's/-blue?style=/-0B0D14?labelColor=FF2D95\&style=/g' README.md
-          if git diff --quiet README.md; then echo "Badges already themed"; exit 0; fi
+          node scripts/update-activity-stats.mjs
+          if git diff --quiet -- README.md activity-stats.json; then echo "Activity stats are current"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "style: theme WakaTime badges"
+          git add README.md activity-stats.json
+          git commit -m "chore: update profile activity stats"
           git push origin HEAD:master
 
       - name: Skip notice

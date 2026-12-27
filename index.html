@@ -35,8 +35,9 @@
         <a href="#experience" data-i18n="navExperience">Experience</a>
         <a href="#stack" data-i18n="navStack">Stack</a>
         <a href="#projects" data-i18n="navProjects">Projects</a>
-        <a href="#credentials" data-i18n="navCred">Credentials</a>
         <a href="#education" data-i18n="navEducation">Education</a>
+        <a href="#activity" data-i18n="navActivity">Activity</a>
+        <a href="#credentials" data-i18n="navCred">Credentials</a>
       </nav>
       <div class="lang-toggle" role="group" aria-label="Language / Idioma">
         <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN-US</button>
@@ -202,6 +203,44 @@
         </div>
       </section>
 
+      <section id="activity" aria-labelledby="activity-h">
+        <h2 id="activity-h"><span class="slash">//</span> <span data-i18n="activityTitle">Activity</span></h2>
+        <div class="activity-grid">
+          <article class="card activity-card">
+            <p class="activity-source">WakaTime</p>
+            <h3 data-i18n="activityWakaTitle">Coding time</h3>
+            <dl class="activity-metrics">
+              <div>
+                <dt data-i18n="activityCodeTime">Total code time</dt>
+                <dd data-wakatime-code-time>4,886 hrs 19 mins</dd>
+              </div>
+              <div>
+                <dt data-i18n="activityAiCodeTime">AI code time</dt>
+                <dd data-wakatime-ai-time>6 hrs 28 mins</dd>
+              </div>
+            </dl>
+            <p class="activity-updated"><span data-i18n="activityUpdated">Updated</span> <time datetime="2026-12-27T10:14:27Z" data-wakatime-updated>2026-12-27 10:14 UTC</time></p>
+            <p class="activity-note" data-i18n="activityFallback">Latest saved snapshot stays visible if refresh is unavailable.</p>
+          </article>
+          <article class="card activity-card">
+            <p class="activity-source">GitHub</p>
+            <h3 data-i18n="activityGithubTitle">Public profile stats</h3>
+            <dl class="activity-metrics">
+              <div>
+                <dt data-i18n="activityPublicRepos">Public repositories</dt>
+                <dd data-github-repos>70</dd>
+              </div>
+              <div>
+                <dt data-i18n="activityFollowers">Followers</dt>
+                <dd data-github-followers>63</dd>
+              </div>
+            </dl>
+            <p class="activity-updated"><span data-i18n="activityUpdated">Updated</span> <time datetime="2026-12-27T21:10:42Z" data-github-updated>2026-12-27 21:10 UTC</time></p>
+            <a class="activity-profile-link" href="https://github.com/wendreof" data-i18n="activityGithubLink">View GitHub profile ↗</a>
+          </article>
+        </div>
+      </section>
+
       <section id="credentials" aria-labelledby="cred-h">
         <h2 id="cred-h"><span class="slash">//</span> <span data-i18n="credTitle">Credentials &amp; Awards</span></h2>
         <div class="award-feature">
@@ -288,7 +327,7 @@
   <script>
     var dict = {
       en: {
-        navExperience: "Experience", navStack: "Stack", navProjects: "Projects", navEducation: "Education",
+        navExperience: "Experience", navStack: "Stack", navProjects: "Projects", navEducation: "Education", navActivity: "Activity",
         pdfBtn: "Résumé (PDF)",
         heroTitle: 'Software Engineer<span class="dot">.</span><br />Applied AI Engineer<span class="dot">.</span>',
         heroLocation: "Greater Campinas, Brazil · Turning AI Into Reliable UX",
@@ -313,6 +352,10 @@
         proj2: "VS Code color theme.",
         proj3: "Flutter finance app for Android and iOS — Pix, Open Finance and DDA.",
         proj4: "Personal finance project in TypeScript, in active development.",
+        activityTitle: "Activity", activityWakaTitle: "Coding time", activityCodeTime: "Total code time",
+        activityAiCodeTime: "AI code time", activityUpdated: "Updated", activityFallback: "Latest saved snapshot stays visible if refresh is unavailable.",
+        activityGithubTitle: "Public profile stats", activityPublicRepos: "Public repositories", activityFollowers: "Followers",
+        activityGithubLink: "View GitHub profile ↗",
         eduTitle: "Education", eduCaption: "Education, most recent first", eduColCred: "Credential", eduColSchool: "School", eduColYear: "Year",
         edu1: "Post-grad · Database Administration", edu2: "Post-grad · Cloud Computing", edu3: "Post-grad · Mobile Applications Development", edu4: "Technologist · Systems Analysis and Development",
         moreTitle: "Recognition & Languages", awardTitle: "Legacy Award — Innovation Category", certLabel: "Certification",
@@ -338,7 +381,7 @@
         metaDesc: "Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil."
       },
       pt: {
-        navExperience: "Experiência", navStack: "Tecnologias", navProjects: "Projetos", navEducation: "Formação",
+        navExperience: "Experiência", navStack: "Tecnologias", navProjects: "Projetos", navEducation: "Formação", navActivity: "Atividade",
         pdfBtn: "Currículo (PDF)",
         heroTitle: 'Engenheiro de Software<span class="dot">.</span><br />Engenheiro de IA Aplicada<span class="dot">.</span>',
         heroLocation: "Grande Campinas, Brasil · Transformando IA em Experiências Confiáveis",
@@ -363,6 +406,10 @@
         proj2: "Tema de cores para VS Code.",
         proj3: "App financeiro em Flutter para Android e iOS — Pix, Open Finance e DDA.",
         proj4: "Projeto de finanças pessoais em TypeScript, em desenvolvimento ativo.",
+        activityTitle: "Atividade", activityWakaTitle: "Tempo de programação", activityCodeTime: "Tempo total de código",
+        activityAiCodeTime: "Tempo de código com IA", activityUpdated: "Atualizado", activityFallback: "O último resumo salvo continua visível se a atualização falhar.",
+        activityGithubTitle: "Estatísticas do perfil público", activityPublicRepos: "Repositórios públicos", activityFollowers: "Seguidores",
+        activityGithubLink: "Ver perfil no GitHub ↗",
         eduTitle: "Formação", eduCaption: "Formação, mais recente primeiro", eduColCred: "Formação", eduColSchool: "Instituição", eduColYear: "Ano",
         edu1: "Pós-graduação · Administração de Banco de Dados", edu2: "Pós-graduação · Computação em Nuvem", edu3: "Pós-graduação · Desenvolvimento de Aplicações Móveis", edu4: "Tecnólogo · Análise e Desenvolvimento de Sistemas",
         moreTitle: "Reconhecimentos e idiomas", awardTitle: "Prêmio Legado — Categoria Inovação", certLabel: "Certificação",
@@ -492,6 +539,51 @@
       revealEls.forEach(function (el) { el.classList.add("in"); });
       counters.forEach(animateCount);
     }
+
+    function readActivityStats(url) {
+      return fetch(url, { cache: "no-store" })
+        .then(function (response) {
+          if (!response.ok) throw new Error("Activity snapshot request failed: " + response.status);
+          return response.json();
+        })
+        .then(function (stats) {
+          if (!stats || !stats.wakatime || !stats.github) throw new Error("Activity snapshot is incomplete");
+          var validDuration = /^[0-9,]+(?:\s+(?:days?|hrs?|mins?|secs?))?(?:\s+[0-9,]+\s+(?:hrs?|mins?|secs?))?(?:\s+[0-9,]+\s+(?:mins?|secs?))?$/i;
+          if (!validDuration.test(stats.wakatime.codeTime) || !validDuration.test(stats.wakatime.aiCodeTime)) throw new Error("WakaTime snapshot values are invalid");
+          if (!Number.isSafeInteger(stats.github.publicRepos) || stats.github.publicRepos < 0 || !Number.isSafeInteger(stats.github.followers) || stats.github.followers < 0) {
+            throw new Error("GitHub snapshot values are invalid");
+          }
+          var wakaUpdated = new Date(stats.wakatime.updatedAt);
+          var githubUpdated = new Date(stats.github.updatedAt);
+          if (Number.isNaN(wakaUpdated.getTime()) || Number.isNaN(githubUpdated.getTime())) throw new Error("Activity snapshot timestamp is invalid");
+          return { stats: stats, wakaUpdated: wakaUpdated, githubUpdated: githubUpdated };
+        });
+    }
+
+    function applyActivityStats(snapshot) {
+      var stats = snapshot.stats;
+      document.querySelector("[data-wakatime-code-time]").textContent = stats.wakatime.codeTime;
+      document.querySelector("[data-wakatime-ai-time]").textContent = stats.wakatime.aiCodeTime;
+      document.querySelector("[data-github-repos]").textContent = String(stats.github.publicRepos);
+      document.querySelector("[data-github-followers]").textContent = String(stats.github.followers);
+
+      var wakaTime = document.querySelector("[data-wakatime-updated]");
+      wakaTime.dateTime = snapshot.wakaUpdated.toISOString();
+      wakaTime.textContent = snapshot.wakaUpdated.toISOString().slice(0, 16).replace("T", " ") + " UTC";
+      var githubTime = document.querySelector("[data-github-updated]");
+      githubTime.dateTime = snapshot.githubUpdated.toISOString();
+      githubTime.textContent = snapshot.githubUpdated.toISOString().slice(0, 16).replace("T", " ") + " UTC";
+    }
+
+    readActivityStats("https://raw.githubusercontent.com/wendreof/wendreof/master/activity-stats.json")
+      .catch(function (remoteError) {
+        console.warn("Live activity refresh failed; trying the cached snapshot.", remoteError);
+        return readActivityStats("./activity-stats.json");
+      })
+      .then(applyActivityStats)
+      .catch(function (error) {
+        console.warn("Using the embedded activity snapshot.", error);
+      });
   </script>
 </body>
 </html>
