@@ -18,6 +18,8 @@ GitHub profile repo: `README.md` renders at github.com/wendreof. Everything trac
 ## Layout
 
 - `master` — the profile. `output` — `github-snake.svg` / `github-snake-dark.svg`, written only by `snake.yml`; read-only for agents.
+- `index.html` loads page styles from `styles.css`; keep the stylesheet listed in `sw.js` core assets and bump the cache version when changing cached assets.
+- PWA files are `manifest.webmanifest`, `sw.js`, and `images/icon.svg`.
 - `.github/workflows/waka.yml` — daily stats commit. Secrets: `WAKATIME_API_KEY` (WakaTime **OAuth** token; account API keys get 403) and `GH_TOKEN` (classic PAT with `repo`+`user`; the default Actions token fails `GET /user`). Its `-blue` badge color is hardcoded upstream — theming requires a post-step.
 - `.github/workflows/snake.yml` — daily `37 3 * * *` + on push; publishes to `output`.
 
