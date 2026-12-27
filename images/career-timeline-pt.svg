@@ -1,0 +1,121 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b0d14"/>
+      <stop offset="0.55" stop-color="#101423"/>
+      <stop offset="1" stop-color="#0d1020"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 40) rotate(55) scale(320 400)">
+      <stop stop-color="#00f0ff" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowM" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1100 360) rotate(-120) scale(300 360)">
+      <stop stop-color="#ff2d95" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#ff2d95" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1198" height="418" rx="16"/>
+    </clipPath>
+    <style>
+      .blink { animation: blink 1.4s steps(1) infinite; }
+      @keyframes blink { 0%, 60% { opacity: 1; } 61%, 100% { opacity: 0.25; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#glowC)"/>
+    <rect width="1200" height="420" fill="url(#glowM)"/>
+
+    <text x="64" y="52" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#00f0ff">CARREIRA // FORMAÇÃO → PRODUÇÃO</text>
+    <text x="1136" y="52" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2" fill="#8a90b0">2016 → ATUAL</text>
+
+    <!-- STUDY LANE -->
+    <text x="64" y="212" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="3" fill="#8a90b0">FORMAÇÃO</text>
+
+    <!-- connectors to axis (axis y=230, x(year)=110+(year-2016)*90) -->
+    <g stroke="#00f0ff" stroke-width="1.5" opacity="0.55">
+      <path d="M200 136 V230"/>
+      <path d="M335 194 V230"/>
+      <path d="M695 136 V230"/>
+      <path d="M920 194 V230"/>
+    </g>
+
+    <!-- chip A: Technologist 2016-2018, center x=200 -->
+    <g>
+      <rect x="82" y="88" width="236" height="48" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.65"/>
+      <text x="200" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#00f0ff">2016–2018</text>
+      <text x="200" y="127" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#e8ecf4">Tecnólogo · UNIFEOB</text>
+    </g>
+    <!-- chip B: Mobile post-grad 2018-2019, center x=335 -->
+    <g>
+      <rect x="224" y="146" width="222" height="48" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.65"/>
+      <text x="335" y="167" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#00f0ff">2018–2019</text>
+      <text x="335" y="185" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#e8ecf4">Pós em Apps Móveis · IFSP</text>
+    </g>
+    <!-- chip C: Cloud post-grad 2022-2023, center x=695 -->
+    <g>
+      <rect x="577" y="88" width="236" height="48" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.65"/>
+      <text x="695" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#00f0ff">2022–2023</text>
+      <text x="695" y="127" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#e8ecf4">Pós em Nuvem · Senac</text>
+    </g>
+    <!-- chip D: Database post-grad 2025, center x=920 -->
+    <g>
+      <rect x="802" y="146" width="236" height="48" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.65"/>
+      <text x="920" y="167" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#00f0ff">2025</text>
+      <text x="920" y="185" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#e8ecf4">Pós em Banco de Dados · FAMEF</text>
+    </g>
+
+    <!-- AXIS -->
+    <path d="M110 230 H1092" stroke="#1a2035" stroke-width="2"/>
+    <path d="M110 230 H1092" stroke="#00f0ff" stroke-width="2" opacity="0.55"/>
+    <path d="M1092 222 L1108 230 L1092 238 Z" fill="#00f0ff" opacity="0.8"/>
+    <g fill="#00f0ff">
+      <circle cx="200" cy="230" r="4"/>
+      <circle cx="335" cy="230" r="4"/>
+      <circle cx="695" cy="230" r="4"/>
+      <circle cx="920" cy="230" r="4"/>
+      <circle cx="1100" cy="230" r="5" class="blink"/>
+    </g>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#8a90b0" text-anchor="middle">
+      <text x="110" y="254">2016</text>
+      <text x="290" y="254">2018</text>
+      <text x="470" y="254">2020</text>
+      <text x="650" y="254">2022</text>
+      <text x="830" y="254">2024</text>
+      <text x="1010" y="254">2026</text>
+    </g>
+
+    <!-- WORK LANE: main progression (month-accurate x: 110 + (year-2016)*90) -->
+    <text x="64" y="288" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="3" fill="#8a90b0">TRABALHO</text>
+    <g>
+      <rect x="193" y="262" width="194" height="42" rx="6" fill="#8a90b0" fill-opacity="0.16" stroke="#8a90b0" stroke-opacity="0.8"/>
+      <text x="290" y="281" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#a8b3cf">Perfect Flight</text>
+      <text x="290" y="298" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#8a90b0">Estágio → Analista Jr.</text>
+    </g>
+    <g>
+      <rect x="395" y="262" width="390" height="42" rx="6" fill="#ff2d95" fill-opacity="0.16" stroke="#ff2d95" stroke-opacity="0.8"/>
+      <text x="590" y="281" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#ff2d95">Credisan · Ailos — 2019–2023</text>
+      <text x="590" y="298" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#a8b3cf">Flutter · Pix · Open Finance · DDA</text>
+    </g>
+    <g>
+      <rect x="785" y="262" width="315" height="42" rx="6" fill="#00f0ff" fill-opacity="0.14" stroke="#00f0ff" stroke-opacity="0.8"/>
+      <text x="942" y="281" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#00f0ff">Webmotors — 2023→atual</text>
+      <text x="942" y="298" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#a8b3cf">Cockpit Wallet · .NET 10 · AI</text>
+    </g>
+
+    <!-- WORK LANE row 2: concurrent role overlapping Credisan -->
+    <path d="M500 304 V318" stroke="#d7ff00" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/>
+    <g>
+      <rect x="380" y="318" width="240" height="40" rx="6" fill="#d7ff00" fill-opacity="0.10" stroke="#d7ff00" stroke-opacity="0.75"/>
+      <text x="500" y="337" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#d7ff00">WM Digital Techs</text>
+      <text x="500" y="352" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#a8b3cf">Dev. Mobile Jr. · 2019–2021</text>
+    </g>
+
+    <text x="64" y="392" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#8a90b0"><tspan fill="#d7ff00">▸</tspan> WM Digital Techs em paralelo à Credisan · estudos junto ao trabalho desde 2022</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="418" rx="16" stroke="#1a2035" stroke-width="2"/>
+  <path d="M1 60 V17 Q1 1 17 1 H70" stroke="#00f0ff" stroke-width="2.5" fill="none"/>
+  <path d="M1130 1 H1183 Q1199 1 1199 17 V60" stroke="#ff2d95" stroke-width="2.5" fill="none"/>
+</svg>

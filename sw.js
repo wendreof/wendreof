@@ -1,4 +1,4 @@
-var CACHE_NAME = "wendreof-profile-v3";
+var CACHE_NAME = "wendreof-profile-v4";
 var CORE_ASSETS = [
   "./",
   "./index.html",
@@ -6,10 +6,16 @@ var CORE_ASSETS = [
   "./manifest.webmanifest",
   "./images/icon.svg",
   "./images/profile-banner.svg",
+  "./images/career-timeline.svg",
+  "./images/career-timeline-pt.svg",
+  "./images/stack.svg",
+  "./images/stack-pt.svg",
   "./images/certificates/senac-cloud-redacted.jpeg",
   "./images/certificates/famef-database-redacted.jpeg",
   "./images/certificates/ifsp-mobile-redacted.jpeg",
-  "./images/certificates/unifeob-systems-redacted.jpeg"
+  "./images/certificates/unifeob-systems-redacted.jpeg",
+  "./images/certificates/csharp-foundational.jpeg",
+  "./images/awards/legacy-award.jpeg"
 ];
 
 self.addEventListener("install", function (event) {
