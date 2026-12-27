@@ -13,24 +13,27 @@
       <stop stop-color="#ff2d95" stop-opacity="0.12"/>
       <stop offset="1" stop-color="#ff2d95" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="rowScan" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#00f0ff" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
-    </linearGradient>
     <clipPath id="frame">
       <rect x="1" y="1" width="1198" height="578" rx="16"/>
     </clipPath>
     <style>
       @media (prefers-reduced-motion: no-preference) {
-        .rowPulse { animation: rp 6s ease-in-out infinite; }
-        .r2 { animation-delay: 0.6s; } .r3 { animation-delay: 1.2s; } .r4 { animation-delay: 1.8s; }
-        .r5 { animation-delay: 2.4s; } .r6 { animation-delay: 3.0s; } .r7 { animation-delay: 3.6s; }
-        .r8 { animation-delay: 4.2s; } .r9 { animation-delay: 4.8s; }
-        .scan { animation: scanMove 7s linear infinite; }
+        .stack-heading { animation: stack-reveal 0.35s ease-out 0.05s both; }
+        .stack-row { animation: stack-reveal 0.42s ease-out var(--motion-delay, 0s) both; }
+        .r1 { --motion-delay: 0.16s; }
+        .r2 { --motion-delay: 0.29s; }
+        .r3 { --motion-delay: 0.42s; }
+        .r4 { --motion-delay: 0.55s; }
+        .r5 { --motion-delay: 0.68s; }
+        .r6 { --motion-delay: 0.81s; }
+        .r7 { --motion-delay: 0.94s; }
+        .r8 { --motion-delay: 1.07s; }
+        .r9 { --motion-delay: 1.2s; }
       }
-      @keyframes rp { 0%, 100% { opacity: 1; } 50% { opacity: 0.76; } }
-      @keyframes scanMove { 0% { transform: translateY(-70px); } 100% { transform: translateY(610px); } }
+      @keyframes stack-reveal {
+        from { opacity: 0; transform: translateY(5px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
     </style>
   </defs>
 
@@ -39,8 +42,8 @@
     <rect width="1200" height="580" fill="url(#glowC)"/>
     <rect width="1200" height="580" fill="url(#glowM)"/>
 
-    <text x="64" y="56" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#00f0ff">TECNOLOGIAS // FERRAMENTAS EM PRODUÇÃO</text>
-    <text x="1136" y="56" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#8a90b0">43 TECNOLOGIAS · 9 GRUPOS</text>
+    <text x="64" y="56" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#00f0ff" class="stack-heading">TECNOLOGIAS // FERRAMENTAS EM PRODUÇÃO</text>
+    <text x="1136" y="56" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#8a90b0" class="stack-heading">43 TECNOLOGIAS · 9 GRUPOS</text>
 
     <g stroke="#1a2035" stroke-width="1" opacity="0.7">
       <path d="M64 132 H1136"/><path d="M64 182 H1136"/><path d="M64 232 H1136"/><path d="M64 282 H1136"/>
@@ -48,7 +51,7 @@
     </g>
 
     <!-- BACKEND cyan -->
-    <g class="rowPulse r1">
+    <g class="stack-row r1">
       <text x="64" y="114" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ Back-end</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
         <g><rect x="300" y="92" width="68" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="334" y="114">.NET</text></g>
@@ -62,7 +65,7 @@
     </g>
 
     <!-- CLOUD magenta -->
-    <g class="rowPulse r2">
+    <g class="stack-row r2">
       <text x="64" y="164" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#ff2d95">▸ Nuvem</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
         <g><rect x="300" y="142" width="68" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="334" y="164">AWS</text></g>
@@ -77,7 +80,7 @@
     </g>
 
     <!-- AI cyan -->
-    <g class="rowPulse r3">
+    <g class="stack-row r3">
       <text x="64" y="214" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ Ferramentas de IA</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
         <g><rect x="300" y="192" width="148" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="374" y="214">Amazon Bedrock</text></g>
@@ -88,7 +91,7 @@
     </g>
 
     <!-- DATA acid -->
-    <g class="rowPulse r4">
+    <g class="stack-row r4">
       <text x="64" y="264" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#d7ff00">▸ Dados</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
         <g><rect x="300" y="242" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="358" y="264">SQL Server</text></g>
@@ -102,7 +105,7 @@
     </g>
 
     <!-- DEVOPS cyan -->
-    <g class="rowPulse r5">
+    <g class="stack-row r5">
       <text x="64" y="314" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ DevOps e CI</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
         <g><rect x="300" y="292" width="84" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="342" y="314">Docker</text></g>
@@ -116,7 +119,7 @@
     </g>
 
     <!-- OBSERVABILITY magenta -->
-    <g class="rowPulse r6">
+    <g class="stack-row r6">
       <text x="64" y="364" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#ff2d95">▸ Observabilidade</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
         <g><rect x="300" y="342" width="92" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="346" y="364">Datadog</text></g>
@@ -125,7 +128,7 @@
     </g>
 
     <!-- MOBILE acid -->
-    <g class="rowPulse r7">
+    <g class="stack-row r7">
       <text x="64" y="414" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#d7ff00">▸ Dispositivos móveis</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
         <g><rect x="300" y="392" width="92" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="346" y="414">Flutter</text></g>
@@ -138,7 +141,7 @@
     </g>
 
     <!-- QUALITY cyan -->
-    <g class="rowPulse r8">
+    <g class="stack-row r8">
       <text x="64" y="464" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ Qualidade</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
         <g><rect x="300" y="442" width="76" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="338" y="464">xUnit</text></g>
@@ -147,7 +150,7 @@
     </g>
 
     <!-- CONCEPTS muted dashed -->
-    <g class="rowPulse r9">
+    <g class="stack-row r9">
       <text x="64" y="514" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#8a90b0">▸ Conceitos</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#a8b3cf" text-anchor="middle">
         <g><rect x="300" y="492" width="180" height="34" rx="6" fill="none" stroke="#8a90b0" stroke-opacity="0.7" stroke-dasharray="5 4"/><text x="390" y="514">Sistemas Distribuídos</text></g>
@@ -157,7 +160,6 @@
       </g>
     </g>
 
-    <rect class="scan" width="1200" height="90" fill="url(#rowScan)" opacity="0.7"/>
   </g>
 
   <rect x="1" y="1" width="1198" height="578" rx="16" stroke="#1a2035" stroke-width="2"/>
