@@ -24,7 +24,7 @@ Software engineer with **9+ years** building products in **.NET, C# and AWS**. A
 
 ## 🛠 <span style="color:#ff2d95">//</span> STACK
 
-<img src="images/stack.svg" alt="Stack panel. Backend: .NET, C#, TypeScript, REST APIs, Microservices. Cloud and AI: AWS, Amazon ECS, CloudFormation, Amazon Bedrock, AgentCore. Data: SQL Server, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git. Observability: Datadog, Grafana. Mobile: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Quality: xUnit, SonarQube. Concepts: Distributed Systems, Serverless Architecture, Clean Code." width="100%" />
+<img src="images/stack.svg" alt="Stack panel. Backend: .NET, C#, TypeScript, ASP.NET Core, Worker Service, REST APIs, Microservices. Cloud: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. AI tools: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Data: SQL Server, PostgreSQL, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observability: Datadog, Grafana. Mobile: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Quality: xUnit, SonarQube. Concepts: Distributed Systems, Serverless Architecture, Clean Code, Infrastructure as Code." width="100%" />
 
 ## 📡 <span style="color:#00f0ff">//</span> MISSION LOG
 
