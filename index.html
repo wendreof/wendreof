@@ -122,6 +122,22 @@
     }
     @keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
 
+    /* Featured award panel */
+    .award-feature { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: clamp(1.5rem, 4vw, 3.5rem); background: linear-gradient(120deg, #160a12 0%, var(--panel) 55%); border: 1px solid rgb(255 45 149 / 0.45); border-radius: 8px; padding: clamp(1.6rem, 4vw, 2.8rem); margin-block-end: 1rem; }
+    .award-trophy { inline-size: clamp(140px, 22vw, 220px); block-size: auto; justify-self: center; }
+    .award-kicker { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 3px; text-transform: uppercase; color: var(--pink); margin-block: 0 0.6rem; }
+    .award-title { font-size: clamp(2rem, 1.5rem + 3vw, 3.4rem); font-weight: 800; text-transform: uppercase; line-height: 1.02; margin-block: 0 0.7rem; }
+    .award-meta { font-family: var(--mono); color: var(--muted); margin-block: 0 1rem; }
+    .award-desc { color: #d4d4d8; max-inline-size: 58ch; margin-block: 0 1.2rem; }
+    .award-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; font-family: var(--mono); font-size: 0.78rem; letter-spacing: 1px; text-transform: uppercase; }
+    .award-chips span { border: 1px solid var(--pink); color: var(--pink); padding: 0.35rem 0.8rem; border-radius: 999px; }
+    .award-link { font-size: 0.85rem; }
+    @media (max-width: 720px) { .award-feature { grid-template-columns: 1fr; text-align: center; } .award-desc { margin-inline: auto; } .award-chips { justify-content: center; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .award-float { animation: floatY 3.2s ease-in-out infinite alternate; }
+      @keyframes floatY { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+    }
+
     footer { margin-block-start: 4.5rem; padding-block: 2rem; border-block-start: 1px solid var(--line); text-align: center; font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
     footer .online { color: var(--pink); }
     footer a { text-decoration: none; }
@@ -287,14 +303,28 @@
 
       <section id="credentials" aria-labelledby="cred-h">
         <h2 id="cred-h"><span class="slash">//</span> <span data-i18n="credTitle">Credentials &amp; Awards</span></h2>
+        <div class="award-feature">
+          <svg class="award-trophy award-float" viewBox="0 0 200 200" fill="none" stroke="#ff2d95" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Legacy Award trophy illustration">
+            <path d="M50 28h100v46c0 28-22 46-50 46s-50-18-50-46z" fill="#ff2d95" fill-opacity="0.12"/>
+            <path d="M50 44C27 44 22 68 43 82M150 44c23 0 28 24 7 38"/>
+            <polygon points="100,52 107,66 122,66 110,75 114,90 100,81 86,90 90,75 78,66 93,66" fill="#ff2d95" stroke="none"/>
+            <path d="M100 120v22M78 142h44M68 168h64M78 142v26h44v-26"/>
+            <path d="M30 22l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM172 30l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z" fill="#00f0ff" stroke="none"/>
+          </svg>
+          <div>
+            <p class="award-kicker" data-i18n="awardKicker">Award · Innovation Category</p>
+            <h3 class="award-title" data-i18n="credTrophyTitle">Legacy Award — Innovation Category</h3>
+            <p class="award-meta">Webmotors · FY2025</p>
+            <p class="award-desc" data-i18n="awardDesc">Innovation category honoree at Webmotors in fiscal year 2025 — recognized in the company's Legacy Award program.</p>
+            <div class="award-chips">
+              <span data-i18n="awardChipInnovation">Innovation</span>
+              <span>Webmotors</span>
+              <span>FY2025</span>
+            </div>
+            <p class="tags" style="margin-block-start: 1rem;"><a class="award-link" href="https://www.linkedin.com/in/wendreof" data-i18n="awardLink">LinkedIn profile ↗</a></p>
+          </div>
+        </div>
         <div class="cards">
-          <article class="card">
-            <svg class="cred-icon" width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#ff2d95" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6h20v10a10 10 0 0 1-20 0z"/><path d="M14 10H7a5 5 0 0 0 5.5 6M34 10h7a5 5 0 0 1-5.5 6"/><path d="M24 26v6M18 38h12M21 32h6v6h-6z"/></svg>
-            <h3 data-i18n="credTrophyTitle">Legacy Award — Innovation Category</h3>
-            <p class="org">Webmotors · FY2025</p>
-            <p data-i18n="credTrophyDesc">Innovation category honoree at Webmotors.</p>
-            <p class="tags"><a href="https://www.linkedin.com/in/wendreof" data-i18n="viewCred">View credential</a></p>
-          </article>
           <article class="card">
             <svg class="cred-icon" width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#00f0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="19" r="12"/><text x="24" y="24" text-anchor="middle" font-size="12" font-weight="bold" fill="#00f0ff" stroke="none" font-family="Consolas, monospace">C#</text><path d="M19 29l-3 12 8-4 8 4-3-12"/></svg>
             <h3 data-i18n="credCsTitle">Foundational C# with Microsoft</h3>
@@ -377,6 +407,8 @@
         viewCred: "View credential", credCsTitle: "Foundational C# with Microsoft", credCsDesc: "Microsoft Learn training + freeCodeCamp certification exam.",
         credEngTitle: "English Certifications", credEng1: "English Course — Kultivi, Apr 2023", credEng2: "English Conversation — IFSP, Jun 2019",
         credDipTitle: "Diplomas", elsewhere: "Verified on",
+        awardKicker: "Award · Innovation Category", awardDesc: "Innovation category honoree at Webmotors in fiscal year 2025 — recognized in the company's Legacy Award program.",
+        awardChipInnovation: "Innovation", awardLink: "LinkedIn profile ↗",
         footer: '<span class="online">▮ SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a>',
         title: "Wendreo Fernandes — Software Engineer @ Webmotors",
         metaDesc: "Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil."
@@ -415,6 +447,8 @@
         viewCred: "Ver credencial", credCsTitle: "Foundational C# with Microsoft", credCsDesc: "Treinamento Microsoft Learn + exame de certificação freeCodeCamp.",
         credEngTitle: "Certificados de Inglês", credEng1: "Curso de Inglês — Kultivi, abr 2023", credEng2: "Conversação em Inglês — IFSP, jun 2019",
         credDipTitle: "Diplomas", elsewhere: "Verificado em",
+        awardKicker: "Prêmio · Categoria Inovação", awardDesc: "Homenageado na categoria Inovação da Webmotors no ano fiscal de 2025 — reconhecido no programa Legacy Award da empresa.",
+        awardChipInnovation: "Inovação", awardLink: "Perfil no LinkedIn ↗",
         footer: '<span class="online">▮ SISTEMA ONLINE</span> · Wendreo Fernandes · Grande Campinas, Brasil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a>',
         title: "Wendreo Fernandes — Engenheiro de Software @ Webmotors",
         metaDesc: "Engenheiro de Software @ Webmotors • Engenheiro de IA Aplicada transformando IA em experiências confiáveis. Sistemas de backend com .NET, C# e AWS. Grande Campinas, Brasil."
@@ -455,7 +489,7 @@
 
     // Scroll reveal + animated counters (transform/opacity only, reduced-motion safe)
     var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var revealEls = document.querySelectorAll("h2, .card, figure, table.edu, .about, .stats");
+    var revealEls = document.querySelectorAll("h2, .card, figure, table.edu, .about, .stats, .award-feature");
     revealEls.forEach(function (el, i) {
       el.classList.add("reveal");
       el.style.setProperty("--d", ((i % 4) * 0.08) + "s");
