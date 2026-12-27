@@ -10,6 +10,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://wendreof.github.io/wendreof/images/profile-banner.svg" />
   <link rel="icon" href="images/profile-banner.svg" type="image/svg+xml" />
+  <script>document.documentElement.classList.add("js");</script>
   <style>
     :root {
       --bg: #000000; --panel: #0a0a0c; --line: #26262b;
@@ -90,6 +91,36 @@
     .meta-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 1rem; }
     .meta-list .card p { color: var(--muted); }
 
+    /* Animated counters */
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 1rem; margin-block-start: 2.5rem; }
+    .stat { border-block-start: 2px solid var(--pink); padding-block-start: 0.8rem; }
+    .stat .num { font-size: clamp(2rem, 1.6rem + 2vw, 3rem); font-weight: 800; line-height: 1; }
+    .stat .num .plus { color: var(--pink); }
+    .stat .lbl { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-block-start: 0.4rem; }
+    .cred-icon { display: block; margin-block-end: 1rem; }
+    .cred-list { margin-block: 0.2rem 0; padding-inline-start: 1.1rem; color: #d4d4d8; }
+    .cred-list li { margin-block-end: 0.3rem; }
+    .elsewhere { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; align-items: center; margin-block-start: 1.4rem; font-family: var(--mono); font-size: 0.85rem; }
+    .elsewhere .lbl2 { color: var(--muted); letter-spacing: 2px; text-transform: uppercase; font-size: 0.75rem; }
+    .elsewhere a { text-decoration: none; font-weight: 700; }
+    .elsewhere a:hover { text-decoration: underline; }
+
+    /* Motion (opt-in only): hero entrance, scroll reveal, card shine. Transform/opacity only. */
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-main h1, .hero-main .location, .hero-main .links, .hero-side { animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .hero-main .location { animation-delay: 0.15s; }
+      .hero-main .links { animation-delay: 0.3s; }
+      .hero-side { animation-delay: 0.45s; }
+      .js .reveal { opacity: 0; transform: translateY(26px); }
+      .js .reveal.in { opacity: 1; transform: none; transition: opacity 0.7s ease var(--d, 0s), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s); }
+      .card { position: relative; overflow: hidden; }
+      .card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 30%, rgb(255 255 255 / 0.07) 50%, transparent 70%); transform: translateX(-130%); pointer-events: none; }
+      .card:hover::after { transform: translateX(130%); transition: transform 0.9s ease; }
+      .cred-icon { transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1); }
+      .card:hover .cred-icon { transform: translateY(-4px) scale(1.07); }
+    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+
     footer { margin-block-start: 4.5rem; padding-block: 2rem; border-block-start: 1px solid var(--line); text-align: center; font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
     footer .online { color: var(--pink); }
     footer a { text-decoration: none; }
@@ -104,6 +135,7 @@
         <a href="#experience" data-i18n="navExperience">Experience</a>
         <a href="#stack" data-i18n="navStack">Stack</a>
         <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#credentials" data-i18n="navCred">Credentials</a>
         <a href="#education" data-i18n="navEducation">Education</a>
       </nav>
       <div class="lang-toggle" role="group" aria-label="Language / Idioma">
@@ -141,6 +173,13 @@
         <strong>Credisan (Cooperativa Ailos)</strong>, I shipped a Flutter finance app to Google Play and the App Store
         and integrated <strong>Pix, Open Finance and DDA</strong>.
       </p>
+
+      <div class="stats" aria-label="Career highlights">
+        <div class="stat"><div class="num"><span data-count="9">9</span><span class="plus">+</span></div><div class="lbl" data-i18n="statYears">Years shipping</div></div>
+        <div class="stat"><div class="num" data-count="43">43</div><div class="lbl" data-i18n="statTechs">Technologies</div></div>
+        <div class="stat"><div class="num" data-count="4">4</div><div class="lbl" data-i18n="statEmp">Employers</div></div>
+        <div class="stat"><div class="num" data-count="1">1</div><div class="lbl" data-i18n="statAward">Innovation award</div></div>
+      </div>
 
       <section id="experience" aria-labelledby="experience-h">
         <h2 id="experience-h"><span class="slash">//</span> <span data-i18n="expTitle">Experience</span></h2>
@@ -245,22 +284,54 @@
         </table>
       </section>
 
-      <section aria-labelledby="more-h">
-        <h2 id="more-h"><span class="slash">//</span> <span data-i18n="moreTitle">Recognition &amp; Languages</span></h2>
-        <div class="meta-list">
+      <section id="credentials" aria-labelledby="cred-h">
+        <h2 id="cred-h"><span class="slash">//</span> <span data-i18n="credTitle">Credentials &amp; Awards</span></h2>
+        <div class="cards">
           <article class="card">
-            <h3 data-i18n="awardTitle">Legacy Award — Innovation Category</h3>
-            <p>Webmotors, FY2025</p>
+            <svg class="cred-icon" width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#ff2d95" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6h20v10a10 10 0 0 1-20 0z"/><path d="M14 10H7a5 5 0 0 0 5.5 6M34 10h7a5 5 0 0 1-5.5 6"/><path d="M24 26v6M18 38h12M21 32h6v6h-6z"/></svg>
+            <h3 data-i18n="credTrophyTitle">Legacy Award — Innovation Category</h3>
+            <p class="org">Webmotors · FY2025</p>
+            <p data-i18n="credTrophyDesc">Innovation category honoree at Webmotors.</p>
+            <p class="tags"><a href="https://www.linkedin.com/in/wendreof" data-i18n="viewCred">View credential</a></p>
           </article>
           <article class="card">
-            <h3>Foundational C# with Microsoft</h3>
-            <p data-i18n="certLabel">Certification</p>
+            <svg class="cred-icon" width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#00f0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="19" r="12"/><text x="24" y="24" text-anchor="middle" font-size="12" font-weight="bold" fill="#00f0ff" stroke="none" font-family="Consolas, monospace">C#</text><path d="M19 29l-3 12 8-4 8 4-3-12"/></svg>
+            <h3 data-i18n="credCsTitle">Foundational C# with Microsoft</h3>
+            <p class="org">freeCodeCamp · Mar 2024</p>
+            <p data-i18n="credCsDesc">Microsoft Learn training + freeCodeCamp certification exam.</p>
+            <p class="tags"><a href="https://www.linkedin.com/in/wendreof/details/certifications/" data-i18n="viewCred">View credential</a></p>
           </article>
           <article class="card">
-            <h3 data-i18n="langTitle">Languages</h3>
-            <p data-i18n="langList">Portuguese (native) · English (professional)</p>
+            <svg class="cred-icon" width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#d7ff00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="16"/><ellipse cx="24" cy="24" rx="7" ry="16"/><path d="M8.5 24h31M11 15.5h26M11 32.5h26"/></svg>
+            <h3 data-i18n="credEngTitle">English Certifications</h3>
+            <p class="org">Kultivi · IFSP</p>
+            <ul class="cred-list">
+              <li data-i18n="credEng1">English Course — Kultivi, Apr 2023</li>
+              <li data-i18n="credEng2">English Conversation — IFSP, Jun 2019</li>
+            </ul>
+            <p class="tags"><a href="https://www.linkedin.com/in/wendreof/details/certifications/" data-i18n="viewCred">View credential</a></p>
+          </article>
+          <article class="card">
+            <svg class="cred-icon" width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#ff2d95" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="12" width="30" height="22" rx="2"/><path d="M15 20h18M15 26h12"/><circle cx="34" cy="33" r="4"/><path d="M32 36l-2 6 4-2 4 2-2-6"/></svg>
+            <h3 data-i18n="credDipTitle">Diplomas</h3>
+            <p class="org">2016 — 2025</p>
+            <ul class="cred-list">
+              <li>FAMEF · 2025</li>
+              <li>Senac · 2022–2023</li>
+              <li>IFSP · 2018–2019</li>
+              <li>UNIFEOB · 2016–2018</li>
+            </ul>
+            <p class="tags"><a href="https://www.linkedin.com/in/wendreof/details/education/" data-i18n="viewCred">View credential</a></p>
           </article>
         </div>
+        <p class="elsewhere">
+          <span class="lbl2" data-i18n="elsewhere">Verified on</span>
+          <a href="https://www.linkedin.com/in/wendreof">LinkedIn</a>
+          <a href="https://github.com/wendreof">GitHub</a>
+          <a href="https://open.spotify.com/user/31aye2syqon5tv4dyro5mcsftggu">Spotify</a>
+          <a href="https://t.me/wendreof">Telegram</a>
+        </p>
+        <p class="location" style="margin-block-start: 1rem;"><span data-i18n="langTitle">Languages</span>: <span data-i18n="langList">Portuguese (native) · English (professional)</span></p>
       </section>
 
       <footer>
@@ -300,6 +371,11 @@
         edu1: "Post-grad · Database Administration", edu2: "Post-grad · Cloud Computing", edu3: "Post-grad · Mobile Applications Development", edu4: "Technologist · Systems Analysis and Development",
         moreTitle: "Recognition & Languages", awardTitle: "Legacy Award — Innovation Category", certLabel: "Certification",
         langTitle: "Languages", langList: "Portuguese (native) · English (professional)",
+        navCred: "Credentials", statYears: "Years shipping", statTechs: "Technologies", statEmp: "Employers", statAward: "Innovation award",
+        credTitle: "Credentials & Awards", credTrophyTitle: "Legacy Award — Innovation Category", credTrophyDesc: "Innovation category honoree at Webmotors.",
+        viewCred: "View credential", credCsTitle: "Foundational C# with Microsoft", credCsDesc: "Microsoft Learn training + freeCodeCamp certification exam.",
+        credEngTitle: "English Certifications", credEng1: "English Course — Kultivi, Apr 2023", credEng2: "English Conversation — IFSP, Jun 2019",
+        credDipTitle: "Diplomas", elsewhere: "Verified on",
         footer: '<span class="online">▮ SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a>',
         title: "Wendreo Fernandes — Software Engineer @ Webmotors",
         metaDesc: "Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil."
@@ -333,6 +409,11 @@
         edu1: "Pós-graduação · Administração de Banco de Dados", edu2: "Pós-graduação · Computação em Nuvem", edu3: "Pós-graduação · Desenvolvimento de Aplicações Móveis", edu4: "Tecnólogo · Análise e Desenvolvimento de Sistemas",
         moreTitle: "Reconhecimentos & Idiomas", awardTitle: "Prêmio Legacy — Categoria Inovação", certLabel: "Certificação",
         langTitle: "Idiomas", langList: "Português (nativo) · Inglês (profissional)",
+        navCred: "Credenciais", statYears: "Anos de experiência", statTechs: "Tecnologias", statEmp: "Empresas", statAward: "Prêmio de inovação",
+        credTitle: "Credenciais & Prêmios", credTrophyTitle: "Prêmio Legacy — Categoria Inovação", credTrophyDesc: "Homenageado na categoria Inovação na Webmotors.",
+        viewCred: "Ver credencial", credCsTitle: "Foundational C# with Microsoft", credCsDesc: "Treinamento Microsoft Learn + exame de certificação freeCodeCamp.",
+        credEngTitle: "Certificados de Inglês", credEng1: "Curso de Inglês — Kultivi, abr 2023", credEng2: "Conversação em Inglês — IFSP, jun 2019",
+        credDipTitle: "Diplomas", elsewhere: "Verificado em",
         footer: '<span class="online">▮ SISTEMA ONLINE</span> · Wendreo Fernandes · Grande Campinas, Brasil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a>',
         title: "Wendreo Fernandes — Engenheiro de Software @ Webmotors",
         metaDesc: "Engenheiro de Software @ Webmotors • Engenheiro de IA Aplicada transformando IA em experiências confiáveis. Sistemas de backend com .NET, C# e AWS. Grande Campinas, Brasil."
@@ -370,6 +451,45 @@
     var saved = null;
     try { saved = localStorage.getItem("lang"); } catch (e) {}
     setLang(saved === "pt" ? "pt" : "en");
+
+    // Scroll reveal + animated counters (transform/opacity only, reduced-motion safe)
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var revealEls = document.querySelectorAll("h2, .card, figure, table.edu, .about, .stats");
+    revealEls.forEach(function (el, i) {
+      el.classList.add("reveal");
+      el.style.setProperty("--d", ((i % 4) * 0.08) + "s");
+    });
+    function animateCount(el) {
+      var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+      if (reduceMotion) { el.textContent = target; return; }
+      var start = null, dur = 1300;
+      function step(ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    var counters = document.querySelectorAll("[data-count]");
+    if ("IntersectionObserver" in window && !reduceMotion) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          e.target.classList.add("in");
+          e.target.querySelectorAll("[data-count]").forEach(animateCount);
+          io.unobserve(e.target);
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+      revealEls.forEach(function (el) { io.observe(el); });
+      counters.forEach(function (el) {
+        var stat = el.closest(".stats");
+        if (stat && !stat.classList.contains("reveal")) io.observe(stat);
+      });
+    } else {
+      revealEls.forEach(function (el) { el.classList.add("in"); });
+      counters.forEach(animateCount);
+    }
   </script>
 </body>
 </html>
