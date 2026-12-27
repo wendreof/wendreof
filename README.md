@@ -109,13 +109,6 @@ wendreo@webmotors:~/production$ _
 
 ## 📊 <span style="color:#ff2d95">//</span> TELEMETRY
 
-<table align="center">
-  <tr>
-    <td width="55%"><img src="https://github-readme-stats.vercel.app/api?username=wendreof&show_icons=true&hide_border=true&bg_color=0B0D14&title_color=00F0FF&icon_color=FF2D95&text_color=E8ECF4&ring_color=FF2D95&include_all_commits=true" alt="GitHub stats" width="100%" /></td>
-    <td width="45%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wendreof&layout=compact&hide_border=true&bg_color=0B0D14&title_color=FF2D95&text_color=E8ECF4&langs_count=8" alt="Top languages" width="100%" /></td>
-  </tr>
-</table>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=wendreof&hide_border=true&background=0B0D14&border=1A2035&ring=00F0FF&fire=FF2D95&currStreakNum=E8ECF4&sideNums=E8ECF4&currStreakLabel=00F0FF&sideLabels=8A90B0&dates=8A90B0" alt="GitHub streak" />
 </div>
