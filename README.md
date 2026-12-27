@@ -20,7 +20,7 @@ Software engineer with **9+ years** building products in **.NET, C# and AWS**. A
 
 ## 🗺️ <span style="color:#00f0ff">//</span> CAREER
 
-<img src="images/career-timeline.svg" alt="Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Credisan/Ailos, Flutter finance app with Pix, Open Finance and DDA (2019-2023), then Webmotors (2023-present) — Cockpit Wallet, .NET 10 migration, Amazon Bedrock and AgentCore." width="100%" />
+<img src="images/career-timeline.svg" alt="Career timeline from 2016 to today. Study: Technologist in Systems Analysis and Development at UNIFEOB (2016-2018), post-grad in Mobile Applications Development at IFSP (2018-2019), post-grad in Cloud Computing at Centro Universitário Senac SP (2022-2023), post-grad in Database Administration at FAMEF (2025). Work: Credisan/Ailos, Flutter finance app with Pix, Open Finance and DDA (2019-2023), then Webmotors (2023-present) — Cockpit Wallet, .NET 10 migration, Amazon Bedrock and AgentCore." width="100%" />
 
 ## 🛠 <span style="color:#ff2d95">//</span> STACK
 
