@@ -12,9 +12,9 @@
   <link rel="icon" href="images/profile-banner.svg" type="image/svg+xml" />
   <style>
     :root {
-      --bg: #0b0d14; --panel: #1a2035; --panel-2: #12172a;
-      --cyan: #00f0ff; --magenta: #ff2d95; --acid: #d7ff00;
-      --text: #e8ecf4; --muted: #8a90b0; --line: #232a45;
+      --bg: #000000; --panel: #0a0a0c; --line: #26262b;
+      --pink: #ff2d95; --cyan: #00f0ff;
+      --text: #ffffff; --muted: #a1a1aa;
       --mono: Consolas, "Courier New", monospace;
       --sans: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
     }
@@ -22,69 +22,82 @@
     @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
     body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.55; }
-    a { color: var(--cyan); }
-    a:hover { color: var(--magenta); }
-    :focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 4px; }
+    a { color: var(--pink); }
+    :focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
     img { display: block; max-inline-size: 100%; block-size: auto; }
-    .wrap { inline-size: min(1080px, 92vw); margin-inline: auto; padding-block: clamp(1rem, 3vw, 2.5rem) 3rem; }
+    .wrap { inline-size: min(1200px, 94vw); margin-inline: auto; }
+    .visually-hidden { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-    header.top { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; padding-block-end: 1.25rem; }
-    .brand { font-family: var(--mono); font-weight: bold; letter-spacing: 1px; color: var(--text); text-decoration: none; margin-inline-end: auto; }
-    .brand span { color: var(--magenta); }
-    nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.1rem; font-family: var(--mono); font-size: 0.9rem; }
+    /* Top bar: black, wordmark left, tracked uppercase nav */
+    header.top { position: sticky; inset-block-start: 0; z-index: 10; background: rgb(0 0 0 / 0.92); backdrop-filter: blur(8px); border-block-end: 1px solid #1a1a1e; }
+    .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.75rem; inline-size: min(1200px, 94vw); margin-inline: auto; padding-block: 0.9rem; }
+    .brand { font-family: var(--mono); font-weight: bold; font-size: 1.3rem; letter-spacing: 2px; color: var(--pink); text-decoration: none; margin-inline-end: auto; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.6rem; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; }
     nav a { color: var(--muted); text-decoration: none; }
-    nav a:hover { color: var(--cyan); }
-    .btn { display: inline-block; font-family: var(--mono); font-size: 0.9rem; text-decoration: none; color: var(--bg); background: var(--cyan); padding: 0.45rem 0.9rem; border-radius: 6px; font-weight: bold; }
-    .btn:hover { background: var(--magenta); color: #fff; }
-    .btn.ghost { background: transparent; color: var(--cyan); border: 1px solid var(--cyan); }
-    .btn.ghost:hover { color: var(--magenta); border-color: var(--magenta); background: transparent; }
+    nav a:hover { color: var(--text); }
+    .btn { display: inline-block; font-family: var(--sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; color: var(--text); background: transparent; border: 1px solid var(--pink); padding: 0.65rem 1.4rem; }
+    .btn.solid { background: var(--pink); color: #000; }
+    .btn:hover { background: var(--pink); color: #000; }
+    .btn.solid:hover { background: transparent; color: var(--pink); }
 
-    .hero img.banner { inline-size: 100%; aspect-ratio: 1200 / 330; border-radius: 16px; }
-    h1 { font-size: clamp(2rem, 1.4rem + 3vw, 3.2rem); line-height: 1.1; margin-block: 1.4rem 0.4rem; letter-spacing: -0.01em; }
-    h1 .underscore { color: var(--magenta); }
-    .headline { font-family: var(--mono); color: var(--cyan); font-size: clamp(1rem, 0.9rem + 0.6vw, 1.3rem); margin-block: 0 0.4rem; }
-    .location { color: var(--muted); font-family: var(--mono); font-size: 0.9rem; margin-block: 0; }
-    .about { max-inline-size: 72ch; margin-block: 1rem 1.25rem; }
-    .links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    /* Hero: full-bleed banner, massive uppercase type, pink-ruled side list */
+    .hero { position: relative; display: flex; align-items: flex-end; min-block-size: clamp(440px, 78dvh, 680px); overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: cover; object-position: center; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / 0.9) 0%, rgb(0 0 0 / 0.45) 55%, rgb(0 0 0 / 0.7) 100%), linear-gradient(0deg, #000 0%, transparent 45%); pointer-events: none; }
+    .hero-content { position: relative; z-index: 1; inline-size: min(1200px, 94vw); margin-inline: auto; padding-block: 4rem 3rem; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 2rem 3.5rem; }
+    .hero-main { flex: 1 1 480px; min-inline-size: 0; }
+    h1 { font-size: clamp(2.4rem, 1.6rem + 4.5vw, 4.6rem); font-weight: 800; line-height: 1.02; letter-spacing: -0.01em; text-transform: uppercase; margin-block: 0 0.9rem; }
+    h1 .dot { color: var(--pink); }
+    .location { font-family: var(--mono); color: var(--muted); font-size: 0.9rem; margin-block: 0 1.6rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero-side { border-inline-start: 2px solid var(--pink); padding-inline-start: 1.1rem; font-size: clamp(1rem, 0.95rem + 0.4vw, 1.2rem); line-height: 1.65; }
+    .hero-side p { margin: 0; }
 
-    section { margin-block-start: clamp(2.2rem, 5vw, 3.5rem); }
-    h2 { font-family: var(--mono); font-size: clamp(1.15rem, 1rem + 0.8vw, 1.5rem); letter-spacing: 2px; margin-block: 0 1.1rem; padding-block-end: 0.5rem; border-block-end: 1px solid var(--line); }
-    h2 .slash { color: var(--magenta); }
-    h2.cyan .slash { color: var(--cyan); }
+    main.wrap { padding-block-start: 1rem; }
+    section { margin-block-start: clamp(3rem, 7vw, 5rem); }
+    h2 { font-size: clamp(1.9rem, 1.3rem + 3vw, 3.2rem); font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; line-height: 1.05; margin-block: 0 1.6rem; }
+    h2 .slash { color: var(--pink); }
 
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 1rem; }
-    .card { background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 1.15rem 1.25rem; }
-    .card h3 { margin-block: 0 0.15rem; font-size: 1.08rem; }
-    .card .org { color: var(--muted); font-size: 0.88rem; margin-block: 0 0.6rem; }
-    .card .when { font-family: var(--mono); font-size: 0.78rem; color: var(--acid); letter-spacing: 1px; margin-block: 0 0.5rem; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 1.4rem 1.4rem 1.3rem; }
+    @media (prefers-reduced-motion: no-preference) { .card { transition: border-color 0.25s ease; } .card:hover { border-color: var(--pink); } }
+    .card h3 { margin-block: 0 0.15rem; font-size: 1.15rem; text-transform: uppercase; letter-spacing: 0.4px; }
+    .card .org { color: var(--muted); font-size: 0.88rem; margin-block: 0 0.7rem; }
+    .card .when { font-family: var(--mono); font-size: 0.78rem; color: var(--pink); letter-spacing: 2px; text-transform: uppercase; margin-block: 0 0.5rem; }
     .card ul { margin-block: 0; padding-inline-start: 1.1rem; }
-    .card li { margin-block-end: 0.3rem; }
-    .card p { margin-block: 0; }
-    .card .tags { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); margin-block-start: 0.7rem; }
+    .card li { margin-block-end: 0.35rem; color: #d4d4d8; }
+    .card p { margin-block: 0; color: #d4d4d8; }
+    .card .tags { font-size: 0.85rem; color: var(--muted); margin-block-start: 0.8rem; }
+    .card .tags a { text-decoration: none; font-weight: 700; }
+    .card .tags a:hover { text-decoration: underline; }
 
     figure { margin: 0; }
-    figure img { inline-size: 100%; border-radius: 16px; }
+    figure img { inline-size: 100%; border: 1px solid var(--line); border-radius: 8px; }
     .timeline img { aspect-ratio: 1200 / 420; }
     .stack img { aspect-ratio: 1200 / 580; }
 
+    .about { max-inline-size: 76ch; font-size: clamp(1.05rem, 1rem + 0.5vw, 1.3rem); color: #e4e4e7; }
+    .about strong { color: var(--text); }
+
     table.edu { inline-size: 100%; border-collapse: collapse; }
-    table.edu caption { text-align: start; font-family: var(--mono); color: var(--muted); padding-block-end: 0.5rem; }
-    table.edu th, table.edu td { text-align: start; padding: 0.65rem 0.75rem; border-block-end: 1px solid var(--line); }
-    table.edu thead th { font-family: var(--mono); color: var(--cyan); letter-spacing: 1px; font-size: 0.85rem; }
+    table.edu caption { text-align: start; font-family: var(--mono); color: var(--muted); padding-block-end: 0.6rem; }
+    table.edu th, table.edu td { text-align: start; padding: 0.8rem 0.75rem; border-block-end: 1px solid var(--line); }
+    table.edu thead th { font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; color: var(--pink); }
     table.edu td.year { font-family: var(--mono); color: var(--muted); white-space: nowrap; }
 
     .meta-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 1rem; }
     .meta-list .card p { color: var(--muted); }
 
-    footer { margin-block-start: 3.5rem; text-align: center; font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
-    footer .online { color: var(--cyan); }
-    .visually-hidden { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    footer { margin-block-start: 4.5rem; padding-block: 2rem; border-block-start: 1px solid var(--line); text-align: center; font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
+    footer .online { color: var(--pink); }
+    footer a { text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="top">
-      <a class="brand" href="#top">WENDREO<span>_</span>FERNANDES</a>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="#top">WENDREO_</a>
       <nav aria-label="Sections">
         <a href="#experience">Experience</a>
         <a href="#stack">Stack</a>
@@ -92,29 +105,39 @@
         <a href="#education">Education</a>
       </nav>
       <a class="btn" href="https://github.com/wendreof/resume_and_related/blob/main/curriculo.pdf">Résumé (PDF)</a>
-    </header>
+    </div>
+  </header>
 
-    <main id="top">
-      <div class="hero">
-        <img class="banner" src="images/profile-banner.svg" alt="Wendreo Fernandes — software engineer in Brazil, building reliable backend systems with .NET and AWS" width="1200" height="330" />
-        <h1>WENDREO<span class="underscore">_</span>FERNANDES</h1>
-        <p class="headline">Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX</p>
-        <p class="location">Greater Campinas, Brazil · English (professional) · Portuguese (native)</p>
-        <p class="about">
-          Software engineer with 9+ years building products in .NET, C# and AWS. At Webmotors I work on
-          Cockpit, University and Subscription — backend services used by thousands of users, the Cockpit
-          Wallet, and a migration of legacy systems to .NET 10. Before that, at Credisan (Cooperativa Ailos),
-          I shipped a Flutter finance app to Google Play and the App Store and integrated Pix, Open Finance and DDA.
-        </p>
-        <div class="links">
-          <a class="btn" href="https://www.linkedin.com/in/wendreof">LinkedIn</a>
-          <a class="btn ghost" href="https://github.com/wendreof">GitHub</a>
-          <a class="btn ghost" href="https://medium.com/@wendreof">Medium</a>
+  <main id="top">
+    <div class="hero">
+      <img class="hero-bg" src="images/profile-banner.svg" alt="" width="1200" height="330" />
+      <div class="hero-content">
+        <div class="hero-main">
+          <h1>Software Engineer<span class="dot">.</span><br />Applied AI Engineer<span class="dot">.</span></h1>
+          <p class="location">Greater Campinas, Brazil · Turning AI Into Reliable UX</p>
+          <div class="links">
+            <a class="btn solid" href="https://www.linkedin.com/in/wendreof">LinkedIn</a>
+            <a class="btn" href="https://github.com/wendreof">GitHub</a>
+            <a class="btn" href="https://medium.com/@wendreof">Medium</a>
+          </div>
+        </div>
+        <div class="hero-side" aria-hidden="true">
+          <p>.NET<br />AWS<br />SQL<br />A.I.<br />Clean Code<br />Observability<br />&amp; Data</p>
         </div>
       </div>
+    </div>
+
+    <div class="wrap">
+      <p class="about">
+        Software engineer with <strong>9+ years</strong> building products in <strong>.NET, C# and AWS</strong>. At
+        <strong>Webmotors</strong> I work on Cockpit, University and Subscription — backend services used by thousands
+        of users, the Cockpit Wallet, and a migration of legacy systems to <strong>.NET 10</strong>. Before that, at
+        <strong>Credisan (Cooperativa Ailos)</strong>, I shipped a Flutter finance app to Google Play and the App Store
+        and integrated <strong>Pix, Open Finance and DDA</strong>.
+      </p>
 
       <section id="experience" aria-labelledby="experience-h">
-        <h2 class="cyan" id="experience-h"><span class="slash">//</span> EXPERIENCE</h2>
+        <h2 id="experience-h"><span class="slash">//</span> Experience</h2>
         <div class="cards">
           <article class="card">
             <p class="when">Jul 2023 — Present</p>
@@ -161,21 +184,21 @@
       </section>
 
       <section aria-labelledby="career-h">
-        <h2 id="career-h"><span class="slash">//</span> CAREER PATH</h2>
+        <h2 id="career-h"><span class="slash">//</span> Career Path</h2>
         <figure class="timeline">
           <img src="images/career-timeline.svg" width="1200" height="420" alt="Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Perfect Flight (2016-2019), WM Digital Techs (2019-2021) overlapping Credisan/Ailos (2019-2023), then Webmotors (2023-present)." />
         </figure>
       </section>
 
       <section id="stack" aria-labelledby="stack-h">
-        <h2 class="cyan" id="stack-h"><span class="slash">//</span> STACK</h2>
+        <h2 id="stack-h"><span class="slash">//</span> Stack</h2>
         <figure class="stack">
           <img src="images/stack.svg" width="1200" height="580" alt="Stack panel. Backend: .NET, C#, TypeScript, ASP.NET Core, Worker Service, REST APIs, Microservices. Cloud: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. AI tools: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Data: SQL Server, PostgreSQL, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observability: Datadog, Grafana. Mobile: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Quality: xUnit, SonarQube. Concepts: Distributed Systems, Serverless Architecture, Clean Code, Infrastructure as Code." />
         </figure>
       </section>
 
       <section id="projects" aria-labelledby="projects-h">
-        <h2 id="projects-h"><span class="slash">//</span> PROJECTS</h2>
+        <h2 id="projects-h"><span class="slash">//</span> Projects</h2>
         <div class="cards">
           <article class="card">
             <h3>Feira Boa</h3>
@@ -201,7 +224,7 @@
       </section>
 
       <section id="education" aria-labelledby="education-h">
-        <h2 class="cyan" id="education-h"><span class="slash">//</span> EDUCATION</h2>
+        <h2 id="education-h"><span class="slash">//</span> Education</h2>
         <table class="edu">
           <caption>Education, most recent first</caption>
           <thead>
@@ -217,7 +240,7 @@
       </section>
 
       <section aria-labelledby="more-h">
-        <h2 id="more-h"><span class="slash">//</span> RECOGNITION &amp; LANGUAGES</h2>
+        <h2 id="more-h"><span class="slash">//</span> Recognition &amp; Languages</h2>
         <div class="meta-list">
           <article class="card">
             <h3>Legacy Award — Innovation Category</h3>
@@ -233,11 +256,11 @@
           </article>
         </div>
       </section>
-    </main>
 
-    <footer>
-      <p><span class="online">▮ SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a></p>
-    </footer>
-  </div>
+      <footer>
+        <p><span class="online">▮ SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a></p>
+      </footer>
+    </div>
+  </main>
 </body>
 </html>
