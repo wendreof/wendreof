@@ -29,6 +29,7 @@
       --bg: #000000; --panel: #0a0a0c; --line: #26262b;
       --pink: #ff2d95; --cyan: #00f0ff;
       --text: #ffffff; --muted: #a1a1aa;
+      --radius-panel: 12px;
       --mono: Consolas, "Courier New", monospace;
       --sans: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
     }
@@ -79,7 +80,7 @@
     h2 .slash { color: var(--pink); }
 
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 1rem; }
-    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 1.4rem 1.4rem 1.3rem; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-panel); padding: 1.4rem 1.4rem 1.3rem; }
     @media (prefers-reduced-motion: no-preference) { .card { transition: border-color 0.25s ease; } .card:hover { border-color: var(--pink); } }
     .card h3 { margin-block: 0 0.15rem; font-size: 1.15rem; text-transform: uppercase; letter-spacing: 0.4px; }
     .card .org { color: var(--muted); font-size: 0.88rem; margin-block: 0 0.7rem; }
@@ -92,7 +93,7 @@
     .card .tags a:hover { text-decoration: underline; }
 
     figure { margin: 0; }
-    figure img { inline-size: 100%; border: 1px solid var(--line); border-radius: 8px; }
+    figure img { inline-size: 100%; border: 1px solid var(--line); border-radius: var(--radius-panel); }
     .timeline img { aspect-ratio: 1200 / 420; }
     .stack img { aspect-ratio: 1200 / 580; }
 
@@ -140,7 +141,7 @@
     @keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
 
     /* Featured award panel */
-    .award-feature { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: clamp(1.5rem, 4vw, 3.5rem); background: linear-gradient(120deg, #160a12 0%, var(--panel) 55%); border: 1px solid rgb(255 45 149 / 0.45); border-radius: 8px; padding: clamp(1.6rem, 4vw, 2.8rem); margin-block-end: 1rem; }
+    .award-feature { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: clamp(1.5rem, 4vw, 3.5rem); background: linear-gradient(120deg, #160a12 0%, var(--panel) 55%); border: 1px solid rgb(255 45 149 / 0.45); border-radius: var(--radius-panel); padding: clamp(1.6rem, 4vw, 2.8rem); margin-block-end: 1rem; }
     .award-trophy { inline-size: clamp(140px, 22vw, 220px); block-size: auto; justify-self: center; }
     .award-kicker { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 3px; text-transform: uppercase; color: var(--pink); margin-block: 0 0.6rem; }
     .award-title { font-size: clamp(2rem, 1.5rem + 3vw, 3.4rem); font-weight: 800; text-transform: uppercase; line-height: 1.02; margin-block: 0 0.7rem; }
