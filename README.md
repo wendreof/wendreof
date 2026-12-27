@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="images/profile-banner.svg" alt="Wendreo Fernandes — software engineer in Brazil, building reliable backend systems with .NET and AWS" width="100%" />
+<img src="images/profile-banner.svg" alt="Wendreo Fernandes — software engineer in Brazil, building reliable backend systems with .NET and AWS" width="720" />
 
-<br/><br/>
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=650&color=00F0FF&background=0B0D14&center=true&vCenter=true&width=720&height=48&lines=Building+reliable+backend+systems+with+.NET+and+AWS;9%2B+years+shipping+to+production;Cockpit+Wallet+%C2%B7+Pix+%C2%B7+Open+Finance;Always+measuring%2C+always+improving" alt="Typing: building reliable backend systems with .NET and AWS" />
 
@@ -18,66 +18,91 @@
 
 Software engineer with **9+ years** building products in **.NET, C# and AWS**. At **Webmotors** I work on Cockpit, University and Subscription — backend services used by thousands of users, the Cockpit Wallet (balance, transactions, statement, purchases, invoice discount), and a migration of legacy systems to **.NET 10**. Before that, at **Credisan (Cooperativa Ailos)**, I shipped a Flutter finance app to Google Play and the App Store and integrated **Pix, Open Finance and DDA**.
 
-- ⏱️ Shipping to production **since 2016**
-- 🏢 **Webmotors** (2023–now) · **Credisan/Ailos** (2019–2023)
-- 🤖 Lately: **Amazon Bedrock** and **AgentCore** on real features
-- 🌐 English (professional) · based in **Campinas, Brazil** · **hireable**
+- ⏱️ Shipping since **2016** · 🏢 **Webmotors** (2023–now) · **Credisan/Ailos** (2019–2023)
+- 🤖 Lately: **Amazon Bedrock** + **AgentCore** · 🌐 English · Campinas, Brazil · **hireable**
 
 ## 🛠 <span style="color:#ff2d95">//</span> STACK
 
-**Backend**
-
-![.NET](https://img.shields.io/badge/.NET-0B0D14?style=for-the-badge&labelColor=1A2035&logo=dotnet&logoColor=00F0FF)
-![C#](https://img.shields.io/badge/C%23-0B0D14?style=for-the-badge&labelColor=1A2035&logo=csharp&logoColor=00F0FF)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-0B0D14?style=for-the-badge&labelColor=1A2035)
-![Microservices](https://img.shields.io/badge/Microservices-0B0D14?style=for-the-badge&labelColor=1A2035)
-
-**Cloud & AI**
-
-![AWS](https://img.shields.io/badge/AWS-0B0D14?style=for-the-badge&labelColor=1A2035&logo=amazonwebservices&logoColor=FF2D95)
-![Amazon ECS](https://img.shields.io/badge/Amazon%20ECS-0B0D14?style=for-the-badge&labelColor=1A2035)
-![CloudFormation](https://img.shields.io/badge/CloudFormation-0B0D14?style=for-the-badge&labelColor=1A2035)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-0B0D14?style=for-the-badge&labelColor=1A2035)
-![AgentCore](https://img.shields.io/badge/AgentCore-0B0D14?style=for-the-badge&labelColor=1A2035)
-
-**Data**
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-0B0D14?style=for-the-badge&labelColor=1A2035&logo=microsoftsqlserver&logoColor=D7FF00)
-![MySQL](https://img.shields.io/badge/MySQL-0B0D14?style=for-the-badge&labelColor=1A2035&logo=mysql&logoColor=D7FF00)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-0B0D14?style=for-the-badge&labelColor=1A2035&logo=amazondynamodb&logoColor=D7FF00)
-![MongoDB](https://img.shields.io/badge/MongoDB-0B0D14?style=for-the-badge&labelColor=1A2035&logo=mongodb&logoColor=D7FF00)
-![Firebird](https://img.shields.io/badge/Firebird-0B0D14?style=for-the-badge&labelColor=1A2035)
-![Databricks](https://img.shields.io/badge/Databricks-0B0D14?style=for-the-badge&labelColor=1A2035&logo=databricks&logoColor=D7FF00)
-
-**DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-0B0D14?style=for-the-badge&labelColor=1A2035&logo=docker&logoColor=00F0FF)
-![Jenkins](https://img.shields.io/badge/Jenkins-0B0D14?style=for-the-badge&labelColor=1A2035&logo=jenkins&logoColor=00F0FF)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0B0D14?style=for-the-badge&labelColor=1A2035&logo=githubactions&logoColor=00F0FF)
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI-0B0D14?style=for-the-badge&labelColor=1A2035&logo=gitlab&logoColor=00F0FF)
-
-**Observability · Mobile · Quality**
-
-![Datadog](https://img.shields.io/badge/Datadog-0B0D14?style=for-the-badge&labelColor=1A2035&logo=datadog&logoColor=FF2D95)
-![Grafana](https://img.shields.io/badge/Grafana-0B0D14?style=for-the-badge&labelColor=1A2035&logo=grafana&logoColor=FF2D95)
-![Flutter](https://img.shields.io/badge/Flutter-0B0D14?style=for-the-badge&labelColor=1A2035&logo=flutter&logoColor=D7FF00)
-![xUnit](https://img.shields.io/badge/xUnit-0B0D14?style=for-the-badge&labelColor=1A2035)
-![SonarQube](https://img.shields.io/badge/SonarQube-0B0D14?style=for-the-badge&labelColor=1A2035&logo=sonarqube&logoColor=00F0FF)
+<table>
+<thead>
+<tr>
+<th scope="col">Category</th>
+<th scope="col">Technologies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><span style="color:#00f0ff">▸ Backend</span></th>
+<td>
+<img alt=".NET" src="https://img.shields.io/badge/.NET-0B0D14?style=flat-square&labelColor=1A2035&logo=dotnet&logoColor=00F0FF" />
+<img alt="C#" src="https://img.shields.io/badge/C%23-0B0D14?style=flat-square&labelColor=1A2035&logo=csharp&logoColor=00F0FF" />
+<img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-0B0D14?style=flat-square&labelColor=1A2035" />
+<img alt="Microservices" src="https://img.shields.io/badge/Microservices-0B0D14?style=flat-square&labelColor=1A2035" />
+</td>
+</tr>
+<tr>
+<th scope="row"><span style="color:#ff2d95">▸ Cloud &amp; AI</span></th>
+<td>
+<img alt="AWS" src="https://img.shields.io/badge/AWS-0B0D14?style=flat-square&labelColor=1A2035&logo=amazonwebservices&logoColor=FF2D95" />
+<img alt="Amazon ECS" src="https://img.shields.io/badge/Amazon%20ECS-0B0D14?style=flat-square&labelColor=1A2035" />
+<img alt="CloudFormation" src="https://img.shields.io/badge/CloudFormation-0B0D14?style=flat-square&labelColor=1A2035" />
+<img alt="Amazon Bedrock" src="https://img.shields.io/badge/Amazon%20Bedrock-0B0D14?style=flat-square&labelColor=1A2035" />
+<img alt="AgentCore" src="https://img.shields.io/badge/AgentCore-0B0D14?style=flat-square&labelColor=1A2035" />
+</td>
+</tr>
+<tr>
+<th scope="row"><span style="color:#d7ff00">▸ Data</span></th>
+<td>
+<img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-0B0D14?style=flat-square&labelColor=1A2035&logo=microsoftsqlserver&logoColor=D7FF00" />
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-0B0D14?style=flat-square&labelColor=1A2035&logo=mysql&logoColor=D7FF00" />
+<img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-0B0D14?style=flat-square&labelColor=1A2035&logo=amazondynamodb&logoColor=D7FF00" />
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-0B0D14?style=flat-square&labelColor=1A2035&logo=mongodb&logoColor=D7FF00" />
+<img alt="Firebird" src="https://img.shields.io/badge/Firebird-0B0D14?style=flat-square&labelColor=1A2035" />
+<img alt="Databricks" src="https://img.shields.io/badge/Databricks-0B0D14?style=flat-square&labelColor=1A2035&logo=databricks&logoColor=D7FF00" />
+</td>
+</tr>
+<tr>
+<th scope="row"><span style="color:#00f0ff">▸ DevOps &amp; CI</span></th>
+<td>
+<img alt="Docker" src="https://img.shields.io/badge/Docker-0B0D14?style=flat-square&labelColor=1A2035&logo=docker&logoColor=00F0FF" />
+<img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-0B0D14?style=flat-square&labelColor=1A2035&logo=jenkins&logoColor=00F0FF" />
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-0B0D14?style=flat-square&labelColor=1A2035&logo=githubactions&logoColor=00F0FF" />
+<img alt="GitLab CI" src="https://img.shields.io/badge/GitLab%20CI-0B0D14?style=flat-square&labelColor=1A2035&logo=gitlab&logoColor=00F0FF" />
+</td>
+</tr>
+<tr>
+<th scope="row"><span style="color:#ff2d95">▸ Observability</span></th>
+<td>
+<img alt="Datadog" src="https://img.shields.io/badge/Datadog-0B0D14?style=flat-square&labelColor=1A2035&logo=datadog&logoColor=FF2D95" />
+<img alt="Grafana" src="https://img.shields.io/badge/Grafana-0B0D14?style=flat-square&labelColor=1A2035&logo=grafana&logoColor=FF2D95" />
+</td>
+</tr>
+<tr>
+<th scope="row"><span style="color:#d7ff00">▸ Mobile</span></th>
+<td>
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-0B0D14?style=flat-square&labelColor=1A2035&logo=flutter&logoColor=D7FF00" />
+</td>
+</tr>
+<tr>
+<th scope="row"><span style="color:#00f0ff">▸ Quality</span></th>
+<td>
+<img alt="xUnit" src="https://img.shields.io/badge/xUnit-0B0D14?style=flat-square&labelColor=1A2035" />
+<img alt="SonarQube" src="https://img.shields.io/badge/SonarQube-0B0D14?style=flat-square&labelColor=1A2035&logo=sonarqube&logoColor=00F0FF" />
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 📡 <span style="color:#00f0ff">//</span> MISSION LOG
 
 ```text
 wendreo@webmotors:~/production$ ./mission-log --latest
-
 [OK] kept backend services running for thousands of users
-[OK] migrated legacy systems to .NET 10
-[OK] shipped Cockpit Wallet: balance, transactions, statement
-[OK] built purchase, invoice discount and balance exchange
+[OK] shipped Cockpit Wallet: balance, transactions, statement, purchase, invoice discount
 [OK] delivered Extrato & Planos, ad expiration, notifications
-[OK] modernized Jenkins CI/CD + Databricks visualizations
+[OK] migrated legacy systems to .NET 10 · modernized Jenkins CI/CD + Databricks
 [OK] applied Amazon Bedrock and AgentCore to real features
 [★] Legacy Award · Innovation Category · FY2025
-
 wendreo@webmotors:~/production$ _
 ```
 
@@ -91,9 +116,7 @@ wendreo@webmotors:~/production$ _
 </table>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=wendreof&hide_border=true&background=0B0D14&border=1A2035&ring=00F0FF&fire=FF2D95&currStreakNum=E8ECF4&sideNums=E8ECF4&currStreakLabel=00F0FF&sideLabels=8A90B0&dates=8A90B0" alt="GitHub streak" /><br/><br/>
-  <img src="https://ghchart.rshah.org/00f0ff/wendreof" alt="Contribution heatmap" /><br/>
-  <sub>commit heatmap · last 12 months</sub>
+  <img src="https://streak-stats.demolab.com?user=wendreof&hide_border=true&background=0B0D14&border=1A2035&ring=00F0FF&fire=FF2D95&currStreakNum=E8ECF4&sideNums=E8ECF4&currStreakLabel=00F0FF&sideLabels=8A90B0&dates=8A90B0" alt="GitHub streak" />
 </div>
 
 **⏱ WakaTime**
@@ -109,10 +132,12 @@ wendreo@webmotors:~/production$ _
 
 **🐍 Contribution snake**
 
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wendreof/wendreof/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/wendreof/wendreof/output/github-snake.svg" alt="Contribution snake of Wendreo Fernandes" width="100%">
+  <img src="https://raw.githubusercontent.com/wendreof/wendreof/output/github-snake.svg" alt="Contribution snake of Wendreo Fernandes" width="720">
 </picture>
+</div>
 
 ## 🎓 <span style="color:#00f0ff">//</span> EDUCATION
 
@@ -125,8 +150,8 @@ wendreo@webmotors:~/production$ _
 
 ## 🚀 <span style="color:#ff2d95">//</span> DEPLOYMENTS
 
-- **Feira Boa** — supermarket deal comparator for São João da Boa Vista: search, filters, favorites, alerts. [live](https://feira-boa.pages.dev) · [repo](https://github.com/wendreof/feira-boa) · JavaScript · MIT
-- **Ufo Theme** — 👽 color theme for Visual Studio Code. [marketplace](https://marketplace.visualstudio.com/items?itemName=wendreof.ufo) · [repo](https://github.com/wendreof/ufo-theme)
+- **Feira Boa** — supermarket deal comparator for São João da Boa Vista (search, filters, favorites, alerts). [live](https://feira-boa.pages.dev) · [repo](https://github.com/wendreof/feira-boa) · JavaScript · MIT
+- **Ufo Theme** — VS Code color theme. [marketplace](https://marketplace.visualstudio.com/items?itemName=wendreof.ufo) · [repo](https://github.com/wendreof/ufo-theme)
 - **Credisan Finance** — Flutter app for Android and iOS (Pix, Open Finance, DDA). [Google Play](https://play.google.com/store/apps/details?id=br.com.credisan) · [App Store](https://apps.apple.com/br/app/credisan-pix/id1531922714)
 - **WealthTrack** — new TypeScript project, in active development. [repo](https://github.com/wendreof/WealthTrack)
 
@@ -142,11 +167,7 @@ wendreo@webmotors:~/production$ _
 ![Foundational C#](https://img.shields.io/badge/Foundational%20C%23-Microsoft-00F0FF?style=flat-square&labelColor=0B0D14)
 ![English](https://img.shields.io/badge/English-Professional-0B0D14?style=flat-square&labelColor=1A2035)
 
-<br/>
-
 <img src="https://komarev.com/ghpvc/?username=wendreof&color=00f0ff" alt="Profile views" />
-
-<br/>
 
 <sub><span style="color:#00f0ff">▮ SYSTEM ONLINE</span> · built by Wendreo Fernandes · Campinas, BR · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a></sub>
 
