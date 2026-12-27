@@ -1,4 +1,4 @@
-<svg width="1200" height="400" viewBox="0 0 1200 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0b0d14"/>
@@ -14,7 +14,7 @@
       <stop offset="1" stop-color="#ff2d95" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="frame">
-      <rect x="1" y="1" width="1198" height="398" rx="16"/>
+      <rect x="1" y="1" width="1198" height="418" rx="16"/>
     </clipPath>
     <style>
       .blink { animation: blink 1.4s steps(1) infinite; }
@@ -23,9 +23,9 @@
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="1200" height="400" fill="url(#bg)"/>
-    <rect width="1200" height="400" fill="url(#glowC)"/>
-    <rect width="1200" height="400" fill="url(#glowM)"/>
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#glowC)"/>
+    <rect width="1200" height="420" fill="url(#glowM)"/>
 
     <text x="64" y="52" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#00f0ff">CAREER // STUDY → PRODUCTION</text>
     <text x="1136" y="52" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2" fill="#8a90b0">2016 → NOW</text>
@@ -86,23 +86,36 @@
       <text x="1010" y="254">2026</text>
     </g>
 
-    <!-- WORK LANE -->
-    <text x="64" y="292" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="3" fill="#8a90b0">WORK</text>
+    <!-- WORK LANE: main progression (month-accurate x: 110 + (year-2016)*90) -->
+    <text x="64" y="288" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="3" fill="#8a90b0">WORK</text>
     <g>
-      <rect x="380" y="268" width="360" height="40" rx="6" fill="#ff2d95" fill-opacity="0.16" stroke="#ff2d95" stroke-opacity="0.8"/>
-      <text x="560" y="293" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#ff2d95">Credisan · Ailos (2019–2023)</text>
-      <text x="560" y="330" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#a8b3cf">Flutter finance app · Pix · Open Finance · DDA</text>
+      <rect x="193" y="262" width="194" height="42" rx="6" fill="#8a90b0" fill-opacity="0.16" stroke="#8a90b0" stroke-opacity="0.8"/>
+      <text x="290" y="281" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#a8b3cf">Perfect Flight</text>
+      <text x="290" y="298" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#8a90b0">Intern → Jr. Analyst</text>
     </g>
     <g>
-      <rect x="740" y="268" width="360" height="40" rx="6" fill="#00f0ff" fill-opacity="0.14" stroke="#00f0ff" stroke-opacity="0.8"/>
-      <text x="920" y="293" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#00f0ff">Webmotors (2023–now)</text>
-      <text x="920" y="330" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#a8b3cf">Cockpit Wallet · .NET 10 · Bedrock + AgentCore</text>
+      <rect x="395" y="262" width="390" height="42" rx="6" fill="#ff2d95" fill-opacity="0.16" stroke="#ff2d95" stroke-opacity="0.8"/>
+      <text x="590" y="281" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#ff2d95">Credisan · Ailos — 2019–2023</text>
+      <text x="590" y="298" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#a8b3cf">Flutter · Pix · Open Finance · DDA</text>
+    </g>
+    <g>
+      <rect x="785" y="262" width="315" height="42" rx="6" fill="#00f0ff" fill-opacity="0.14" stroke="#00f0ff" stroke-opacity="0.8"/>
+      <text x="942" y="281" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#00f0ff">Webmotors — 2023→now</text>
+      <text x="942" y="298" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#a8b3cf">Cockpit Wallet · .NET 10 · AI</text>
     </g>
 
-    <text x="64" y="372" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#8a90b0"><tspan fill="#d7ff00">▸</tspan> study ran alongside work from 2022 — every role funded the next degree</text>
+    <!-- WORK LANE row 2: concurrent role overlapping Credisan -->
+    <path d="M500 304 V318" stroke="#d7ff00" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/>
+    <g>
+      <rect x="380" y="318" width="240" height="40" rx="6" fill="#d7ff00" fill-opacity="0.10" stroke="#d7ff00" stroke-opacity="0.75"/>
+      <text x="500" y="337" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#d7ff00">WM Digital Techs</text>
+      <text x="500" y="352" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#a8b3cf">Jr. Mobile Dev · 2019–2021</text>
+    </g>
+
+    <text x="64" y="392" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#8a90b0"><tspan fill="#d7ff00">▸</tspan> WM Digital Techs overlapped Credisan · study alongside work from 2022</text>
   </g>
 
-  <rect x="1" y="1" width="1198" height="398" rx="16" stroke="#1a2035" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="418" rx="16" stroke="#1a2035" stroke-width="2"/>
   <path d="M1 60 V17 Q1 1 17 1 H70" stroke="#00f0ff" stroke-width="2.5" fill="none"/>
   <path d="M1130 1 H1183 Q1199 1 1199 17 V60" stroke="#ff2d95" stroke-width="2.5" fill="none"/>
 </svg>
