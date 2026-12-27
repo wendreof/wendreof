@@ -5,10 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Wendreo Fernandes — Software Engineer @ Webmotors</title>
   <meta name="description" content="Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://wendreof.github.io/wendreof/" />
   <meta property="og:title" content="Wendreo Fernandes — Software Engineer @ Webmotors" />
   <meta property="og:description" content="Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://wendreof.github.io/wendreof/images/profile-banner.svg" />
+  <meta property="og:url" content="https://wendreof.github.io/wendreof/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wendreo Fernandes — Software Engineer @ Webmotors" />
+  <meta name="twitter:description" content="Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX" />
+  <meta name="twitter:image" content="https://wendreof.github.io/wendreof/images/profile-banner.svg" />
   <link rel="icon" href="https://1.gravatar.com/avatar/4f6888d3cd05599256cc49971155652df375925e43f5384d0866bad0d4998668?size=64" />
   <script>document.documentElement.classList.add("js");</script>
   <style>
@@ -27,6 +34,8 @@
     :focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
     img { display: block; max-inline-size: 100%; block-size: auto; }
     .wrap { inline-size: min(1200px, 94vw); margin-inline: auto; }
+    .skip-link { position: fixed; inset-block-start: 0.75rem; inset-inline-start: 0.75rem; z-index: 100; transform: translateY(-150%); background: #fff; color: #000; font-weight: 700; padding: 0.75rem 1rem; text-decoration: none; }
+    .skip-link:focus { transform: translateY(0); }
 
     header.top { position: sticky; inset-block-start: 0; z-index: 10; background: rgb(0 0 0 / 0.92); backdrop-filter: blur(8px); border-block-end: 1px solid #1a1a1e; }
     .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.75rem; inline-size: min(1200px, 94vw); margin-inline: auto; padding-block: 0.9rem; }
@@ -34,7 +43,9 @@
     .avatar { inline-size: 40px; block-size: 40px; border-radius: 50%; border: 2px solid var(--pink); object-fit: cover; flex: none; }
     nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.6rem; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; }
     nav a { color: var(--muted); text-decoration: none; }
+    nav a { display: inline-flex; align-items: center; min-block-size: 44px; }
     nav a:hover { color: var(--text); }
+    nav a[aria-current="location"] { color: var(--pink); }
     .btn { display: inline-block; font-family: var(--sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; color: var(--text); background: transparent; border: 1px solid var(--pink); padding: 0.65rem 1.4rem; cursor: pointer; }
     .btn.solid { background: var(--pink); color: #000; }
     .btn:hover { background: var(--pink); color: #000; }
@@ -88,6 +99,7 @@
     table.edu th, table.edu td { text-align: start; padding: 0.8rem 0.75rem; border-block-end: 1px solid var(--line); }
     table.edu thead th { font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; color: var(--pink); }
     table.edu td.year { font-family: var(--mono); color: var(--muted); white-space: nowrap; }
+    .edu-wrap { overflow-x: auto; border-inline-end: 1px solid transparent; }
 
     .meta-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 1rem; }
     .meta-list .card p { color: var(--muted); }
@@ -133,6 +145,15 @@
     .award-chips span { border: 1px solid var(--pink); color: var(--pink); padding: 0.35rem 0.8rem; border-radius: 999px; }
     .award-link { font-size: 0.85rem; }
     @media (max-width: 720px) { .award-feature { grid-template-columns: 1fr; text-align: center; } .award-desc { margin-inline: auto; } .award-chips { justify-content: center; } }
+    @media (max-width: 720px) {
+      .bar { gap: 0.25rem 0.8rem; padding-block: 0.55rem; }
+      .brand { font-size: 1.1rem; }
+      nav { order: 3; inline-size: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0.25rem 1.1rem; scrollbar-width: thin; }
+      nav a { flex: none; }
+      .lang-toggle { margin-inline-start: auto; }
+      .bar > .btn { min-block-size: 44px; display: inline-flex; align-items: center; }
+      table.edu { min-inline-size: 560px; }
+    }
     @media (prefers-reduced-motion: no-preference) {
       .award-float { animation: floatY 3.2s ease-in-out infinite alternate; }
       @keyframes floatY { from { transform: translateY(0); } to { transform: translateY(-8px); } }
@@ -145,6 +166,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="top">
     <div class="bar">
       <a class="brand" href="#top"><img class="avatar" src="https://1.gravatar.com/avatar/4f6888d3cd05599256cc49971155652df375925e43f5384d0866bad0d4998668?size=256" alt="" width="40" height="40" />WENDREO_</a>
@@ -163,9 +185,9 @@
     </div>
   </header>
 
-  <main id="top">
-    <div class="hero">
-      <img class="hero-bg" src="images/profile-banner.svg" alt="" width="1200" height="330" />
+  <main id="main-content" tabindex="-1">
+    <div class="hero" id="top">
+      <img class="hero-bg" src="images/profile-banner.svg" alt="" width="1200" height="330" fetchpriority="high" />
       <div class="hero-content">
         <div class="hero-main">
           <h1 data-i18n-html="heroTitle">Software Engineer<span class="dot">.</span><br />Applied AI Engineer<span class="dot">.</span></h1>
@@ -248,14 +270,14 @@
       <section aria-labelledby="career-h">
         <h2 id="career-h"><span class="slash">//</span> <span data-i18n="careerTitle">Career Path</span></h2>
         <figure class="timeline">
-          <img src="images/career-timeline.svg" width="1200" height="420" data-i18n-alt="careerAlt" alt="Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Perfect Flight (2016-2019), WM Digital Techs (2019-2021) overlapping Credisan/Ailos (2019-2023), then Webmotors (2023-present)." />
+          <img src="images/career-timeline.svg" width="1200" height="420" loading="lazy" data-i18n-alt="careerAlt" alt="Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Perfect Flight (2016-2019), WM Digital Techs (2019-2021) overlapping Credisan/Ailos (2019-2023), then Webmotors (2023-present)." />
         </figure>
       </section>
 
       <section id="stack" aria-labelledby="stack-h">
         <h2 id="stack-h"><span class="slash">//</span> <span data-i18n="stackTitle">Stack</span></h2>
         <figure class="stack">
-          <img src="images/stack.svg" width="1200" height="580" data-i18n-alt="stackAlt" alt="Stack panel. Backend: .NET, C#, TypeScript, ASP.NET Core, Worker Service, REST APIs, Microservices. Cloud: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. AI tools: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Data: SQL Server, PostgreSQL, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observability: Datadog, Grafana. Mobile: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Quality: xUnit, SonarQube. Concepts: Distributed Systems, Serverless Architecture, Clean Code, Infrastructure as Code." />
+          <img src="images/stack.svg" width="1200" height="580" loading="lazy" data-i18n-alt="stackAlt" alt="Stack panel. Backend: .NET, C#, TypeScript, ASP.NET Core, Worker Service, REST APIs, Microservices. Cloud: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. AI tools: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Data: SQL Server, PostgreSQL, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observability: Datadog, Grafana. Mobile: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Quality: xUnit, SonarQube. Concepts: Distributed Systems, Serverless Architecture, Clean Code, Infrastructure as Code." />
         </figure>
       </section>
 
@@ -287,18 +309,20 @@
 
       <section id="education" aria-labelledby="education-h">
         <h2 id="education-h"><span class="slash">//</span> <span data-i18n="eduTitle">Education</span></h2>
-        <table class="edu">
-          <caption data-i18n="eduCaption">Education, most recent first</caption>
-          <thead>
-            <tr><th scope="col" data-i18n="eduColCred">Credential</th><th scope="col" data-i18n="eduColSchool">School</th><th scope="col" data-i18n="eduColYear">Year</th></tr>
-          </thead>
-          <tbody>
-            <tr><td data-i18n="edu1">Post-grad · Database Administration</td><td>FAMEF</td><td class="year">2025</td></tr>
-            <tr><td data-i18n="edu2">Post-grad · Cloud Computing</td><td>Centro Universitário Senac SP</td><td class="year">2022–2023</td></tr>
-            <tr><td data-i18n="edu3">Post-grad · Mobile Applications Development</td><td>IFSP</td><td class="year">2018–2019</td></tr>
-            <tr><td data-i18n="edu4">Technologist · Systems Analysis and Development</td><td>UNIFEOB</td><td class="year">2016–2018</td></tr>
-          </tbody>
-        </table>
+        <div class="edu-wrap" role="region" aria-label="Education table" tabindex="0">
+          <table class="edu">
+            <caption data-i18n="eduCaption">Education, most recent first</caption>
+            <thead>
+              <tr><th scope="col" data-i18n="eduColCred">Credential</th><th scope="col" data-i18n="eduColSchool">School</th><th scope="col" data-i18n="eduColYear">Year</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-i18n="edu1">Post-grad · Database Administration</td><td>FAMEF</td><td class="year">2025</td></tr>
+              <tr><td data-i18n="edu2">Post-grad · Cloud Computing</td><td>Centro Universitário Senac SP</td><td class="year">2022–2023</td></tr>
+              <tr><td data-i18n="edu3">Post-grad · Mobile Applications Development</td><td>IFSP</td><td class="year">2018–2019</td></tr>
+              <tr><td data-i18n="edu4">Technologist · Systems Analysis and Development</td><td>UNIFEOB</td><td class="year">2016–2018</td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section id="credentials" aria-labelledby="cred-h">
@@ -364,12 +388,13 @@
         </p>
         <p class="location" style="margin-block-start: 1rem;"><span data-i18n="langTitle">Languages</span>: <span data-i18n="langList">Portuguese (native) · English (professional)</span></p>
       </section>
-
-      <footer>
-        <p data-i18n-html="footer"><span class="online">▮ SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a></p>
-      </footer>
     </div>
   </main>
+  <footer>
+    <div class="wrap">
+      <p data-i18n-html="footer"><span class="online">▮ SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a></p>
+    </div>
+  </footer>
 
   <script>
     var dict = {
@@ -486,6 +511,27 @@
     var saved = null;
     try { saved = localStorage.getItem("lang"); } catch (e) {}
     setLang(saved === "pt" ? "pt" : "en");
+
+    // Highlight the section nearest the top of the viewport.
+    var navLinks = document.querySelectorAll("nav a[href^='#']");
+    var sections = Array.prototype.map.call(navLinks, function (link) {
+      return document.querySelector(link.getAttribute("href"));
+    }).filter(Boolean);
+    if ("IntersectionObserver" in window) {
+      var navObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach(function (link) {
+            if (link.getAttribute("href") === "#" + entry.target.id) {
+              link.setAttribute("aria-current", "location");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+        });
+      }, { rootMargin: "-20% 0px -65% 0px", threshold: 0 });
+      sections.forEach(function (section) { navObserver.observe(section); });
+    }
 
     // Scroll reveal + animated counters (transform/opacity only, reduced-motion safe)
     var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
