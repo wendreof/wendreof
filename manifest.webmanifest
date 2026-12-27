@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Wendreo Fernandes — Software Engineer",
+  "short_name": "Wendreo",
+  "description": "Software Engineer and Applied AI Engineer profile.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "./images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

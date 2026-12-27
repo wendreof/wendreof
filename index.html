@@ -6,7 +6,13 @@
   <title>Wendreo Fernandes — Software Engineer @ Webmotors</title>
   <meta name="description" content="Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil." />
   <meta name="theme-color" content="#000000" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="Wendreo" />
   <link rel="canonical" href="https://wendreof.github.io/wendreof/" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./images/icon.svg" />
   <meta property="og:title" content="Wendreo Fernandes — Software Engineer @ Webmotors" />
   <meta property="og:description" content="Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX" />
   <meta property="og:type" content="website" />
@@ -531,6 +537,12 @@
         });
       }, { rootMargin: "-20% 0px -65% 0px", threshold: 0 });
       sections.forEach(function (section) { navObserver.observe(section); });
+    }
+
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./sw.js").catch(function () {});
+      });
     }
 
     // Scroll reveal + animated counters (transform/opacity only, reduced-motion safe)

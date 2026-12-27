@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Wendreo">
+  <rect width="512" height="512" rx="96" fill="#0B0D14"/>
+  <circle cx="256" cy="256" r="206" fill="none" stroke="#FF2D95" stroke-width="18"/>
+  <text x="256" y="285" fill="#E8ECF4" font-family="Consolas, monospace" font-size="118" font-weight="700" text-anchor="middle">W_</text>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#00F0FF" stroke-width="4" stroke-dasharray="14 18"/>
+</svg>
