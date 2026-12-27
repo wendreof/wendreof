@@ -126,7 +126,7 @@
     <g>
       <text x="64" y="66" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#8a90b0"><tspan fill="#00f0ff">&gt;</tspan> profile.exe --run<tspan fill="#00f0ff" class="caret">_</tspan></text>
 
-      <text x="64" y="112" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="5" fill="#00f0ff">SOFTWARE ENGINEER · CAMPINAS // BR</text>
+      <text x="64" y="112" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="5" fill="#00f0ff">SOFTWARE ENGINEER · GREATER CAMPINAS // BR</text>
 
       <g class="flick">
         <use href="#nameLayer" xlink:href="#nameLayer" class="g1" fill="#00f0ff" style="fill:#00f0ff"/>

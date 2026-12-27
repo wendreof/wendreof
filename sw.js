@@ -1,4 +1,4 @@
-var CACHE_NAME = "wendreof-profile-v10";
+var CACHE_NAME = "wendreof-profile-v11";
 var CORE_ASSETS = [
   "./",
   "./index.html",
