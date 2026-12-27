@@ -18,8 +18,9 @@
 
 Software engineer with **9+ years** building products in **.NET, C# and AWS**. At **Webmotors** I work on Cockpit, University and Subscription — backend services used by thousands of users, the Cockpit Wallet (balance, transactions, statement, purchases, invoice discount), and a migration of legacy systems to **.NET 10**. Before that, at **Credisan (Cooperativa Ailos)**, I shipped a Flutter finance app to Google Play and the App Store and integrated **Pix, Open Finance and DDA**.
 
-- ⏱️ Shipping since **2016** · 🏢 **Webmotors** (2023–now) · **Credisan/Ailos** (2019–2023)
-- 🤖 Lately: **Amazon Bedrock** + **AgentCore** · 🌐 English · Campinas, Brazil · **hireable**
+## 🗺️ <span style="color:#00f0ff">//</span> CAREER
+
+<img src="images/career-timeline.svg" alt="Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Credisan/Ailos, Flutter finance app with Pix, Open Finance and DDA (2019-2023), then Webmotors (2023-present) — Cockpit Wallet, .NET 10 migration, Amazon Bedrock and AgentCore." width="100%" />
 
 ## 🛠 <span style="color:#ff2d95">//</span> STACK
 
@@ -138,15 +139,6 @@ wendreo@webmotors:~/production$ _
   <img src="https://raw.githubusercontent.com/wendreof/wendreof/output/github-snake.svg" alt="Contribution snake of Wendreo Fernandes" width="720">
 </picture>
 </div>
-
-## 🎓 <span style="color:#00f0ff">//</span> EDUCATION
-
-| Credential | School | Year |
-|:--|:--|:--|
-| 🎓 Post-grad · Database Administration | FAMEF | 2025 |
-| ☁️ Post-grad · Cloud Computing | Centro Universitário Senac SP | 2022–2023 |
-| 📱 Post-grad · Mobile Applications Development | IFSP | 2018–2019 |
-| 💻 Technologist · Systems Analysis and Development | UNIFEOB | 2016–2018 |
 
 ## 🚀 <span style="color:#ff2d95">//</span> DEPLOYMENTS
 
