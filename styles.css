@@ -89,6 +89,17 @@ table.edu td.year { font-family: var(--mono); color: var(--muted); white-space: 
 .stat .num { font-size: clamp(2rem, 1.6rem + 2vw, 3rem); font-weight: 800; line-height: 1; }
 .stat .num .plus { color: var(--pink); }
 .stat .lbl { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-block-start: 0.4rem; }
+.visually-hidden {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
 .cred-icon { display: block; margin-block-end: 1rem; }
 .cred-list { margin-block: 0.2rem 0; padding-inline-start: 1.1rem; color: #d4d4d8; }
 .cred-list li { margin-block-end: 0.3rem; }

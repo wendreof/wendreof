@@ -75,10 +75,26 @@
       </p>
 
       <div class="stats" aria-label="Career highlights">
-        <div class="stat"><div class="num"><span data-count="9">9</span><span class="plus">+</span></div><div class="lbl" data-i18n="statYears">Years shipping</div></div>
-        <div class="stat"><div class="num" data-count="43">43</div><div class="lbl" data-i18n="statTechs">Technologies</div></div>
-        <div class="stat"><div class="num" data-count="4">4</div><div class="lbl" data-i18n="statEmp">Employers</div></div>
-        <div class="stat"><div class="num" data-count="1">1</div><div class="lbl" data-i18n="statAward">Innovation award</div></div>
+        <div class="stat">
+          <div class="num" aria-hidden="true"><span data-count="9">9</span><span class="plus">+</span></div>
+          <span class="visually-hidden">9+</span>
+          <div class="lbl" data-i18n="statYears">Years shipping</div>
+        </div>
+        <div class="stat">
+          <div class="num" aria-hidden="true"><span class="plus">+</span><span data-count="43">43</span></div>
+          <span class="visually-hidden">+43</span>
+          <div class="lbl" data-i18n="statTechs">Technologies</div>
+        </div>
+        <div class="stat">
+          <div class="num" aria-hidden="true"><span data-count="4">4</span></div>
+          <span class="visually-hidden">4</span>
+          <div class="lbl" data-i18n="statEmp">Employers</div>
+        </div>
+        <div class="stat">
+          <div class="num" aria-hidden="true"><span data-count="4">4</span></div>
+          <span class="visually-hidden">4</span>
+          <div class="lbl" data-i18n="statEducation">Academic qualifications</div>
+        </div>
       </div>
 
       <section id="experience" aria-labelledby="experience-h">
@@ -301,7 +317,7 @@
         edu1: "Post-grad · Database Administration", edu2: "Post-grad · Cloud Computing", edu3: "Post-grad · Mobile Applications Development", edu4: "Technologist · Systems Analysis and Development",
         moreTitle: "Recognition & Languages", awardTitle: "Legacy Award — Innovation Category", certLabel: "Certification",
         langTitle: "Languages", langList: "Portuguese (native) · English (professional)",
-        navCred: "Credentials", statYears: "Years shipping", statTechs: "Technologies", statEmp: "Employers", statAward: "Innovation award",
+        navCred: "Credentials", statYears: "Years shipping", statTechs: "Most-used stack", statEmp: "Employers", statEducation: "Academic qualifications",
         credTitle: "Credentials & Awards", credTrophyTitle: "Legacy Award — Innovation Category", credTrophyDesc: "Innovation category honoree at Webmotors.",
         certDocsTitle: "Certificates",
         certCloudTitle: "Postgraduate · Cloud Computing", certCloudMeta: "Centro Universitário Senac SP · 2023", certCloudLink: "View Cloud Computing certificate ↗", certCloudAlt: "Senac postgraduate certificate in Cloud Computing. Personal details redacted.",
@@ -351,7 +367,7 @@
         edu1: "Pós-graduação · Administração de Banco de Dados", edu2: "Pós-graduação · Computação em Nuvem", edu3: "Pós-graduação · Desenvolvimento de Aplicações Móveis", edu4: "Tecnólogo · Análise e Desenvolvimento de Sistemas",
         moreTitle: "Reconhecimentos e idiomas", awardTitle: "Prêmio Legado — Categoria Inovação", certLabel: "Certificação",
         langTitle: "Idiomas", langList: "Português (nativo) · Inglês (profissional)",
-        navCred: "Credenciais", statYears: "Anos de experiência", statTechs: "Tecnologias", statEmp: "Empresas", statAward: "Prêmio de inovação",
+        navCred: "Credenciais", statYears: "Anos de experiência", statTechs: "Stack mais usada", statEmp: "Empresas", statEducation: "Formações acadêmicas",
         credTitle: "Credenciais e prêmios", credTrophyTitle: "Prêmio Legado — Categoria Inovação", credTrophyDesc: "Homenageado na categoria Inovação na Webmotors.",
         certDocsTitle: "Certificados",
         certCloudTitle: "Pós-graduação · Computação em Nuvem", certCloudMeta: "Centro Universitário Senac SP · 2023", certCloudLink: "Ver certificado de Computação em Nuvem ↗", certCloudAlt: "Certificado de pós-graduação do Senac em Computação em Nuvem. Dados pessoais ocultados.",
@@ -447,7 +463,7 @@
     function animateCount(el) {
       var target = parseInt(el.getAttribute("data-count"), 10) || 0;
       if (reduceMotion) { el.textContent = target; return; }
-      var start = null, dur = 1300;
+      var start = null, dur = 850;
       function step(ts) {
         if (!start) start = ts;
         var p = Math.min((ts - start) / dur, 1);
@@ -458,6 +474,7 @@
     }
     var counters = document.querySelectorAll("[data-count]");
     if ("IntersectionObserver" in window && !reduceMotion) {
+      counters.forEach(function (el) { el.textContent = "0"; });
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
           if (!e.isIntersecting) return;
