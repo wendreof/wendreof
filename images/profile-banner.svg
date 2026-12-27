@@ -146,8 +146,8 @@
         <text x="210" y="256" fill="#ff2d95">C#</text>
         <rect x="252" y="238" width="52" height="26" rx="3" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.65"/>
         <text x="266" y="256" fill="#ff2d95">SQL</text>
-        <rect x="314" y="238" width="80" height="26" rx="3" fill="#0b0d14" stroke="#8a90b0" stroke-opacity="0.6"/>
-        <text x="327" y="256" fill="#a8b3cf">FLUTTER</text>
+        <rect x="314" y="238" width="56" height="26" rx="3" fill="#0b0d14" stroke="#8a90b0" stroke-opacity="0.6"/>
+        <text x="327" y="256" fill="#a8b3cf">DATA</text>
       </g>
 
       <text x="64" y="308" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#00f0ff" class="blink">● SYSTEM ONLINE</text>

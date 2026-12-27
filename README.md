@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=650&color=00F0FF&background=0B0D14&center=true&vCenter=true&width=720&height=48&lines=Software+Engineer+%40+Webmotors;9%2B+years+shipping+to+production;Cockpit+Wallet+%C2%B7+Pix+%C2%B7+Open+Finance;Always+measuring%2C+always+improving" alt="Typing: building reliable backend systems with .NET and AWS" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=650&color=00F0FF&background=0B0D14&center=true&vCenter=true&width=720&height=48&lines=Software+Engineer+%40+Webmotors;9%2B+years+shipping+to+production;Cockpit+Wallet+%C2%B7+Pix+%C2%B7+Open+Finance;Always+measuring%2C+always+improving" alt="Typing: Software Engineer at Webmotors, 9+ years shipping to production, Cockpit Wallet, Pix and Open Finance, always measuring and improving" />
 
 <br/>
 
