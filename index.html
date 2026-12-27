@@ -51,7 +51,7 @@
         <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN-US</button>
         <button type="button" class="lang-btn" data-set-lang="pt" aria-pressed="false">PT-BR</button>
       </div>
-      <a class="btn" href="https://github.com/wendreof/resume_and_related/blob/main/curriculo.pdf" aria-label="Résumé (PDF)" data-i18n-aria-label="pdfBtn">
+      <a class="btn" href="./resume.pdf" download="resume.pdf" aria-label="Résumé (PDF)" data-i18n-aria-label="pdfBtn">
         <span class="pdf-full" data-i18n="pdfBtn">Résumé (PDF)</span><span class="pdf-short" aria-hidden="true">PDF</span>
       </a>
     </div>
@@ -187,8 +187,11 @@
       <section id="projects" aria-labelledby="projects-h" tabindex="-1">
         <h2 id="projects-h"><span class="slash">//</span> <span data-i18n="projTitle">Projects</span></h2>
         <div class="cards project-grid">
-          <article class="card project-card">
-            <h3>Feira Boa</h3>
+          <article class="card project-card project-card-featured">
+            <header class="project-card-header">
+              <p class="project-kicker" data-i18n="projectCaseStudy">Case study</p>
+              <h3>Feira Boa</h3>
+            </header>
             <dl class="project-facts">
               <div><dt data-i18n="projectUseCaseLabel">Use case</dt><dd data-i18n="proj1UseCase">Compare official flyers and catalogs from regional supermarkets.</dd></div>
               <div><dt data-i18n="projectBuildLabel">Built</dt><dd data-i18n="proj1Build">Search and filters by product, store and price, with favorites and optional price alerts.</dd></div>
@@ -199,8 +202,11 @@
               <a href="https://github.com/wendreof/feira-boa" data-i18n="proj1Source">Feira Boa source</a>
             </footer>
           </article>
-          <article class="card project-card">
-            <h3>Credisan Finance</h3>
+          <article class="card project-card project-card-featured">
+            <header class="project-card-header">
+              <p class="project-kicker" data-i18n="projectCaseStudy">Case study</p>
+              <h3>Credisan Finance</h3>
+            </header>
             <dl class="project-facts">
               <div><dt data-i18n="projectRoleLabel">Role</dt><dd data-i18n="proj3Role">Software Developer</dd></div>
               <div><dt data-i18n="projectBuildLabel">Built</dt><dd data-i18n="proj3Build">Flutter app for Android and iOS, integrating Pix, Open Finance and DDA.</dd></div>
@@ -393,7 +399,7 @@
         careerSrc: "images/career-timeline.svg", stackSrc: "images/stack.svg",
         careerAlt: "Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Perfect Flight (2016-2019), WM Digital Techs (2019-2021) overlapping Credisan/Ailos (2019-2023), then Webmotors (2023-present).",
         stackAlt: "Stack panel. Backend: .NET, C#, TypeScript, ASP.NET Core, Worker Service, REST APIs, Microservices. Cloud: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. AI tools: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Data: SQL Server, PostgreSQL, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observability: Datadog, Grafana. Mobile: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Quality: xUnit, SonarQube. Concepts: Distributed Systems, Serverless Architecture, Clean Code, Infrastructure as Code.",
-        projTitle: "Projects", projectUseCaseLabel: "Use case", projectRoleLabel: "Role",
+        projTitle: "Projects", projectCaseStudy: "Case study", projectUseCaseLabel: "Use case", projectRoleLabel: "Role",
         projectBuildLabel: "Built", projectOutcomeLabel: "Outcome",
         proj1UseCase: "Compare official flyers and catalogs from regional supermarkets.",
         proj1Build: "Search and filters by product, store and price, with favorites and optional price alerts.",
@@ -457,7 +463,7 @@
         careerSrc: "images/career-timeline-pt.svg", stackSrc: "images/stack-pt.svg",
         careerAlt: "Linha do tempo da carreira, de 2016 até hoje. Formação: tecnólogo em Análise e Desenvolvimento de Sistemas na UNIFEOB (2016–2018), pós-graduação em Desenvolvimento de Aplicações Móveis no IFSP (2018–2019), Computação em Nuvem no Senac (2022–2023) e Administração de Banco de Dados na FAMEF (2025). Experiência: Perfect Flight (2016–2019), WM Digital Techs (2019–2021), em paralelo à Credisan/Ailos (2019–2023), e Webmotors (2023–atual).",
         stackAlt: "Painel de tecnologias. Back-end: .NET, C#, TypeScript, ASP.NET Core, Worker Service, APIs REST, microsserviços. Nuvem: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. Ferramentas de IA: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Dados: SQL Server, PostgreSQL, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps e CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observabilidade: Datadog, Grafana. Aplicativos móveis: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Qualidade: xUnit, SonarQube. Conceitos: sistemas distribuídos, arquitetura sem servidor, código limpo, infraestrutura como código.",
-        projTitle: "Projetos", projectUseCaseLabel: "Objetivo", projectRoleLabel: "Atuação",
+        projTitle: "Projetos", projectCaseStudy: "Estudo de caso", projectUseCaseLabel: "Objetivo", projectRoleLabel: "Atuação",
         projectBuildLabel: "Desenvolvimento", projectOutcomeLabel: "Resultado",
         proj1UseCase: "Comparar folhetos e catálogos oficiais de redes de supermercados da região.",
         proj1Build: "Busca e filtros por produto, loja e preço, favoritos e alertas de preço opcionais.",
