@@ -9,7 +9,7 @@
   <meta property="og:description" content="Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://wendreof.github.io/wendreof/images/profile-banner.svg" />
-  <link rel="icon" href="images/profile-banner.svg" type="image/svg+xml" />
+  <link rel="icon" href="https://1.gravatar.com/avatar/4f6888d3cd05599256cc49971155652df375925e43f5384d0866bad0d4998668?size=64" />
   <script>document.documentElement.classList.add("js");</script>
   <style>
     :root {
@@ -30,7 +30,8 @@
 
     header.top { position: sticky; inset-block-start: 0; z-index: 10; background: rgb(0 0 0 / 0.92); backdrop-filter: blur(8px); border-block-end: 1px solid #1a1a1e; }
     .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.75rem; inline-size: min(1200px, 94vw); margin-inline: auto; padding-block: 0.9rem; }
-    .brand { font-family: var(--mono); font-weight: bold; font-size: 1.3rem; letter-spacing: 2px; color: var(--pink); text-decoration: none; margin-inline-end: auto; }
+    .brand { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-weight: bold; font-size: 1.3rem; letter-spacing: 2px; color: var(--pink); text-decoration: none; margin-inline-end: auto; }
+    .avatar { inline-size: 40px; block-size: 40px; border-radius: 50%; border: 2px solid var(--pink); object-fit: cover; flex: none; }
     nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.6rem; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; }
     nav a { color: var(--muted); text-decoration: none; }
     nav a:hover { color: var(--text); }
@@ -130,7 +131,7 @@
 <body>
   <header class="top">
     <div class="bar">
-      <a class="brand" href="#top">WENDREO_</a>
+      <a class="brand" href="#top"><img class="avatar" src="https://1.gravatar.com/avatar/4f6888d3cd05599256cc49971155652df375925e43f5384d0866bad0d4998668?size=256" alt="" width="40" height="40" />WENDREO_</a>
       <nav aria-label="Sections">
         <a href="#experience" data-i18n="navExperience">Experience</a>
         <a href="#stack" data-i18n="navStack">Stack</a>
