@@ -5,6 +5,7 @@ GitHub profile repo: `README.md` renders at github.com/wendreof. Everything trac
 ## Non-negotiables
 
 - No email address (or `mailto:`) ever enters a tracked file — history was purged of all address variants; contact goes through `linkedin.com/in/wendreof` only.
+- Certificate scans may contain CPF or other government ID details; publish only redacted, re-encoded copies under `images/certificates/`, never source scans.
 - Never add a `push` trigger to `waka.yml` — it commits to master, which retriggers itself in an infinite loop (the daily `17 3 * * *` cron is the intended schedule).
 - Never force-push `master` (the one exception — a history rewrite — already happened).
 

@@ -123,6 +123,9 @@ table.edu td.year { font-family: var(--mono); color: var(--muted); white-space: 
 .award-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; font-family: var(--mono); font-size: 0.78rem; letter-spacing: 1px; text-transform: uppercase; }
 .award-chips span { border: 1px solid var(--pink); color: var(--pink); padding: 0.35rem 0.8rem; border-radius: 999px; }
 .award-link { font-size: 0.85rem; }
+.certificate-heading { margin-block: 2rem 1rem; font-size: 1.15rem; text-transform: uppercase; }
+.certificate-grid { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+.certificate-card > img { inline-size: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: calc(var(--radius-panel) - 4px); margin-block-end: 1rem; }
 @media (max-width: 720px) { .award-feature { grid-template-columns: 1fr; text-align: center; } .award-desc { margin-inline: auto; } .award-chips { justify-content: center; } }
 @media (max-width: 720px) {
   .bar { gap: 0.25rem 0.8rem; padding-block: 0.55rem; }

@@ -1,11 +1,15 @@
-var CACHE_NAME = "wendreof-profile-v2";
+var CACHE_NAME = "wendreof-profile-v3";
 var CORE_ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./manifest.webmanifest",
   "./images/icon.svg",
-  "./images/profile-banner.svg"
+  "./images/profile-banner.svg",
+  "./images/certificates/senac-cloud-redacted.jpeg",
+  "./images/certificates/famef-database-redacted.jpeg",
+  "./images/certificates/ifsp-mobile-redacted.jpeg",
+  "./images/certificates/unifeob-systems-redacted.jpeg"
 ];
 
 self.addEventListener("install", function (event) {
