@@ -83,12 +83,14 @@ section { margin-block-start: clamp(var(--space-7), 7vw, 5rem); }
 .heatmap-swatch-featured { border-color: var(--pink); background: linear-gradient(135deg, rgb(var(--pink-rgb) / 0.7), rgb(var(--cyan-rgb) / 0.45)); }
 .heatmap-swatch-other { background: rgb(var(--text-rgb) / 0.04); }
 .heatmap-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: var(--space-4); }
-.heatmap-group { min-inline-size: 0; }
-.heatmap-group h3 { margin-block-end: var(--space-3); }
+.heatmap-group { min-inline-size: 0; border-color: rgb(var(--cyan-rgb) / 0.32); background: linear-gradient(145deg, rgb(var(--cyan-rgb) / 0.07), transparent 42%), var(--panel); }
+.heatmap-group:nth-child(3n + 2) { border-color: rgb(var(--pink-rgb) / 0.38); background: linear-gradient(145deg, rgb(var(--pink-rgb) / 0.07), transparent 42%), var(--panel); }
+.heatmap-group h3 { margin-block-end: var(--space-3); border-inline-start: 2px solid var(--cyan); border-block-end: 1px solid var(--line); padding: 0.1rem 0 0.65rem 0.75rem; }
+.heatmap-group:nth-child(3n + 2) h3 { border-inline-start-color: var(--pink); }
 .heatmap-group .heatmap-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(7.5rem, 100%), 1fr)); gap: 0.55rem; margin: 0; padding: 0; list-style: none; }
 .heatmap-tiles .heat-cell { display: flex; flex-direction: column; justify-content: center; min-inline-size: 0; min-block-size: 3.4rem; margin: 0; padding: 0.55rem 0.65rem; border: 1px solid var(--line); border-radius: var(--radius-control); background: rgb(var(--text-rgb) / 0.025); color: var(--color-text-soft); font-family: var(--mono); font-size: 0.8rem; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
-.heatmap-tiles .heat-cell.is-featured { border-color: rgb(var(--pink-rgb) / 0.78); background: linear-gradient(135deg, rgb(var(--pink-rgb) / 0.17), rgb(var(--cyan-rgb) / 0.08)); box-shadow: inset 0 0 16px rgb(var(--pink-rgb) / 0.08); color: var(--text); }
-.heatmap-feature-label { margin-block-start: 0.3rem; color: var(--pink); font-size: 0.6rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.heatmap-tiles .heat-cell.is-featured { border-color: rgb(var(--acid-rgb) / 0.85); background: linear-gradient(135deg, rgb(var(--pink-rgb) / 0.2), rgb(var(--cyan-rgb) / 0.12)); box-shadow: inset 0 0 16px rgb(var(--pink-rgb) / 0.1), 0 0 12px rgb(var(--cyan-rgb) / 0.08); color: var(--text); }
+.heatmap-feature-label { margin-block-start: 0.3rem; color: var(--acid); font-size: 0.6rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
 
 .about { max-inline-size: 76ch; font-size: clamp(1.05rem, 1rem + 0.5vw, 1.3rem); color: var(--color-text-soft); }
 .about strong { color: var(--text); }

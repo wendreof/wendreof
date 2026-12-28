@@ -12,6 +12,7 @@
   --bg-rgb: 11 13 20;
   --pink-rgb: 255 45 149;
   --cyan-rgb: 0 240 255;
+  --acid-rgb: 215 255 0;
   --text-rgb: 232 236 244;
   --bg: var(--color-background);
   --panel: var(--color-surface);
