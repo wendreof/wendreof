@@ -205,10 +205,113 @@
       </section>
 
       <section id="stack" aria-labelledby="stack-h" tabindex="-1">
-        <h2 id="stack-h"><span class="slash">//</span> <span data-i18n="stackTitle">Stack</span></h2>
-        <figure class="stack">
-          <img src="images/stack.svg" width="1200" height="580" loading="lazy" data-i18n-src="stackSrc" data-i18n-alt="stackAlt" alt="Stack panel. Backend: .NET, C#, TypeScript, ASP.NET Core, Worker Service, REST APIs, Microservices. Cloud: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. AI tools: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Data: SQL Server, PostgreSQL, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observability: Datadog, Grafana. Mobile: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Quality: xUnit, SonarQube. Concepts: Distributed Systems, Serverless Architecture, Clean Code, Infrastructure as Code." />
-        </figure>
+        <h2 id="stack-h"><span class="slash">//</span> <span data-i18n="stackTitle">Stack heatmap</span></h2>
+        <div class="stack-heatmap">
+          <div class="heatmap-intro">
+            <p class="heatmap-note" data-i18n="stackHeatmapNote">Brighter cells highlight the eight featured technologies; they do not represent measured usage.</p>
+            <div class="heatmap-legend-wrap">
+              <p class="heatmap-legend-title" id="heatmap-legend-title" data-i18n="stackHeatmapLegend">Legend</p>
+              <ul class="heatmap-legend" role="list" aria-labelledby="heatmap-legend-title">
+                <li><span class="heatmap-swatch heatmap-swatch-featured" aria-hidden="true"></span><span data-i18n="stackLegendFeatured">Featured technologies</span></li>
+                <li><span class="heatmap-swatch heatmap-swatch-other" aria-hidden="true"></span><span data-i18n="stackLegendOther">Other stack items</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="heatmap-groups">
+            <article class="card heatmap-group">
+              <h3 data-i18n="stackGroupBackend">Backend</h3>
+              <ul class="heatmap-tiles" role="list">
+                <li class="heat-cell is-featured"><span>.NET</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
+                <li class="heat-cell is-featured"><span>C#</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
+                <li class="heat-cell is-featured"><span>TypeScript</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
+                <li class="heat-cell">ASP.NET Core</li>
+                <li class="heat-cell">Worker Service</li>
+                <li class="heat-cell">REST APIs</li>
+                <li class="heat-cell">Microservices</li>
+              </ul>
+            </article>
+            <article class="card heatmap-group">
+              <h3 data-i18n="stackGroupCloud">Cloud</h3>
+              <ul class="heatmap-tiles" role="list">
+                <li class="heat-cell is-featured"><span>AWS</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
+                <li class="heat-cell">Amazon ECS</li>
+                <li class="heat-cell">CloudFormation</li>
+                <li class="heat-cell">Lambda</li>
+                <li class="heat-cell">S3</li>
+                <li class="heat-cell">SQS</li>
+                <li class="heat-cell">SNS</li>
+                <li class="heat-cell">CloudFront</li>
+              </ul>
+            </article>
+            <article class="card heatmap-group">
+              <h3 data-i18n="stackGroupAi">AI tools</h3>
+              <ul class="heatmap-tiles" role="list">
+                <li class="heat-cell is-featured"><span>Amazon Bedrock</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
+                <li class="heat-cell">AgentCore</li>
+                <li class="heat-cell">Claude Code</li>
+                <li class="heat-cell">Cursor AI</li>
+              </ul>
+            </article>
+            <article class="card heatmap-group">
+              <h3 data-i18n="stackGroupData">Data</h3>
+              <ul class="heatmap-tiles" role="list">
+                <li class="heat-cell">SQL Server</li>
+                <li class="heat-cell is-featured"><span>PostgreSQL</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
+                <li class="heat-cell">MySQL</li>
+                <li class="heat-cell">DynamoDB</li>
+                <li class="heat-cell">MongoDB</li>
+                <li class="heat-cell">Firebird</li>
+                <li class="heat-cell is-featured"><span>Databricks</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
+              </ul>
+            </article>
+            <article class="card heatmap-group">
+              <h3 data-i18n="stackGroupDevops">DevOps &amp; CI</h3>
+              <ul class="heatmap-tiles" role="list">
+                <li class="heat-cell">Docker</li>
+                <li class="heat-cell">Jenkins</li>
+                <li class="heat-cell">GitHub Actions</li>
+                <li class="heat-cell">GitLab CI</li>
+                <li class="heat-cell">Git</li>
+                <li class="heat-cell">GitHub</li>
+                <li class="heat-cell">Jira</li>
+              </ul>
+            </article>
+            <article class="card heatmap-group">
+              <h3 data-i18n="stackGroupObservability">Observability</h3>
+              <ul class="heatmap-tiles" role="list">
+                <li class="heat-cell">Datadog</li>
+                <li class="heat-cell">Grafana</li>
+              </ul>
+            </article>
+            <article class="card heatmap-group">
+              <h3 data-i18n="stackGroupMobile">Mobile</h3>
+              <ul class="heatmap-tiles" role="list">
+                <li class="heat-cell is-featured"><span>Flutter</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
+                <li class="heat-cell">Dart</li>
+                <li class="heat-cell">Android</li>
+                <li class="heat-cell">iOS</li>
+                <li class="heat-cell">Google Play Store</li>
+                <li class="heat-cell">Apple App Store</li>
+              </ul>
+            </article>
+            <article class="card heatmap-group">
+              <h3 data-i18n="stackGroupQuality">Quality</h3>
+              <ul class="heatmap-tiles" role="list">
+                <li class="heat-cell">xUnit</li>
+                <li class="heat-cell">SonarQube</li>
+              </ul>
+            </article>
+            <article class="card heatmap-group">
+              <h3 data-i18n="stackGroupConcepts">Concepts</h3>
+              <ul class="heatmap-tiles" role="list">
+                <li class="heat-cell">Distributed Systems</li>
+                <li class="heat-cell">Serverless Architecture</li>
+                <li class="heat-cell">Clean Code</li>
+                <li class="heat-cell">Infrastructure as Code</li>
+              </ul>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section id="projects" aria-labelledby="projects-h" tabindex="-1">
@@ -432,8 +535,8 @@
         exp3b1: "Food delivery Android app.", exp3b2: "Portal Amazonas — Flutter app for Android and iOS.",
         exp4When: "Dec 2016 — Feb 2019", exp4Title: "IT Intern → Junior Systems Analyst · Perfect Flight",
         exp4b1: "Institutional website and geo platform.", exp4b2: "Promoted from intern to junior analyst over 2+ years.",
-        careerTitle: "Career Path", stackTitle: "Most-used stack",
-        careerSrc: "images/career-timeline.svg", stackSrc: "images/stack.svg",
+        careerTitle: "Career Path", stackTitle: "Stack heatmap",
+        careerSrc: "images/career-timeline.svg",
         careerAlt: "Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Perfect Flight (2016-2019), WM Digital Techs (2019-2021) overlapping Credisan/Ailos (2019-2023), then Webmotors (2023-present).",
         footprintTitle: "Career footprint",
         footprintNote: "IBGE state boundaries · approximate city centers; not workplace addresses.",
@@ -443,7 +546,11 @@
         footprintCredisan: "Credisan · 2019–2023",
         footprintPerfectFlight: "Perfect Flight · 2016–2019",
         footprintWmDigital: "WM Digital Techs · 2019–2021",
-        stackAlt: "Stack panel. Backend: .NET, C#, TypeScript, ASP.NET Core, Worker Service, REST APIs, Microservices. Cloud: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. AI tools: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Data: SQL Server, PostgreSQL, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observability: Datadog, Grafana. Mobile: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Quality: xUnit, SonarQube. Concepts: Distributed Systems, Serverless Architecture, Clean Code, Infrastructure as Code.",
+        stackHeatmapNote: "Brighter cells highlight the eight featured technologies; they do not represent measured usage.",
+        stackHeatmapLegend: "Legend", stackLegendFeatured: "Featured technologies", stackLegendOther: "Other stack items", stackFeaturedLabel: "Featured",
+        stackGroupBackend: "Backend", stackGroupCloud: "Cloud", stackGroupAi: "AI tools", stackGroupData: "Data",
+        stackGroupDevops: "DevOps & CI", stackGroupObservability: "Observability", stackGroupMobile: "Mobile",
+        stackGroupQuality: "Quality", stackGroupConcepts: "Concepts",
         projTitle: "Some projects", projectCaseStudy: "Case study", projectUseCaseLabel: "Use case", projectRoleLabel: "Role",
         projectBuildLabel: "Built", projectOutcomeLabel: "Outcome",
         proj1UseCase: "Compare official flyers and catalogs from regional supermarkets.",
@@ -504,8 +611,8 @@
         exp3b1: "Aplicativo de entrega de comida para Android.", exp3b2: "Portal Amazonas — app Flutter para Android e iOS.",
         exp4When: "Dez 2016 — Fev 2019", exp4Title: "Estagiário de TI → Analista de Sistemas Júnior · Perfect Flight",
         exp4b1: "Site institucional e plataforma de geolocalização.", exp4b2: "Promovido de estagiário a analista júnior em mais de 2 anos.",
-        careerTitle: "Trajetória", stackTitle: "Stack mais usada",
-        careerSrc: "images/career-timeline-pt.svg", stackSrc: "images/stack-pt.svg",
+        careerTitle: "Trajetória", stackTitle: "Mapa de calor da stack",
+        careerSrc: "images/career-timeline-pt.svg",
         careerAlt: "Linha do tempo da carreira, de 2016 até hoje. Formação: tecnólogo em Análise e Desenvolvimento de Sistemas na UNIFEOB (2016–2018), pós-graduação em Desenvolvimento de Aplicações Móveis no IFSP (2018–2019), Computação em Nuvem no Senac (2022–2023) e Administração de Banco de Dados na FAMEF (2025). Experiência: Perfect Flight (2016–2019), WM Digital Techs (2019–2021), em paralelo à Credisan/Ailos (2019–2023), e Webmotors (2023–atual).",
         footprintTitle: "Locais de atuação",
         footprintNote: "Limites estaduais do IBGE · centros municipais aproximados; não são endereços de trabalho.",
@@ -515,7 +622,11 @@
         footprintCredisan: "Credisan · 2019–2023",
         footprintPerfectFlight: "Perfect Flight · 2016–2019",
         footprintWmDigital: "WM Digital Techs · 2019–2021",
-        stackAlt: "Painel de tecnologias. Back-end: .NET, C#, TypeScript, ASP.NET Core, Worker Service, APIs REST, microsserviços. Nuvem: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. Ferramentas de IA: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Dados: SQL Server, PostgreSQL, MySQL, DynamoDB, MongoDB, Firebird, Databricks. DevOps e CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observabilidade: Datadog, Grafana. Aplicativos móveis: Flutter, Dart, Android, iOS, Google Play Store, Apple App Store. Qualidade: xUnit, SonarQube. Conceitos: sistemas distribuídos, arquitetura sem servidor, código limpo, infraestrutura como código.",
+        stackHeatmapNote: "As células mais brilhantes destacam as oito tecnologias em evidência; não representam uso medido.",
+        stackHeatmapLegend: "Legenda", stackLegendFeatured: "Tecnologias em destaque", stackLegendOther: "Outros itens da stack", stackFeaturedLabel: "Destaque",
+        stackGroupBackend: "Back-end", stackGroupCloud: "Nuvem", stackGroupAi: "Ferramentas de IA", stackGroupData: "Dados",
+        stackGroupDevops: "DevOps e CI", stackGroupObservability: "Observabilidade", stackGroupMobile: "Dispositivos móveis",
+        stackGroupQuality: "Qualidade", stackGroupConcepts: "Conceitos",
         projTitle: "Alguns projetos", projectCaseStudy: "Estudo de caso", projectUseCaseLabel: "Objetivo", projectRoleLabel: "Atuação",
         projectBuildLabel: "Desenvolvimento", projectOutcomeLabel: "Resultado",
         proj1UseCase: "Comparar folhetos e catálogos oficiais de redes de supermercados da região.",
