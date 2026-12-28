@@ -237,19 +237,36 @@
 
       <section id="education" aria-labelledby="education-h" tabindex="-1">
         <h2 id="education-h"><span class="slash">//</span> <span data-i18n="eduTitle">Education</span></h2>
-        <div class="edu-wrap" role="region" aria-label="Education table" tabindex="0">
-          <table class="edu">
-            <caption data-i18n="eduCaption">Education, most recent first</caption>
-            <thead>
-              <tr><th scope="col" data-i18n="eduColCred">Credential</th><th scope="col" data-i18n="eduColSchool">School</th><th scope="col" data-i18n="eduColYear">Year</th></tr>
-            </thead>
-            <tbody>
-              <tr><td data-i18n="edu1">Post-grad · Database Administration</td><td>FAMEF</td><td class="year">2025</td></tr>
-              <tr><td data-i18n="edu2">Post-grad · Cloud Computing</td><td>Centro Universitário Senac SP</td><td class="year">2022–2023</td></tr>
-              <tr><td data-i18n="edu3">Post-grad · Mobile Applications Development</td><td>IFSP</td><td class="year">2018–2019</td></tr>
-              <tr><td data-i18n="edu4">Technologist · Systems Analysis and Development</td><td>UNIFEOB</td><td class="year">2016–2018</td></tr>
-            </tbody>
-          </table>
+        <p class="edu-intro" data-i18n="eduCaption">Education, most recent first</p>
+        <div class="cards edu-grid">
+          <article class="card edu-card">
+            <h3 data-i18n="edu1">Post-grad · Database Administration</h3>
+            <dl class="edu-facts">
+              <div><dt data-i18n="eduColSchool">School</dt><dd>FAMEF</dd></div>
+              <div><dt data-i18n="eduColYear">Year</dt><dd class="year">2025</dd></div>
+            </dl>
+          </article>
+          <article class="card edu-card">
+            <h3 data-i18n="edu2">Post-grad · Cloud Computing</h3>
+            <dl class="edu-facts">
+              <div><dt data-i18n="eduColSchool">School</dt><dd>Centro Universitário Senac SP</dd></div>
+              <div><dt data-i18n="eduColYear">Year</dt><dd class="year">2022–2023</dd></div>
+            </dl>
+          </article>
+          <article class="card edu-card">
+            <h3 data-i18n="edu3">Post-grad · Mobile Applications Development</h3>
+            <dl class="edu-facts">
+              <div><dt data-i18n="eduColSchool">School</dt><dd>IFSP</dd></div>
+              <div><dt data-i18n="eduColYear">Year</dt><dd class="year">2018–2019</dd></div>
+            </dl>
+          </article>
+          <article class="card edu-card">
+            <h3 data-i18n="edu4">Technologist · Systems Analysis and Development</h3>
+            <dl class="edu-facts">
+              <div><dt data-i18n="eduColSchool">School</dt><dd>UNIFEOB</dd></div>
+              <div><dt data-i18n="eduColYear">Year</dt><dd class="year">2016–2018</dd></div>
+            </dl>
+          </article>
         </div>
       </section>
 
@@ -257,8 +274,10 @@
         <h2 id="activity-h"><span class="slash">//</span> <span data-i18n="activityTitle">Activity</span></h2>
         <div class="activity-grid">
           <article class="card activity-card">
-            <p class="activity-source">WakaTime</p>
-            <h3 data-i18n="activityWakaTitle">Coding time</h3>
+            <header class="activity-card-head">
+              <p class="activity-source">WakaTime</p>
+              <h3 data-i18n="activityWakaTitle">Coding time</h3>
+            </header>
             <dl class="activity-metrics">
               <div>
                 <dt data-i18n="activityCodeTime">Total code time</dt>
@@ -273,8 +292,10 @@
             <p class="activity-note" data-i18n="activityFallback">Latest saved snapshot stays visible if refresh is unavailable.</p>
           </article>
           <article class="card activity-card">
-            <p class="activity-source">GitHub</p>
-            <h3 data-i18n="activityGithubTitle">Public profile stats</h3>
+            <header class="activity-card-head">
+              <p class="activity-source">GitHub</p>
+              <h3 data-i18n="activityGithubTitle">Public profile stats</h3>
+            </header>
             <dl class="activity-metrics">
               <div>
                 <dt data-i18n="activityPublicRepos">Public repositories</dt>
@@ -414,7 +435,7 @@
         activityAiCodeTime: "AI code time", activityUpdated: "Updated", activityFallback: "Latest saved snapshot stays visible if refresh is unavailable.",
         activityGithubTitle: "Public profile stats", activityPublicRepos: "Public repositories", activityFollowers: "Followers",
         activityGithubLink: "View GitHub profile ↗",
-        eduTitle: "Education", eduCaption: "Education, most recent first", eduColCred: "Credential", eduColSchool: "School", eduColYear: "Year",
+        eduTitle: "Education", eduCaption: "Education, most recent first", eduColSchool: "School", eduColYear: "Year",
         edu1: "Post-grad · Database Administration", edu2: "Post-grad · Cloud Computing", edu3: "Post-grad · Mobile Applications Development", edu4: "Technologist · Systems Analysis and Development",
         moreTitle: "Recognition & Languages", awardTitle: "Legacy Award — Innovation Category", certLabel: "Certification",
         langTitle: "Languages", langList: "Portuguese (native) · English (professional)",
@@ -478,7 +499,7 @@
         activityAiCodeTime: "Tempo de código com IA", activityUpdated: "Atualizado", activityFallback: "O último resumo salvo continua visível se a atualização falhar.",
         activityGithubTitle: "Estatísticas do perfil público", activityPublicRepos: "Repositórios públicos", activityFollowers: "Seguidores",
         activityGithubLink: "Ver perfil no GitHub ↗",
-        eduTitle: "Formação", eduCaption: "Formação, mais recente primeiro", eduColCred: "Formação", eduColSchool: "Instituição", eduColYear: "Ano",
+        eduTitle: "Formação", eduCaption: "Formação, mais recente primeiro", eduColSchool: "Instituição", eduColYear: "Ano",
         edu1: "Pós-graduação · Administração de Banco de Dados", edu2: "Pós-graduação · Computação em Nuvem", edu3: "Pós-graduação · Desenvolvimento de Aplicações Móveis", edu4: "Tecnólogo · Análise e Desenvolvimento de Sistemas",
         moreTitle: "Reconhecimentos e idiomas", awardTitle: "Prêmio Legado — Categoria Inovação", certLabel: "Certificação",
         langTitle: "Idiomas", langList: "Português (nativo) · Inglês (profissional)",
