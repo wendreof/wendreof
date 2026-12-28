@@ -2,6 +2,9 @@ section[id]:focus-visible { outline: none; }
 section[id]:focus-visible > h2 { outline: 2px solid var(--pink); outline-offset: 0.5rem; }
 .hero[id]:focus-visible .hero-main h1 { outline: 2px solid var(--pink); outline-offset: 0.5rem; }
 
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+
 header.top { position: sticky; inset-block-start: 0; z-index: 10; background: rgb(var(--bg-rgb) / 0.92); backdrop-filter: blur(8px); border-block-end: 1px solid var(--line); }
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.75rem; inline-size: min(var(--content-width), 94vw); margin-inline: auto; padding-block: 0.9rem; }
 .brand { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-weight: bold; font-size: 1.3rem; letter-spacing: 2px; color: var(--pink); text-decoration: none; margin-inline-end: auto; }
