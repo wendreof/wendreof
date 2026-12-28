@@ -103,7 +103,7 @@ section > h2::after { content: ""; display: block; inline-size: clamp(3rem, 8vw,
 
 .orbit-canvas {
   position: relative;
-  min-block-size: 56rem;
+  min-block-size: 50rem;
   overflow: hidden;
   isolation: isolate;
   background:
@@ -121,11 +121,11 @@ section > h2::after { content: ""; display: block; inline-size: clamp(3rem, 8vw,
 .orbit-wire-dot { fill: var(--cyan); filter: drop-shadow(0 0 5px var(--cyan)); }
 .orbit-wire-dot:nth-of-type(even) { fill: var(--pink); filter: drop-shadow(0 0 5px var(--pink)); }
 .orbit-ring { position: absolute; z-index: 0; inset: 50% auto auto 50%; border: 1px solid rgb(var(--cyan-rgb) / 0.16); border-radius: 50%; transform: translate(-50%, -50%); }
-.orbit-ring-one { inline-size: 17rem; block-size: 17rem; }
-.orbit-ring-two { inline-size: 32rem; block-size: 32rem; border-color: rgb(var(--pink-rgb) / 0.12); }
-.orbit-satellite-grid { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 0.8rem; min-block-size: 56rem; padding: 1rem; }
-.orbit-satellite { position: relative; display: grid; min-inline-size: 0; min-block-size: 15rem; align-self: center; aspect-ratio: 1.18; padding: 2px; background: linear-gradient(145deg, var(--cyan) 0%, rgb(var(--cyan-rgb) / 0.25) 35%, var(--pink) 72%, var(--cyan)); clip-path: polygon(25% 0, 75% 0, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0 75%, 0 25%); filter: drop-shadow(0 0 8px rgb(var(--cyan-rgb) / 0.14)); }
-.orbit-satellite-content { display: grid; align-content: center; justify-items: center; min-inline-size: 0; min-block-size: 14.7rem; padding: 2rem clamp(1.25rem, 3vw, 2rem); background: var(--bg); clip-path: polygon(26% 1%, 74% 1%, 99% 26%, 99% 74%, 74% 99%, 26% 99%, 1% 74%, 1% 26%); text-align: center; }
+.orbit-ring-one { inline-size: 14rem; block-size: 14rem; }
+.orbit-ring-two { inline-size: 25rem; block-size: 25rem; border-color: rgb(var(--pink-rgb) / 0.12); }
+.orbit-satellite-grid { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 0.8rem; min-block-size: 50rem; padding: 5rem 6rem; }
+.orbit-satellite { position: relative; display: grid; inline-size: min(100%, 15rem); min-inline-size: 0; min-block-size: 12.5rem; align-self: center; justify-self: center; aspect-ratio: 1.18; padding: 2px; background: linear-gradient(145deg, var(--cyan) 0%, rgb(var(--cyan-rgb) / 0.25) 35%, var(--pink) 72%, var(--cyan)); clip-path: polygon(25% 0, 75% 0, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0 75%, 0 25%); filter: drop-shadow(0 0 8px rgb(var(--cyan-rgb) / 0.14)); }
+.orbit-satellite-content { display: grid; align-content: center; justify-items: center; min-inline-size: 0; min-block-size: 12.2rem; padding: 1.5rem clamp(1rem, 2vw, 1.5rem); background: var(--bg); clip-path: polygon(26% 1%, 74% 1%, 99% 26%, 99% 74%, 74% 99%, 26% 99%, 1% 74%, 1% 26%); text-align: center; }
 .orbit-satellite h4 { margin: 0 0 0.5rem; color: var(--cyan); font-family: var(--mono); font-size: 0.7rem; letter-spacing: 1px; text-transform: uppercase; text-shadow: 0 0 12px rgb(var(--cyan-rgb) / 0.4); }
 .orbit-satellite ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.1rem 0.4rem; margin: 0; padding: 0; list-style: none; }
 .orbit-satellite li { max-inline-size: 100%; color: var(--color-text-soft); font-family: var(--mono); font-size: 0.63rem; line-height: 1.4; overflow-wrap: anywhere; }
@@ -172,8 +172,8 @@ section > h2::after { content: ""; display: block; inline-size: clamp(3rem, 8vw,
   .orbit-satellite-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; min-block-size: 0; gap: 0.65rem; padding: 0.75rem; }
   .orbit-core { grid-area: 1 / 1; inline-size: 9rem; }
   .orbit-ring { display: none; }
-  .orbit-satellite { inline-size: 100%; block-size: clamp(14rem, calc(12rem + 8vw), 18rem); min-block-size: 0; aspect-ratio: auto; justify-self: center; }
-  .orbit-satellite-content { min-block-size: 0; block-size: 100%; padding: 1rem clamp(2rem, 11vw, 4rem); clip-path: polygon(19% 1%, 81% 1%, 99% 26%, 99% 74%, 81% 99%, 19% 99%, 1% 74%, 1% 26%); }
+  .orbit-satellite { inline-size: min(100%, 36rem); block-size: clamp(11.5rem, calc(9rem + 8vw), 15rem); min-block-size: 0; aspect-ratio: auto; justify-self: center; }
+  .orbit-satellite-content { min-block-size: 0; block-size: 100%; padding: 0.8rem clamp(2rem, 11vw, 4rem); clip-path: polygon(19% 1%, 81% 1%, 99% 26%, 99% 74%, 81% 99%, 19% 99%, 1% 74%, 1% 26%); }
   .orbit-satellite-backend { grid-area: 2 / 1; }
   .orbit-satellite-cloud { grid-area: 3 / 1; }
   .orbit-satellite-ai { grid-area: 4 / 1; }
