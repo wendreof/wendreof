@@ -1,4 +1,4 @@
-var CACHE_NAME = "wendreof-profile-v18";
+var CACHE_NAME = "wendreof-profile-v19";
 var CORE_ASSETS = [
   "./",
   "./index.html",
@@ -12,8 +12,6 @@ var CORE_ASSETS = [
   "./images/career-timeline.svg",
   "./images/career-timeline-pt.svg",
   "./images/work-footprint.svg",
-  "./images/stack.svg",
-  "./images/stack-pt.svg",
   "./images/certificates/senac-cloud-redacted.jpeg",
   "./images/certificates/famef-database-redacted.jpeg",
   "./images/certificates/ifsp-mobile-redacted.jpeg",
