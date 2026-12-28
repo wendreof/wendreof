@@ -2,6 +2,10 @@
 
 GitHub profile repo: `README.md` renders at github.com/wendreof. Everything tracked here is public.
 
+## UI design
+
+- Before changing the site's UI or styles, read [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md). It defines the visual direction and component patterns; `design-system.css` is the source for token values and `styles.css` implements page components.
+
 ## Non-negotiables
 
 - No email address (or `mailto:`) ever enters a tracked file — history was purged of all address variants; contact goes through `linkedin.com/in/wendreof` only.
