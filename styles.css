@@ -110,16 +110,7 @@ figure img { inline-size: 100%; border: 1px solid var(--line); border-radius: va
 .about { max-inline-size: 76ch; font-size: clamp(1.05rem, 1rem + 0.5vw, 1.3rem); color: #e4e4e7; }
 .about strong { color: var(--text); }
 
-.edu-intro { max-inline-size: 45ch; margin: -0.5rem 0 1rem; color: var(--muted); font-size: 0.9rem; }
 .edu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.edu-card { display: flex; flex-direction: column; gap: 1rem; }
-.edu-card h3 { line-height: 1.35; }
-.edu-facts { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.75rem; margin: auto 0 0; border-block-start: 1px solid var(--line); padding-block-start: 0.8rem; }
-.edu-facts div { min-inline-size: 0; }
-.edu-facts dt { color: var(--muted); font-family: var(--mono); font-size: 0.7rem; letter-spacing: 1px; text-transform: uppercase; }
-.edu-facts dd { margin: 0.25rem 0 0; color: #d4d4d8; font-size: 0.9rem; }
-.edu-facts div:last-child { text-align: end; }
-.edu-facts dd.year { color: var(--cyan); font-family: var(--mono); white-space: nowrap; }
 
 .meta-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 1rem; }
 .meta-list .card p { color: var(--muted); }
@@ -214,7 +205,6 @@ figure img { inline-size: 100%; border: 1px solid var(--line); border-radius: va
   .project-card { gap: 0.65rem; }
   .project-facts div { padding-block: 0.6rem; }
   .edu-grid { grid-template-columns: 1fr; }
-  .edu-card { padding: 1rem; }
   .activity-card { padding: 1rem; }
 }
 @media (max-width: 560px) {
