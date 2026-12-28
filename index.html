@@ -39,16 +39,19 @@
         </button>
         <div class="site-map-links" id="site-map-links">
           <p class="site-map-title" id="site-map-title" data-i18n="siteMapTitle">On this page</p>
-          <a href="#top" data-i18n="navOverview">Overview</a>
-          <a href="#experience" data-i18n="navExperience">Experience</a>
-          <a href="#career" data-i18n="navCareer">Career Path</a>
-          <a href="#stack" data-i18n="navStack">Stack</a>
-          <a href="#projects" data-i18n="navProjects">Some projects</a>
-          <a href="#education" data-i18n="navEducation">Education</a>
-          <a href="#activity" data-i18n="navActivity">Activity</a>
-          <a href="#credentials" data-i18n="navCred">Credentials</a>
+          <a href="#top"><span class="nav-index">00</span><span data-i18n="navOverview">Overview</span></a>
+          <a href="#experience"><span class="nav-index">01</span><span data-i18n="navExperience">Experience</span></a>
+          <a href="#career"><span class="nav-index">02</span><span data-i18n="navCareer">Career Path</span></a>
+          <a href="#stack"><span class="nav-index">03</span><span data-i18n="navStack">Stack</span></a>
+          <a href="#projects"><span class="nav-index">04</span><span data-i18n="navProjects">Some projects</span></a>
+          <a href="#education"><span class="nav-index">05</span><span data-i18n="navEducation">Education</span></a>
+          <a href="#activity"><span class="nav-index">06</span><span data-i18n="navActivity">Activity</span></a>
+          <a href="#credentials"><span class="nav-index">07</span><span data-i18n="navCred">Credentials</span></a>
         </div>
       </nav>
+      <button class="hud-control command-trigger" type="button" data-command-open aria-haspopup="dialog">
+        <span data-i18n="commandMenu">Command</span><kbd>Ctrl K</kbd>
+      </button>
       <div class="lang-toggle" role="group" aria-label="Language / Idioma">
         <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN-US</button>
         <button type="button" class="lang-btn" data-set-lang="pt" aria-pressed="false">PT-BR</button>
@@ -64,6 +67,7 @@
       <img class="hero-bg" src="images/profile-banner.svg" alt="" width="1200" height="330" fetchpriority="high" />
       <div class="hero-content">
         <div class="hero-main">
+          <p class="system-status"><span aria-hidden="true">▮</span> <span data-i18n="systemStatus">SYSTEM ONLINE</span></p>
           <h1 data-i18n-html="heroTitle">Software Engineer<span class="dot">.</span><br />Applied AI Engineer<span class="dot">.</span></h1>
           <p class="location" data-i18n="heroLocation">Greater Campinas, Brazil · Turning AI Into Reliable UX</p>
           <div class="links">
@@ -180,113 +184,144 @@
       </section>
 
       <section id="stack" aria-labelledby="stack-h" tabindex="-1">
-        <h2 id="stack-h"><span class="slash">//</span> <span data-i18n="stackTitle">Stack heatmap</span></h2>
-        <div class="stack-heatmap">
-          <div class="heatmap-intro">
-            <p class="heatmap-note" data-i18n="stackHeatmapNote">Brighter cells highlight the eight featured technologies; they do not represent measured usage.</p>
-            <div class="heatmap-legend-wrap">
-              <p class="heatmap-legend-title" id="heatmap-legend-title" data-i18n="stackHeatmapLegend">Legend</p>
-              <ul class="heatmap-legend" role="list" aria-labelledby="heatmap-legend-title">
-                <li><span class="heatmap-swatch heatmap-swatch-featured" aria-hidden="true"></span><span data-i18n="stackLegendFeatured">Featured technologies</span></li>
-                <li><span class="heatmap-swatch heatmap-swatch-other" aria-hidden="true"></span><span data-i18n="stackLegendOther">Other stack items</span></li>
-              </ul>
+        <h2 id="stack-h"><span class="slash">//</span> <span data-i18n="stackTitle">Stack</span></h2>
+
+        <article class="stack-orbit-panel" aria-labelledby="orbit-title">
+          <header class="orbit-header">
+            <p data-i18n="orbitKicker">Connected stack map</p>
+            <h3 id="orbit-title" data-i18n="orbitTitle">Technology orbit</h3>
+          </header>
+          <div class="orbit-canvas">
+            <div class="orbit-map">
+              <svg class="orbit-connectors orbit-connectors-wide" viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true">
+                <path class="orbit-wire orbit-wire-cyan" d="M440 350H390L365 325V270H300"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M500 320V255"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M560 350H610L635 325V270H700"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M420 400H300"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M580 400H700"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M440 450H390L365 475V530H300"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M500 480V545"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M560 450H610L635 475V530H700"></path>
+                <circle class="orbit-wire-dot" cx="500" cy="400" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="365" cy="325" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="255" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="635" cy="325" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="300" cy="400" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="700" cy="400" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="365" cy="475" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="545" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="635" cy="475" r="4"></circle>
+              </svg>
+              <svg class="orbit-connectors orbit-connectors-tablet" viewBox="0 0 1000 1300" preserveAspectRatio="none" aria-hidden="true">
+                <path class="orbit-wire orbit-wire-cyan" d="M500 135V1170"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M500 300H480L460 320"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M500 300H520L540 320"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M500 565H480L460 585"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M500 565H520L540 585"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M500 830H480L460 850"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M500 830H520L540 850"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M500 1095H480L460 1115"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M500 1095H520L540 1115"></path>
+                <circle class="orbit-wire-dot" cx="500" cy="300" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="565" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="830" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="1095" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="460" cy="320" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="540" cy="320" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="460" cy="585" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="540" cy="585" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="460" cy="850" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="540" cy="850" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="460" cy="1115" r="4"></circle>
+                <circle class="orbit-wire-dot" cx="540" cy="1115" r="4"></circle>
+              </svg>
+              <svg class="orbit-connectors orbit-connectors-compact" viewBox="0 0 1000 2040" preserveAspectRatio="none" aria-hidden="true">
+                <path class="orbit-wire orbit-wire-cyan" d="M500 140V1930"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M500 295H420L395 315H24"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M500 525H580L605 545H976"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M500 755H420L395 775H24"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M500 985H580L605 1005H976"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M500 1215H420L395 1235H24"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M500 1445H580L605 1465H976"></path>
+                <path class="orbit-wire orbit-wire-magenta" d="M500 1675H420L395 1695H24"></path>
+                <path class="orbit-wire orbit-wire-cyan" d="M500 1905H580L605 1925H976"></path>
+                <circle class="orbit-wire-dot" cx="500" cy="295" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="525" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="755" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="985" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="1215" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="1445" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="1675" r="5"></circle>
+                <circle class="orbit-wire-dot" cx="500" cy="1905" r="5"></circle>
+              </svg>
+              <div class="orbit-ring orbit-ring-one" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring-two" aria-hidden="true"></div>
+              <div class="orbit-satellite-grid">
+                <div class="orbit-core">
+                  <div class="orbit-core-content">
+                    <span data-i18n="orbitCore">Core runtime</span>
+                    <strong>.NET</strong>
+                    <strong>C#</strong>
+                  </div>
+                </div>
+                <section class="orbit-satellite orbit-satellite-backend" aria-labelledby="orbit-backend-title">
+                  <div class="orbit-satellite-content">
+                    <h4 id="orbit-backend-title" data-i18n="stackGroupBackend">Backend</h4>
+                    <ul><li>ASP.NET Core</li><li>Worker Service</li><li>REST APIs</li><li>Microservices</li></ul>
+                  </div>
+                </section>
+                <section class="orbit-satellite orbit-satellite-cloud" aria-labelledby="orbit-cloud-title">
+                  <div class="orbit-satellite-content">
+                    <h4 id="orbit-cloud-title" data-i18n="stackGroupCloud">Cloud</h4>
+                    <ul><li>AWS</li><li>Amazon ECS</li><li>CloudFormation</li><li>Lambda</li><li>S3</li><li>SQS</li><li>SNS</li><li>CloudFront</li></ul>
+                  </div>
+                </section>
+                <section class="orbit-satellite orbit-satellite-ai" aria-labelledby="orbit-ai-title">
+                  <div class="orbit-satellite-content">
+                    <h4 id="orbit-ai-title" data-i18n="stackGroupAi">AI tools</h4>
+                    <ul><li>Amazon Bedrock</li><li>AgentCore</li><li>Claude Code</li><li>Cursor AI</li></ul>
+                  </div>
+                </section>
+                <section class="orbit-satellite orbit-satellite-data" aria-labelledby="orbit-data-title">
+                  <div class="orbit-satellite-content">
+                    <h4 id="orbit-data-title" data-i18n="stackGroupData">Data</h4>
+                    <ul><li>PostgreSQL</li><li>Databricks</li><li>SQL Server</li><li>MySQL</li><li>DynamoDB</li><li>MongoDB</li><li>Firebird</li></ul>
+                  </div>
+                </section>
+                <section class="orbit-satellite orbit-satellite-delivery" aria-labelledby="orbit-delivery-title">
+                  <div class="orbit-satellite-content">
+                    <h4 id="orbit-delivery-title" data-i18n="stackGroupDevops">DevOps &amp; CI</h4>
+                    <ul><li>Docker</li><li>Jenkins</li><li>GitHub Actions</li><li>GitLab CI</li><li>Git</li><li>GitHub</li><li>Jira</li></ul>
+                  </div>
+                </section>
+                <section class="orbit-satellite orbit-satellite-observability" aria-labelledby="orbit-observability-title">
+                  <div class="orbit-satellite-content">
+                    <h4 id="orbit-observability-title" data-i18n="stackGroupObservability">Observability</h4>
+                    <ul><li>Datadog</li><li>Grafana</li></ul>
+                  </div>
+                </section>
+                <section class="orbit-satellite orbit-satellite-mobile" aria-labelledby="orbit-mobile-title">
+                  <div class="orbit-satellite-content">
+                    <h4 id="orbit-mobile-title" data-i18n="stackGroupMobile">Mobile</h4>
+                    <ul><li>Flutter</li><li>Dart</li><li>TypeScript</li><li>Android</li><li>iOS</li><li>Google Play Store</li><li>Apple App Store</li></ul>
+                  </div>
+                </section>
+                <section class="orbit-satellite orbit-satellite-quality" aria-labelledby="orbit-quality-title">
+                  <div class="orbit-satellite-content">
+                    <div>
+                      <h4 id="orbit-quality-title" data-i18n="stackGroupQuality">Quality</h4>
+                      <ul><li>xUnit</li><li>SonarQube</li></ul>
+                    </div>
+                    <div>
+                      <h4 data-i18n="stackGroupConcepts">Concepts</h4>
+                      <ul><li>Distributed Systems</li><li>Serverless Architecture</li><li>Clean Code</li><li>Infrastructure as Code</li></ul>
+                    </div>
+                  </div>
+                </section>
+              </div>
             </div>
           </div>
-          <div class="heatmap-groups">
-            <article class="card heatmap-group">
-              <h3 data-i18n="stackGroupBackend">Backend</h3>
-              <ul class="heatmap-tiles" role="list">
-                <li class="heat-cell is-featured"><span>.NET</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
-                <li class="heat-cell is-featured"><span>C#</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
-                <li class="heat-cell is-featured"><span>TypeScript</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
-                <li class="heat-cell">ASP.NET Core</li>
-                <li class="heat-cell">Worker Service</li>
-                <li class="heat-cell">REST APIs</li>
-                <li class="heat-cell">Microservices</li>
-              </ul>
-            </article>
-            <article class="card heatmap-group">
-              <h3 data-i18n="stackGroupCloud">Cloud</h3>
-              <ul class="heatmap-tiles" role="list">
-                <li class="heat-cell is-featured"><span>AWS</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
-                <li class="heat-cell">Amazon ECS</li>
-                <li class="heat-cell">CloudFormation</li>
-                <li class="heat-cell">Lambda</li>
-                <li class="heat-cell">S3</li>
-                <li class="heat-cell">SQS</li>
-                <li class="heat-cell">SNS</li>
-                <li class="heat-cell">CloudFront</li>
-              </ul>
-            </article>
-            <article class="card heatmap-group">
-              <h3 data-i18n="stackGroupAi">AI tools</h3>
-              <ul class="heatmap-tiles" role="list">
-                <li class="heat-cell is-featured"><span>Amazon Bedrock</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
-                <li class="heat-cell">AgentCore</li>
-                <li class="heat-cell">Claude Code</li>
-                <li class="heat-cell">Cursor AI</li>
-              </ul>
-            </article>
-            <article class="card heatmap-group">
-              <h3 data-i18n="stackGroupData">Data</h3>
-              <ul class="heatmap-tiles" role="list">
-                <li class="heat-cell">SQL Server</li>
-                <li class="heat-cell is-featured"><span>PostgreSQL</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
-                <li class="heat-cell">MySQL</li>
-                <li class="heat-cell">DynamoDB</li>
-                <li class="heat-cell">MongoDB</li>
-                <li class="heat-cell">Firebird</li>
-                <li class="heat-cell is-featured"><span>Databricks</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
-              </ul>
-            </article>
-            <article class="card heatmap-group">
-              <h3 data-i18n="stackGroupDevops">DevOps &amp; CI</h3>
-              <ul class="heatmap-tiles" role="list">
-                <li class="heat-cell">Docker</li>
-                <li class="heat-cell">Jenkins</li>
-                <li class="heat-cell">GitHub Actions</li>
-                <li class="heat-cell">GitLab CI</li>
-                <li class="heat-cell">Git</li>
-                <li class="heat-cell">GitHub</li>
-                <li class="heat-cell">Jira</li>
-              </ul>
-            </article>
-            <article class="card heatmap-group">
-              <h3 data-i18n="stackGroupObservability">Observability</h3>
-              <ul class="heatmap-tiles" role="list">
-                <li class="heat-cell">Datadog</li>
-                <li class="heat-cell">Grafana</li>
-              </ul>
-            </article>
-            <article class="card heatmap-group">
-              <h3 data-i18n="stackGroupMobile">Mobile</h3>
-              <ul class="heatmap-tiles" role="list">
-                <li class="heat-cell is-featured"><span>Flutter</span><span class="heatmap-feature-label" data-i18n="stackFeaturedLabel">Featured</span></li>
-                <li class="heat-cell">Dart</li>
-                <li class="heat-cell">Android</li>
-                <li class="heat-cell">iOS</li>
-                <li class="heat-cell">Google Play Store</li>
-                <li class="heat-cell">Apple App Store</li>
-              </ul>
-            </article>
-            <article class="card heatmap-group">
-              <h3 data-i18n="stackGroupQuality">Quality</h3>
-              <ul class="heatmap-tiles" role="list">
-                <li class="heat-cell">xUnit</li>
-                <li class="heat-cell">SonarQube</li>
-              </ul>
-            </article>
-            <article class="card heatmap-group">
-              <h3 data-i18n="stackGroupConcepts">Concepts</h3>
-              <ul class="heatmap-tiles" role="list">
-                <li class="heat-cell">Distributed Systems</li>
-                <li class="heat-cell">Serverless Architecture</li>
-                <li class="heat-cell">Clean Code</li>
-                <li class="heat-cell">Infrastructure as Code</li>
-              </ul>
-            </article>
-          </div>
-        </div>
+        </article>
       </section>
 
       <section id="projects" aria-labelledby="projects-h" tabindex="-1">
@@ -301,6 +336,11 @@
               <div><dt data-i18n="projectUseCaseLabel">Use case</dt><dd data-i18n="proj1UseCase">Compare official flyers and catalogs from regional supermarkets.</dd></div>
               <div><dt data-i18n="projectBuildLabel">Built</dt><dd data-i18n="proj1Build">Search and filters by product, store and price, with favorites and optional price alerts.</dd></div>
               <div><dt data-i18n="projectOutcomeLabel">Outcome</dt><dd data-i18n="proj1Outcome">Public, installable PWA on Cloudflare Pages; TypeScript, MIT.</dd></div>
+            </dl>
+            <dl class="project-telemetry" aria-label="Project telemetry">
+              <div><dt data-i18n="telemetryAccess">Access</dt><dd>PUBLIC</dd></div>
+              <div><dt data-i18n="telemetryMode">Mode</dt><dd>PWA</dd></div>
+              <div><dt data-i18n="telemetryLicense">License</dt><dd>MIT</dd></div>
             </dl>
             <footer class="project-actions">
               <a href="https://feira-boa.pages.dev" data-i18n="proj1Live">Live demo</a>
@@ -317,6 +357,11 @@
               <div><dt data-i18n="projectBuildLabel">Built</dt><dd data-i18n="proj3Build">Flutter app for Android and iOS, integrating Pix, Open Finance and DDA.</dd></div>
               <div><dt data-i18n="projectOutcomeLabel">Outcome</dt><dd data-i18n="proj3Outcome">Published on Google Play and the App Store with CI/CD.</dd></div>
             </dl>
+            <dl class="project-telemetry" aria-label="Project telemetry">
+              <div><dt data-i18n="telemetryPlatform">Platform</dt><dd>iOS / Android</dd></div>
+              <div><dt data-i18n="telemetryPayments">Payments</dt><dd>PIX / Open Finance</dd></div>
+              <div><dt data-i18n="telemetryDistribution">Distribution</dt><dd>App Stores</dd></div>
+            </dl>
             <footer class="project-actions">
               <a href="https://play.google.com/store/apps/details?id=br.com.credisan">Google Play</a>
               <a href="https://apps.apple.com/br/app/credisan-pix/id1531922714">App Store</a>
@@ -325,6 +370,10 @@
           <article class="card project-card">
             <h3>Ufo Theme</h3>
             <p class="project-summary" data-i18n="proj2">Five VS Code themes: Varginha, Alien Green, Dark Blue, Dark and Light.</p>
+            <dl class="project-telemetry" aria-label="Project telemetry">
+              <div><dt data-i18n="telemetryOutput">Output</dt><dd>5 Themes</dd></div>
+              <div><dt data-i18n="telemetryTarget">Target</dt><dd>VS Code</dd></div>
+            </dl>
             <footer class="project-actions">
               <a href="https://marketplace.visualstudio.com/items?itemName=wendreof.ufo" data-i18n="proj2Marketplace">Ufo Theme Marketplace</a>
               <a href="https://github.com/wendreof/ufo-theme" data-i18n="proj2Source">Ufo Theme source</a>
@@ -333,6 +382,10 @@
           <article class="card project-card">
             <h3>WealthTrack</h3>
             <p class="project-summary" data-i18n="proj4">Personal finance project in TypeScript, in active development.</p>
+            <dl class="project-telemetry" aria-label="Project telemetry">
+              <div><dt data-i18n="telemetryStatus">Status</dt><dd>ACTIVE</dd></div>
+              <div><dt data-i18n="telemetryLanguage">Language</dt><dd>TypeScript</dd></div>
+            </dl>
             <footer class="project-actions">
               <a href="https://github.com/wendreof/WealthTrack" data-i18n="proj4Source">WealthTrack source</a>
             </footer>
@@ -461,9 +514,7 @@
               · <a href="https://freecodecamp.org/certification/wendreof/foundational-c-sharp-with-microsoft" target="_blank" rel="noopener" data-i18n="certCsVerifyLink">Verify online ↗</a>
             </p>
           </article>
-        </div>
-        <div class="cards">
-          <article class="card">
+          <article class="card certificate-card english-certificate-card">
             <svg class="cred-icon" width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#d7ff00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="16"/><ellipse cx="24" cy="24" rx="7" ry="16"/><path d="M8.5 24h31M11 15.5h26M11 32.5h26"/></svg>
             <h3 data-i18n="credEngTitle">English Certifications</h3>
             <p class="org">Kultivi · IFSP</p>
@@ -492,10 +543,35 @@
     </section>
   </main>
   <footer>
-    <div class="wrap">
+    <div class="wrap footer-status">
       <p data-i18n-html="footer"><span class="online">▮ SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a></p>
+      <button class="hud-control motion-toggle" type="button" aria-pressed="false" data-motion-toggle>
+        <span class="hud-control-dot" aria-hidden="true"></span><span data-i18n="motionPause">Pause motion</span>
+      </button>
     </div>
   </footer>
+
+  <dialog class="command-palette" id="command-palette" aria-labelledby="command-palette-title">
+    <div class="command-head">
+      <p id="command-palette-title" data-i18n="commandTitle">Navigation console</p>
+      <form method="dialog"><button class="command-close" type="submit" aria-label="Close" data-i18n-aria-label="commandClose">Esc</button></form>
+    </div>
+    <label class="command-input-wrap" for="command-input">
+      <span aria-hidden="true">&gt;</span>
+      <input id="command-input" type="search" autocomplete="off" data-i18n-placeholder="commandPlaceholder" placeholder="Jump to a section..." />
+    </label>
+    <nav class="command-results" aria-label="Command results">
+      <a href="#top"><span>00</span><span data-i18n="navOverview">Overview</span><kbd>Enter</kbd></a>
+      <a href="#experience"><span>01</span><span data-i18n="navExperience">Experience</span><kbd>Enter</kbd></a>
+      <a href="#career"><span>02</span><span data-i18n="navCareer">Career Path</span><kbd>Enter</kbd></a>
+      <a href="#stack"><span>03</span><span data-i18n="navStack">Stack</span><kbd>Enter</kbd></a>
+      <a href="#projects"><span>04</span><span data-i18n="navProjects">Some projects</span><kbd>Enter</kbd></a>
+      <a href="#education"><span>05</span><span data-i18n="navEducation">Education</span><kbd>Enter</kbd></a>
+      <a href="#activity"><span>06</span><span data-i18n="navActivity">Activity</span><kbd>Enter</kbd></a>
+      <a href="#credentials"><span>07</span><span data-i18n="navCred">Credentials</span><kbd>Enter</kbd></a>
+    </nav>
+  </dialog>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
   <script>
     var dict = {
@@ -503,6 +579,11 @@
         siteMapTitle: "On this page", siteMapMenu: "Menu", navOverview: "Overview", navExperience: "Experience", navCareer: "Career Path",
         navStack: "Stack", navProjects: "Some projects", navEducation: "Education", navActivity: "Activity",
         techHighlights: "Featured technologies",
+        systemStatus: "SYSTEM ONLINE", motionPause: "Pause motion", motionResume: "Resume motion",
+        commandMenu: "Command", commandTitle: "Navigation console", commandClose: "Close", commandPlaceholder: "Jump to a section...",
+        telemetryAccess: "Access", telemetryMode: "Mode", telemetryLicense: "License", telemetryPlatform: "Platform",
+        telemetryPayments: "Payments", telemetryDistribution: "Distribution", telemetryOutput: "Output", telemetryTarget: "Target",
+        telemetryStatus: "Status", telemetryLanguage: "Language",
         pdfBtn: "Résumé (PDF)",
         heroTitle: 'Software Engineer<span class="dot">.</span><br />Applied AI Engineer<span class="dot">.</span>',
         heroLocation: "Greater Campinas, Brazil · Turning AI Into Reliable UX",
@@ -518,11 +599,10 @@
         exp3b1: "Food delivery Android app.", exp3b2: "Portal Amazonas — Flutter app for Android and iOS.",
         exp4When: "Dec 2016 — Feb 2019", exp4Title: "IT Intern → Junior Systems Analyst · Perfect Flight",
         exp4b1: "Institutional website and geo platform.", exp4b2: "Promoted from intern to junior analyst over 2+ years.",
-        careerTitle: "Career Path", stackTitle: "Stack heatmap",
+        careerTitle: "Career Path", stackTitle: "Stack", orbitKicker: "Connected stack map",
+        orbitCore: "Core runtime", orbitTitle: "Technology orbit",
         careerSrc: "images/career-timeline.svg",
         careerAlt: "Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Perfect Flight (2016-2019), WM Digital Techs (2019-2021) overlapping Credisan/Ailos (2019-2023), then Webmotors (2023-present).",
-        stackHeatmapNote: "Brighter cells highlight the eight featured technologies; they do not represent measured usage.",
-        stackHeatmapLegend: "Legend", stackLegendFeatured: "Featured technologies", stackLegendOther: "Other stack items", stackFeaturedLabel: "Featured",
         stackGroupBackend: "Backend", stackGroupCloud: "Cloud", stackGroupAi: "AI tools", stackGroupData: "Data",
         stackGroupDevops: "DevOps & CI", stackGroupObservability: "Observability", stackGroupMobile: "Mobile",
         stackGroupQuality: "Quality", stackGroupConcepts: "Concepts",
@@ -573,6 +653,11 @@
         siteMapTitle: "Nesta página", siteMapMenu: "Menu", navOverview: "Visão geral", navExperience: "Experiência", navCareer: "Trajetória",
         navStack: "Tecnologias", navProjects: "Alguns projetos", navEducation: "Formação", navActivity: "Atividade",
         techHighlights: "Tecnologias em destaque",
+        systemStatus: "SISTEMA ONLINE", motionPause: "Pausar movimento", motionResume: "Retomar movimento",
+        commandMenu: "Comandos", commandTitle: "Console de navegação", commandClose: "Fechar", commandPlaceholder: "Ir para uma seção...",
+        telemetryAccess: "Acesso", telemetryMode: "Modo", telemetryLicense: "Licença", telemetryPlatform: "Plataforma",
+        telemetryPayments: "Pagamentos", telemetryDistribution: "Distribuição", telemetryOutput: "Saída", telemetryTarget: "Destino",
+        telemetryStatus: "Status", telemetryLanguage: "Linguagem",
         pdfBtn: "Currículo (PDF)",
         heroTitle: 'Engenheiro de Software<span class="dot">.</span><br />Engenheiro de IA Aplicada<span class="dot">.</span>',
         heroLocation: "Grande Campinas, Brasil · Transformando IA em Experiências Confiáveis",
@@ -588,11 +673,10 @@
         exp3b1: "Aplicativo de entrega de comida para Android.", exp3b2: "Portal Amazonas — app Flutter para Android e iOS.",
         exp4When: "Dez 2016 — Fev 2019", exp4Title: "Estagiário de TI → Analista de Sistemas Júnior · Perfect Flight",
         exp4b1: "Site institucional e plataforma de geolocalização.", exp4b2: "Promovido de estagiário a analista júnior em mais de 2 anos.",
-        careerTitle: "Trajetória", stackTitle: "Mapa de calor da stack",
+        careerTitle: "Trajetória", stackTitle: "Stack", orbitKicker: "Mapa conectado da stack",
+        orbitCore: "Runtime principal", orbitTitle: "Órbita tecnológica",
         careerSrc: "images/career-timeline-pt.svg",
         careerAlt: "Linha do tempo da carreira, de 2016 até hoje. Formação: tecnólogo em Análise e Desenvolvimento de Sistemas na UNIFEOB (2016–2018), pós-graduação em Desenvolvimento de Aplicações Móveis no IFSP (2018–2019), Computação em Nuvem no Senac (2022–2023) e Administração de Banco de Dados na FAMEF (2025). Experiência: Perfect Flight (2016–2019), WM Digital Techs (2019–2021), em paralelo à Credisan/Ailos (2019–2023), e Webmotors (2023–atual).",
-        stackHeatmapNote: "As células mais brilhantes destacam as oito tecnologias em evidência; não representam uso medido.",
-        stackHeatmapLegend: "Legenda", stackLegendFeatured: "Tecnologias em destaque", stackLegendOther: "Outros itens da stack", stackFeaturedLabel: "Destaque",
         stackGroupBackend: "Back-end", stackGroupCloud: "Nuvem", stackGroupAi: "Ferramentas de IA", stackGroupData: "Dados",
         stackGroupDevops: "DevOps e CI", stackGroupObservability: "Observabilidade", stackGroupMobile: "Dispositivos móveis",
         stackGroupQuality: "Qualidade", stackGroupConcepts: "Conceitos",
@@ -661,6 +745,10 @@
         var k = el.getAttribute("data-i18n-aria-label");
         if (d[k]) el.setAttribute("aria-label", d[k]);
       });
+      document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
+        var k = el.getAttribute("data-i18n-placeholder");
+        if (d[k]) el.setAttribute("placeholder", d[k]);
+      });
       document.querySelectorAll("[data-i18n-src]").forEach(function (el) {
         var k = el.getAttribute("data-i18n-src");
         if (d[k]) el.setAttribute("src", d[k]);
@@ -671,6 +759,7 @@
       document.querySelectorAll(".lang-btn").forEach(function (b) {
         b.setAttribute("aria-pressed", b.getAttribute("data-set-lang") === l ? "true" : "false");
       });
+      if (typeof updateMotionLabel === "function") updateMotionLabel(d);
       try { localStorage.setItem("lang", l); } catch (e) {}
     }
 
@@ -681,6 +770,94 @@
     var saved = null;
     try { saved = localStorage.getItem("lang"); } catch (e) {}
     setLang(saved === "pt" ? "pt" : "en");
+
+    var sectionIds = ["experience", "career", "stack", "projects", "education", "activity", "credentials"];
+    sectionIds.forEach(function (id, index) {
+      var heading = document.querySelector("#" + id + " > h2");
+      if (!heading || heading.querySelector(".section-index")) return;
+      var marker = document.createElement("span");
+      marker.className = "section-index";
+      marker.setAttribute("aria-hidden", "true");
+      marker.textContent = String(index + 1).padStart(2, "0");
+      heading.insertBefore(marker, heading.firstChild);
+    });
+
+    var hudCards = document.querySelectorAll(".card");
+    hudCards.forEach(function (card, index) {
+      var status = "STABLE";
+      if (card.classList.contains("project-card-featured")) status = "FEATURED";
+      else if (card.classList.contains("certificate-card")) status = "VERIFIED";
+      else if (card.classList.contains("activity-card")) status = "LIVE";
+      card.setAttribute("data-card-id", "MOD/" + String(index + 1).padStart(2, "0"));
+      card.setAttribute("data-card-status", status);
+    });
+
+    var motionToggle = document.querySelector("[data-motion-toggle]");
+    function updateMotionLabel(d) {
+      if (!motionToggle) return;
+      var paused = document.documentElement.classList.contains("motion-paused");
+      var label = paused ? d.motionResume : d.motionPause;
+      var text = motionToggle.querySelector("[data-i18n]");
+      if (text) text.textContent = label;
+      motionToggle.setAttribute("aria-pressed", paused ? "true" : "false");
+      motionToggle.setAttribute("aria-label", label);
+    }
+    if (motionToggle) {
+      var pausedOnLoad = false;
+      try { pausedOnLoad = localStorage.getItem("motion") === "paused"; } catch (e) {}
+      if (pausedOnLoad) document.documentElement.classList.add("motion-paused");
+      updateMotionLabel(dict[saved === "pt" ? "pt" : "en"]);
+      motionToggle.addEventListener("click", function () {
+        var paused = document.documentElement.classList.toggle("motion-paused");
+        try { localStorage.setItem("motion", paused ? "paused" : "active"); } catch (e) {}
+        updateMotionLabel(dict[document.documentElement.lang === "pt-BR" ? "pt" : "en"]);
+      });
+    }
+
+    var commandDialog = document.querySelector("#command-palette");
+    var commandInput = document.querySelector("#command-input");
+    var commandTrigger = document.querySelector("[data-command-open]");
+    function openCommandPalette() {
+      if (!commandDialog) return;
+      if (typeof commandDialog.showModal === "function") {
+        commandDialog.showModal();
+        if (commandInput) {
+          commandInput.value = "";
+          commandInput.focus();
+        }
+      }
+    }
+    if (commandTrigger) commandTrigger.addEventListener("click", openCommandPalette);
+    document.addEventListener("keydown", function (event) {
+      var isTyping = /^(INPUT|TEXTAREA|SELECT)$/.test(event.target.tagName);
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        openCommandPalette();
+      } else if (event.key === "/" && !isTyping && commandDialog && !commandDialog.open) {
+        event.preventDefault();
+        openCommandPalette();
+      }
+    });
+    if (commandInput) {
+      commandInput.addEventListener("input", function () {
+        var query = commandInput.value.trim().toLowerCase();
+        document.querySelectorAll(".command-results a").forEach(function (link) {
+          link.hidden = query && link.textContent.toLowerCase().indexOf(query) === -1;
+        });
+      });
+    }
+    document.querySelectorAll(".command-results a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        if (commandDialog && commandDialog.open) commandDialog.close();
+      });
+    });
+
+    var cursorGlow = document.querySelector(".cursor-glow");
+    if (cursorGlow && window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      window.addEventListener("pointermove", function (event) {
+        cursorGlow.style.transform = "translate3d(" + (event.clientX - 208) + "px, " + (event.clientY - 208) + "px, 0)";
+      }, { passive: true });
+    }
 
     var siteMap = document.querySelector(".site-map");
     var siteMapLinks = document.querySelector("#site-map-links");
