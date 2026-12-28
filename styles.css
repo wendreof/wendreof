@@ -98,7 +98,7 @@ h2 .slash { color: var(--pink); }
 .project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-block-start: auto; padding-block: 0.75rem 0; border-block-start: 1px solid var(--line); text-align: start; font-family: var(--mono); font-size: 0.75rem; }
 .project-actions a { display: inline-flex; align-items: center; min-block-size: 2rem; padding: 0.25rem 0.55rem; border: 1px solid var(--line); border-radius: 4px; color: var(--cyan); font-weight: 700; text-decoration: none; }
 .project-actions a:hover { border-color: var(--pink); background: rgb(255 45 149 / 0.06); color: var(--pink); }
-@container (inline-size < 27rem) {
+@container (inline-size < 19rem) {
   .project-facts div { grid-template-columns: 1fr; gap: 0.15rem; }
 }
 
@@ -192,9 +192,18 @@ table.edu td.year { font-family: var(--mono); color: var(--muted); white-space: 
   .bar { gap: 0.25rem 0.45rem; padding-block: 0.55rem; }
   .brand { gap: 0.4rem; font-size: 1rem; letter-spacing: 1px; }
   .avatar { inline-size: 32px; block-size: 32px; }
+  .site-map-toggle, .lang-btn, .bar > .btn, .links > .btn, .project-actions a { min-block-size: 44px; }
+  .lang-btn { min-inline-size: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  .bar > .btn { display: inline-flex; align-items: center; }
   .lang-toggle { margin-inline-start: 0; }
   .lang-btn { padding: 0.4rem 0.45rem; font-size: 0.7rem; letter-spacing: 0.5px; }
-  .bar > .btn { min-block-size: 40px; display: inline-flex; align-items: center; padding: 0.5rem 0.65rem; }
+  .hero { align-items: center; min-block-size: min(60dvh, 500px); }
+  .hero-content { padding-block: 3rem 2rem; }
+  .hero-main { flex-basis: 100%; }
+  .hero-side { display: none; }
+  .project-grid { gap: 0.75rem; }
+  .project-card { gap: 0.65rem; }
+  .project-facts div { padding-block: 0.6rem; }
   table.edu { min-inline-size: 560px; }
 }
 @media (max-width: 420px) {
@@ -206,6 +215,11 @@ table.edu td.year { font-family: var(--mono); color: var(--muted); white-space: 
   .bar > .btn { padding: 0.45rem 0.5rem; font-size: 0.65rem; letter-spacing: 0.5px; }
   .pdf-full { display: none; }
   .pdf-short { display: inline; }
+  h1 { font-size: clamp(1.7rem, 8vw, 2.1rem); }
+  .hero-content { padding-block: 2rem 1.5rem; }
+  .links { gap: 0.45rem; }
+  .links > .btn { flex: 1 1 0; justify-content: center; min-inline-size: 0; padding-inline: 0.4rem; font-size: 0.7rem; letter-spacing: 1px; white-space: nowrap; }
+  .project-card { padding: 1rem; }
 }
 @media (min-width: 1400px) {
   header.top { backdrop-filter: none; }
