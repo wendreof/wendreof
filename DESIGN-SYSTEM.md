@@ -20,7 +20,7 @@ This is the visual source of truth for the public profile site. Preserve both in
 
 - **Hero:** use a dark, image-led backdrop with subtle pink/cyan atmosphere, a readable overlay, a strong headline, and clear actions.
 - **Section openers:** use the established large uppercase heading and pink `//` marker, with enough space to distinguish each section.
-- **Cards and panels:** use the shared dark surface, subtle border, and rounded panel radius. Keep controls less rounded; use pill shapes for compact badges and chips rather than every element.
+- **Cards and panels:** keep the shared dark surface, subtle border, and rounded panel radius. Use pink/cyan edge rules and labels to distinguish component roles without brightening card fills. Keep controls less rounded; use pill shapes for compact badges and chips rather than every element.
 - **Featured content:** make a flagship project or achievement more prominent through composition and context. State the role, work, and outcome instead of relying on decoration alone.
 - **Grouped content:** use clear headings and consistent card patterns for education, activity, and technology categories; keep career context in the work-history timeline.
 - **Stack heatmap:** pink/cyan atmosphere and acid-green markers may distinguish the eight featured technologies. Keep other items visually neutral and unranked unless reliable usage measurements are added; label the featured state in text and explain what the visualization represents.

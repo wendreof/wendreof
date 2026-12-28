@@ -41,6 +41,8 @@ section { margin-block-start: clamp(var(--space-7), 7vw, 5rem); }
 section > h2 { padding-block-end: 0.65rem; border-block-end: 1px solid var(--line); }
 section > h2::after { content: ""; display: block; inline-size: clamp(3rem, 8vw, 5.5rem); block-size: 2px; margin-block-start: 0.65rem; background: linear-gradient(90deg, var(--pink), var(--cyan)); }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: var(--space-4); }
+#experience .card { border-inline-start: 2px solid var(--cyan); }
+#experience .card:nth-child(even) { border-inline-start-color: var(--pink); }
 .project-grid { container: projects / inline-size; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); }
 .project-card { position: relative; display: flex; flex-direction: column; gap: 0.8rem; container-type: inline-size; }
 .project-card-header { display: grid; gap: 0.3rem; }
@@ -94,10 +96,12 @@ section > h2::after { content: ""; display: block; inline-size: clamp(3rem, 8vw,
 .heatmap-tiles .heat-cell.is-featured { border-color: rgb(var(--acid-rgb) / 0.85); background: linear-gradient(135deg, rgb(var(--pink-rgb) / 0.2), rgb(var(--cyan-rgb) / 0.12)); box-shadow: inset 0 0 16px rgb(var(--pink-rgb) / 0.1), 0 0 12px rgb(var(--cyan-rgb) / 0.08); color: var(--text); }
 .heatmap-feature-label { margin-block-start: 0.3rem; color: var(--acid); font-size: 0.6rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
 
-.about { max-inline-size: 76ch; font-size: clamp(1.05rem, 1rem + 0.5vw, 1.3rem); color: var(--color-text-soft); }
+.about { max-inline-size: 76ch; padding-inline-start: var(--space-5); border-inline-start: 2px solid var(--pink); font-size: clamp(1.05rem, 1rem + 0.5vw, 1.3rem); color: var(--color-text-soft); }
 .about strong { color: var(--text); }
 
 .edu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.edu-grid .card { border-block-start: 2px solid var(--cyan); }
+.edu-grid .card:nth-child(even) { border-block-start-color: var(--pink); }
 
 .meta-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 1rem; }
 .meta-list .card p { color: var(--muted); }
@@ -109,12 +113,16 @@ section > h2::after { content: ""; display: block; inline-size: clamp(3rem, 8vw,
 .stat .num .plus { color: var(--pink); }
 .stat .lbl { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-block-start: 0.4rem; }
 .activity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 1rem; }
-.activity-card { display: flex; flex-direction: column; gap: 0.8rem; }
+.activity-card { display: flex; flex-direction: column; gap: 0.8rem; border-block-start: 2px solid var(--cyan); }
+.activity-card:nth-child(even) { border-block-start-color: var(--pink); }
 .activity-card-head { display: grid; justify-items: start; gap: 0.55rem; }
 .activity-card h3 { margin: 0; font-size: 1.25rem; }
 .activity-source { display: inline-flex; align-items: center; min-block-size: 2rem; margin: 0; padding-inline: 0.65rem; border: 1px solid rgb(var(--cyan-rgb) / 0.4); border-radius: var(--radius-pill); color: var(--cyan); font-family: var(--mono); font-size: 0.7rem; letter-spacing: 1.5px; text-transform: uppercase; }
+.activity-card:nth-child(even) .activity-source { border-color: var(--pink); color: var(--pink); }
 .activity-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.65rem; margin: 0; }
 .activity-metrics div { min-inline-size: 0; border: 1px solid var(--line); border-inline-start: 2px solid rgb(var(--cyan-rgb) / 0.55); border-radius: var(--radius-control); padding: 0.75rem; background: rgb(var(--text-rgb) / 0.02); }
+.activity-card:nth-child(even) .activity-metrics div { border-inline-start-color: var(--pink); }
+.activity-card:nth-child(even) .activity-metrics dt { color: var(--pink); }
 .activity-metrics dt { color: var(--muted); font-family: var(--mono); font-size: 0.78rem; letter-spacing: 1px; text-transform: uppercase; }
 .activity-metrics dd { margin: 0.35rem 0 0; font-size: clamp(0.875rem, 3.6vw, 1.2rem); font-weight: 800; line-height: 1.2; }
 .activity-updated, .activity-note { margin: 0; color: var(--muted); font-size: 0.82rem; }
@@ -158,6 +166,8 @@ section > h2::after { content: ""; display: block; inline-size: clamp(3rem, 8vw,
 .award-link { font-size: 0.85rem; }
 .certificate-heading { margin-block: 2rem 1rem; font-size: 1.15rem; text-transform: uppercase; }
 .certificate-grid { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+.certificate-card { border-block-start: 2px solid var(--cyan); }
+.certificate-card:nth-child(even) { border-block-start-color: var(--pink); }
 .certificate-card > img { inline-size: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: calc(var(--radius-panel) - 4px); margin-block-end: 1rem; }
 @media (max-width: 720px) { .award-feature { grid-template-columns: 1fr; text-align: center; } .award-desc { margin-inline: auto; } .award-chips { justify-content: center; } }
 @media (max-width: 860px) {
@@ -232,4 +242,14 @@ footer a:hover { text-decoration: underline; }
 
 @media (max-width: 720px) {
   .heatmap-intro { flex-direction: column; }
+}
+
+.closing-cta { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-6); margin-block: clamp(var(--space-7), 7vw, 5rem) 0; padding: clamp(1.5rem, 4vw, 2.5rem); border: 1px solid rgb(var(--pink-rgb) / 0.55); border-inline-start: 3px solid var(--cyan); border-radius: var(--radius-panel); background: var(--panel); }
+.closing-kicker { margin: 0 0 0.65rem; color: var(--acid); font-family: var(--mono); font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; }
+.closing-cta h2 { max-inline-size: 16ch; margin: 0; font-size: clamp(1.8rem, 1.35rem + 2vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; text-transform: none; }
+.closing-copy { max-inline-size: 56ch; margin-block-start: 0.75rem !important; color: var(--color-text-soft) !important; }
+.closing-cta-action { white-space: nowrap; }
+@media (max-width: 720px) {
+  .closing-cta { grid-template-columns: 1fr; gap: var(--space-4); }
+  .closing-cta-action { justify-self: start; }
 }

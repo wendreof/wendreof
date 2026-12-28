@@ -39,7 +39,16 @@
 
 * { box-sizing: border-box; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.55; }
+body {
+  margin: 0;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 42rem 30rem at 5% 42rem, rgb(var(--cyan-rgb) / 0.045), transparent 72%),
+    radial-gradient(ellipse 38rem 28rem at 95% 120rem, rgb(var(--pink-rgb) / 0.035), transparent 72%);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.55;
+}
 a { color: var(--pink); }
 :focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
 img { display: block; max-inline-size: 100%; block-size: auto; }
