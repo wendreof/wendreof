@@ -58,11 +58,11 @@
       <path d="M920 194 V230"/>
     </g>
 
-    <!-- chip A: Technologist 2016-2018, center x=200 -->
+    <!-- chip A: Graduação 2016-2018, center x=200 -->
     <g class="timeline-item study-a">
       <rect x="82" y="88" width="236" height="48" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.65"/>
       <text x="200" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#00f0ff">2016–2018</text>
-      <text x="200" y="127" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#e8ecf4">Tecnólogo · UNIFEOB</text>
+      <text x="200" y="127" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#e8ecf4">Graduação · UNIFEOB</text>
     </g>
     <!-- chip B: Mobile post-grad 2018-2019, center x=335 -->
     <g class="timeline-item study-b">

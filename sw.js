@@ -1,7 +1,10 @@
-var CACHE_NAME = "wendreof-profile-v40";
+var CACHE_NAME = "wendreof-profile-v59";
 var CORE_ASSETS = [
   "./",
   "./index.html",
+  "./vendor/cybercore.min.css",
+  "./vendor/cybercore-icons.svg",
+  "./vendor/cybercore-charts.umd.min.js",
   "./design-system.css",
   "./styles.css",
   "./resume.pdf",
@@ -15,7 +18,6 @@ var CORE_ASSETS = [
   "./images/certificates/famef-database-redacted.jpeg",
   "./images/certificates/ifsp-mobile-redacted.jpeg",
   "./images/certificates/unifeob-systems-redacted.jpeg",
-  "./images/certificates/csharp-foundational.jpeg",
   "./images/awards/legacy-award.jpeg"
 ];
 

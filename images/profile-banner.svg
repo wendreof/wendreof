@@ -134,7 +134,7 @@
         <use href="#nameLayer" xlink:href="#nameLayer"/>
       </g>
 
-      <text x="66" y="204" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a8b3cf">Software Engineer @ Webmotors • Applied AI Engineer</text>
+      <text x="66" y="204" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a8b3cf">Software Engineer @ Webmotors</text>
       <text x="66" y="226" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a8b3cf">Turning AI Into Reliable UX</text>
 
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold">

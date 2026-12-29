@@ -8,6 +8,11 @@ on:
     branches: ["master"]
     paths:
       - "index.html"
+      - "styles.css"
+      - "design-system.css"
+      - "vendor/**"
+      - "sw.js"
+      - "manifest.webmanifest"
       - "images/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:

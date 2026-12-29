@@ -4,7 +4,7 @@ GitHub profile repo: `README.md` renders at github.com/wendreof. Everything trac
 
 ## UI design
 
-- Before changing the site's UI or styles, read [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md). It defines the visual direction and component patterns; `design-system.css` is the source for token values and `styles.css` implements page components.
+- Before changing the site's UI or styles, read [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md). Visual language is Cybercore CSS 1.1.0 in `vendor/cybercore.min.css`; `design-system.css` owns page tokens/gutters and `styles.css` implements mobile-first layout.
 
 ## Non-negotiables
 
@@ -23,7 +23,7 @@ GitHub profile repo: `README.md` renders at github.com/wendreof. Everything trac
 ## Layout
 
 - `master` — the profile. `output` — `github-snake.svg` / `github-snake-dark.svg`, written only by `snake.yml`; read-only for agents.
-- `index.html` loads page styles from `styles.css`; keep the stylesheet listed in `sw.js` core assets and bump the cache version when changing cached assets.
+- `index.html` loads `vendor/cybercore.min.css`, then `design-system.css` and `styles.css`; icons come from `vendor/cybercore-icons.svg` and charts from `vendor/cybercore-charts.umd.min.js`. Keep those files listed in `sw.js` core assets and bump the cache version when changing cached assets.
 - PWA files are `manifest.webmanifest`, `sw.js`, and `images/icon.svg`.
 - `.github/workflows/waka.yml` — daily stats commit. Secrets: `WAKATIME_API_KEY` (WakaTime **OAuth** token; account API keys get 403) and `GH_TOKEN` (classic PAT with `repo`+`user`; the default Actions token fails `GET /user`). Its `-blue` badge color is hardcoded upstream — theming requires a post-step.
 - `.github/workflows/snake.yml` — daily `37 3 * * *` + on push; publishes to `output`.

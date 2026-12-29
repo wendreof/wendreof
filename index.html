@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="en-US" data-theme="ice">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="text-scale" content="scale" />
   <title>Wendreo Fernandes — Software Engineer @ Webmotors</title>
-  <meta name="description" content="Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil." />
-  <meta name="theme-color" content="#0B0D14" />
+  <meta name="description" content="Software Engineer @ Webmotors. Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil." />
+  <meta name="theme-color" content="#0d0e14" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black" />
@@ -15,577 +15,660 @@
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="apple-touch-icon" href="./images/icon.svg" />
   <meta property="og:title" content="Wendreo Fernandes — Software Engineer @ Webmotors" />
-  <meta property="og:description" content="Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX" />
+  <meta property="og:description" content="Software Engineer @ Webmotors. Turning AI Into Reliable UX" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://wendreof.github.io/wendreof/images/profile-banner.svg" />
   <meta property="og:url" content="https://wendreof.github.io/wendreof/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Wendreo Fernandes — Software Engineer @ Webmotors" />
-  <meta name="twitter:description" content="Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX" />
+  <meta name="twitter:description" content="Software Engineer @ Webmotors. Turning AI Into Reliable UX" />
   <meta name="twitter:image" content="https://wendreof.github.io/wendreof/images/profile-banner.svg" />
   <link rel="icon" href="https://1.gravatar.com/avatar/4f6888d3cd05599256cc49971155652df375925e43f5384d0866bad0d4998668?size=64" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Exo+2:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="./vendor/cybercore.min.css" />
   <link rel="stylesheet" href="./design-system.css" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="top">
-    <div class="bar">
-      <a class="brand" href="#top"><img class="avatar" src="https://1.gravatar.com/avatar/4f6888d3cd05599256cc49971155652df375925e43f5384d0866bad0d4998668?size=256" alt="" width="40" height="40" />WENDREO_</a>
-      <nav class="site-map" aria-labelledby="site-map-title">
-        <button class="site-map-toggle" type="button" popovertarget="site-map-links" popovertargetaction="toggle" aria-controls="site-map-links">
-          <span data-i18n="siteMapMenu">Menu</span>
+  <a class="skip-link cyber-btn cyber-btn--filled" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
+
+  <nav class="cyber-nav site-nav" aria-label="Primary" data-i18n-aria-label="navPrimary">
+    <a class="cyber-nav__brand" href="#top">
+      <span class="cyber-avatar brand-avatar">
+        <img src="https://1.gravatar.com/avatar/4f6888d3cd05599256cc49971155652df375925e43f5384d0866bad0d4998668?size=256" alt="" width="36" height="36" />
+      </span>
+      WENDREO
+    </a>
+    <button class="cyber-nav__toggle" type="button" popovertarget="site-menu" aria-controls="site-menu" aria-label="Menu" data-i18n-aria-label="siteMapMenu">
+      <span class="cyber-nav__toggle-bar"></span>
+      <span class="cyber-nav__toggle-bar"></span>
+      <span class="cyber-nav__toggle-bar"></span>
+    </button>
+    <div class="cyber-nav__menu" id="site-menu" popover>
+      <ul class="cyber-nav__links">
+        <li><a class="cyber-nav__link" href="#top"><span data-i18n="navOverview">Overview</span></a></li>
+        <li><a class="cyber-nav__link" href="#experience"><span data-i18n="navExperience">Experience</span></a></li>
+        <li><a class="cyber-nav__link" href="#career"><span data-i18n="navCareer">Career Path</span></a></li>
+        <li><a class="cyber-nav__link" href="#stack"><span data-i18n="navStack">Stack</span></a></li>
+        <li><a class="cyber-nav__link" href="#projects"><span data-i18n="navProjects">Some projects</span></a></li>
+        <li><a class="cyber-nav__link" href="#education"><span data-i18n="navEducation">Education</span></a></li>
+        <li><a class="cyber-nav__link" href="#activity"><span data-i18n="navActivity">Activity</span></a></li>
+        <li><a class="cyber-nav__link" href="#credentials"><span data-i18n="navCred">Credentials</span></a></li>
+      </ul>
+      <div class="cyber-nav__actions nav-tools">
+        <fieldset class="cyber-segmented">
+          <legend class="cyber-sr-only">Language / Idioma</legend>
+          <label class="cyber-segmented__option"><input type="radio" name="lang" value="en" checked /> EN</label>
+          <label class="cyber-segmented__option"><input type="radio" name="lang" value="pt" /> PT</label>
+        </fieldset>
+        <button class="cyber-btn cyber-btn--sm cyber-tooltip" type="button" data-command-open data-tooltip="Ctrl K" aria-haspopup="dialog">
+          <span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-search"/></svg></span>
+          <span data-i18n="commandMenu">Command</span>
         </button>
-        <div class="site-map-links" id="site-map-links">
-          <p class="site-map-title" id="site-map-title" data-i18n="siteMapTitle">On this page</p>
-          <a href="#top"><span class="nav-index">00</span><span data-i18n="navOverview">Overview</span></a>
-          <a href="#experience"><span class="nav-index">01</span><span data-i18n="navExperience">Experience</span></a>
-          <a href="#career"><span class="nav-index">02</span><span data-i18n="navCareer">Career Path</span></a>
-          <a href="#stack"><span class="nav-index">03</span><span data-i18n="navStack">Stack</span></a>
-          <a href="#projects"><span class="nav-index">04</span><span data-i18n="navProjects">Some projects</span></a>
-          <a href="#education"><span class="nav-index">05</span><span data-i18n="navEducation">Education</span></a>
-          <a href="#activity"><span class="nav-index">06</span><span data-i18n="navActivity">Activity</span></a>
-          <a href="#credentials"><span class="nav-index">07</span><span data-i18n="navCred">Credentials</span></a>
-        </div>
-      </nav>
-      <button class="hud-control command-trigger" type="button" data-command-open aria-haspopup="dialog">
-        <span data-i18n="commandMenu">Command</span><kbd>Ctrl K</kbd>
-      </button>
-      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
-        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN-US</button>
-        <button type="button" class="lang-btn" data-set-lang="pt" aria-pressed="false">PT-BR</button>
+        <a class="cyber-btn cyber-btn--sm" href="./resume.pdf" download="resume.pdf" aria-label="Résumé (PDF)" data-i18n-aria-label="pdfBtn">
+          <span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-download"/></svg></span>
+          <span data-i18n="pdfBtn">Résumé (PDF)</span>
+        </a>
       </div>
-      <a class="btn" href="./resume.pdf" download="resume.pdf" aria-label="Résumé (PDF)" data-i18n-aria-label="pdfBtn">
-        <span class="pdf-full" data-i18n="pdfBtn">Résumé (PDF)</span><span class="pdf-short" aria-hidden="true">PDF</span>
-      </a>
     </div>
-  </header>
+  </nav>
 
   <main id="main-content" tabindex="-1">
-    <div class="hero" id="top" tabindex="-1">
+    <div class="hero cyber-scanlines cyber-scanlines--fine" id="top" tabindex="-1">
       <img class="hero-bg" src="images/profile-banner.svg" alt="" width="1200" height="330" fetchpriority="high" />
-      <div class="hero-content">
-        <div class="hero-main">
-          <p class="system-status"><span aria-hidden="true">▮</span> <span data-i18n="systemStatus">SYSTEM ONLINE</span></p>
-          <h1 data-i18n-html="heroTitle">Software Engineer<span class="dot">.</span><br />Applied AI Engineer<span class="dot">.</span></h1>
-          <p class="location" data-i18n="heroLocation">Greater Campinas, Brazil · Turning AI Into Reliable UX</p>
-          <div class="links">
-            <a class="btn solid" href="https://www.linkedin.com/in/wendreof">LinkedIn</a>
-            <a class="btn" href="https://github.com/wendreof">GitHub</a>
-            <a class="btn" href="https://medium.com/@wendreof">Medium</a>
-          </div>
-        </div>
-        <div class="hero-side" aria-hidden="true">
-          <p>.NET<br />AWS<br />SQL<br />A.I.<br />Clean Code<br />Observability<br />&amp; Data</p>
+      <div class="hero-content wrap">
+        <p class="cyber-status"><span class="cyber-status__dot" aria-hidden="true"></span> <span data-i18n="systemStatus">SYSTEM ONLINE</span></p>
+        <h1 class="cyber-heading" data-i18n-html="heroTitle">Software Engineer<span>.</span></h1>
+        <p class="hero-copy" data-i18n="heroLocation">Greater Campinas, Brazil · Turning AI Into Reliable UX</p>
+        <div class="hero-actions">
+          <a class="cyber-btn cyber-btn--filled" href="https://www.linkedin.com/in/wendreof">LinkedIn <span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+          <a class="cyber-btn" href="https://github.com/wendreof">GitHub <span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+          <a class="cyber-btn cyber-btn--ghost" href="https://medium.com/@wendreof">Medium <span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
         </div>
       </div>
     </div>
 
     <div class="wrap">
-      <div class="tech-highlights">
-        <p class="tech-highlights-label" id="tech-highlights-title" data-i18n="techHighlights">Featured technologies</p>
-        <div class="tech-highlights-scroll" role="region" tabindex="0" aria-labelledby="tech-highlights-title">
-          <ul class="tech-highlights-list">
-            <li>.NET</li>
-            <li>C#</li>
-            <li>AWS</li>
-            <li>Amazon Bedrock</li>
-            <li>TypeScript</li>
-            <li>Flutter</li>
-            <li>PostgreSQL</li>
-            <li>Databricks</li>
+      <div class="cyber-marquee tech-marquee" role="region" aria-labelledby="tech-highlights-title">
+        <p class="cyber-sr-only" id="tech-highlights-title" data-i18n="techHighlights">Featured technologies</p>
+        <div class="cyber-marquee__track">
+          <ul class="cyber-marquee__group">
+            <li>.NET</li><li>C#</li><li>AWS</li><li>Amazon Bedrock</li><li>TypeScript</li><li>Flutter</li><li>PostgreSQL</li><li>Databricks</li>
+          </ul>
+          <ul class="cyber-marquee__group" aria-hidden="true">
+            <li>.NET</li><li>C#</li><li>AWS</li><li>Amazon Bedrock</li><li>TypeScript</li><li>Flutter</li><li>PostgreSQL</li><li>Databricks</li>
           </ul>
         </div>
-      </div>
-      <p class="about" data-i18n-html="about">
-        Software engineer with <strong>9+ years</strong> building products in <strong>.NET, C# and AWS</strong>. At
-        <strong>Webmotors</strong> I work on Cockpit, University and Subscription — backend services used by thousands
-        of users, the Cockpit Wallet, and a migration of legacy systems to <strong>.NET 10</strong>. Before that, at
-        <strong>Credisan (Cooperativa Ailos)</strong>, I shipped a Flutter finance app to Google Play and the App Store
-        and integrated <strong>Pix, Open Finance and DDA</strong>.
-      </p>
-
-      <div class="stats" aria-label="Career highlights">
-        <div class="stat">
-          <div class="num" aria-hidden="true"><span data-count="9">9</span><span class="plus">+</span></div>
-          <span class="visually-hidden">9+</span>
-          <div class="lbl" data-i18n="statYears">Years shipping</div>
-        </div>
-        <div class="stat">
-          <div class="num" aria-hidden="true"><span class="plus">+</span><span data-count="43">43</span></div>
-          <span class="visually-hidden">+43</span>
-          <div class="lbl" data-i18n="statTechs">Technologies</div>
-        </div>
-        <div class="stat">
-          <div class="num" aria-hidden="true"><span data-count="4">4</span></div>
-          <span class="visually-hidden">4</span>
-          <div class="lbl" data-i18n="statEmp">Employers</div>
-        </div>
-        <div class="stat">
-          <div class="num" aria-hidden="true"><span data-count="4">4</span></div>
-          <span class="visually-hidden">4</span>
-          <div class="lbl" data-i18n="statEducation">Academic qualifications</div>
-        </div>
+        <label class="cyber-chip"><input type="checkbox" /> <span data-i18n="marqueePause">Stop feed</span></label>
       </div>
 
-      <section id="experience" aria-labelledby="experience-h" tabindex="-1">
-        <h2 id="experience-h"><span class="slash">//</span> <span data-i18n="expTitle">Experience</span></h2>
-        <div class="cards">
-          <article class="card">
-            <p class="when" data-i18n="exp1When">Jul 2023 — Present</p>
-            <h3 data-i18n="exp1Title">Software Engineer · Webmotors</h3>
-            <p class="org" data-i18n="orgSP">São Paulo, Brazil</p>
-            <ul>
-              <li data-i18n="exp1b1">Backend services for Cockpit, University and Subscription used by thousands of users; legacy migration to .NET 10.</li>
-              <li data-i18n="exp1b2">Built the Cockpit Wallet (balance, transactions, statement, purchases, invoice discount, balance exchange).</li>
-              <li data-i18n="exp1b3">Applied AI with Amazon Bedrock and AgentCore; Jenkins CI/CD and Databricks visualizations.</li>
-            </ul>
-            <p class="tags">.NET · C# · AWS · Bedrock · AgentCore</p>
+      <section class="cyber-hud about-panel cyber-reveal" aria-labelledby="about-title">
+        <h2 class="cyber-hud__label" id="about-title"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-user"/></svg></span> <span data-i18n="aboutTitle">Identity</span></h2>
+        <p class="about-copy" data-i18n-html="about">
+          Software engineer with <strong>9+ years</strong> building products in <strong>.NET, C# and AWS</strong>. At
+          <strong>Webmotors</strong> I work on Cockpit, University and Subscription — backend services used by thousands
+          of users, the Cockpit Wallet, and a migration of legacy systems to <strong>.NET 10</strong>. Before that, at
+          <strong>Credisan (Cooperativa Ailos)</strong>, I shipped a Flutter finance app to Google Play and the App Store
+          and integrated <strong>Pix, Open Finance and DDA</strong>.
+        </p>
+        <div class="cyber-terminal cyber-terminal--sm">
+          <div class="cyber-terminal__header">
+            <span class="cyber-terminal__dot cyber-terminal__dot--red"></span>
+            <span class="cyber-terminal__dot cyber-terminal__dot--yellow"></span>
+            <span class="cyber-terminal__dot cyber-terminal__dot--green"></span>
+            <span class="cyber-terminal__title">wendreo://profile</span>
+          </div>
+          <div class="cyber-terminal__body">
+            <div class="cyber-terminal__line"><span class="cyber-terminal__prompt">$</span><span class="cyber-terminal__command">whoami</span></div>
+            <div class="cyber-terminal__line cyber-terminal__line--success">Software Engineer @ Webmotors</div>
+            <div class="cyber-terminal__line cyber-terminal__line--info">.NET · AWS · Applied AI</div>
+          </div>
+        </div>
+      </section>
+
+      <dl class="cyber-stat-group stats-grid" aria-label="Career highlights" data-i18n-aria-label="careerHighlights">
+        <div class="cyber-stat cyber-stat--tile">
+          <dt class="cyber-stat__label" data-i18n="statYears">Years shipping</dt>
+          <dd class="cyber-stat__value"><span data-count="9">9</span><span class="cyber-stat__unit">+</span></dd>
+        </div>
+        <div class="cyber-stat cyber-stat--tile">
+          <dt class="cyber-stat__label" data-i18n="statTechs">Technologies</dt>
+          <dd class="cyber-stat__value"><span class="cyber-stat__unit">+</span><span data-count="43">43</span></dd>
+        </div>
+        <div class="cyber-stat cyber-stat--tile">
+          <dt class="cyber-stat__label" data-i18n="statEmp">Employers</dt>
+          <dd class="cyber-stat__value"><span data-count="4">4</span></dd>
+        </div>
+        <div class="cyber-stat cyber-stat--tile">
+          <dt class="cyber-stat__label" data-i18n="statEducation">Academic qualifications</dt>
+          <dd class="cyber-stat__value"><span data-count="4">4</span></dd>
+        </div>
+      </dl>
+
+      <section class="section-block" id="experience" aria-labelledby="experience-h" tabindex="-1">
+        <h2 id="experience-h" class="cyber-heading"><span data-i18n="expTitle">Experience</span></h2>
+        <div class="card-grid">
+          <article class="cyber-card cyber-card--interactive job-card cyber-reveal">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-code"/></svg></span></span>
+              <span class="cyber-card__title" data-i18n="exp1Title">Software Engineer · Webmotors</span>
+              <span class="cyber-card__badge">LIVE</span>
+            </div>
+            <div class="cyber-card__body">
+              <p class="cyber-card__subtitle" data-i18n="exp1When">Jul 2023 — Present</p>
+              <p data-i18n="orgSP">São Paulo, Brazil</p>
+              <ul>
+                <li data-i18n="exp1b1">Backend services for Cockpit, University and Subscription used by thousands of users; legacy migration to .NET 10.</li>
+                <li data-i18n="exp1b2">Built the Cockpit Wallet (balance, transactions, statement, purchases, invoice discount, balance exchange).</li>
+                <li data-i18n="exp1b3">Applied AI with Amazon Bedrock and AgentCore; Jenkins CI/CD and Databricks visualizations.</li>
+              </ul>
+            </div>
+            <div class="cyber-card__footer chip-row">
+              <span class="cyber-chip">.NET</span><span class="cyber-chip">C#</span><span class="cyber-chip">AWS</span><span class="cyber-chip">Bedrock</span><span class="cyber-chip">AgentCore</span>
+            </div>
           </article>
-          <article class="card">
-            <p class="when" data-i18n="exp2When">Mar 2019 — Jul 2023</p>
-            <h3 data-i18n="exp2Title">Software Developer · Credisan — Cooperativa Ailos</h3>
-            <p class="org">São João da Boa Vista, SP</p>
-            <ul>
-              <li data-i18n="exp2b1">Developed and maintained the Credisan Finance app in Flutter (Android &amp; iOS), published on Google Play and the App Store with CI/CD.</li>
-              <li data-i18n="exp2b2">Integrated Pix, Open Finance and DDA (Débito Direto Autorizado) into secure, real-time financial flows.</li>
-            </ul>
-            <p class="tags">Flutter · Dart · .NET · Pix · Open Finance</p>
+          <article class="cyber-card job-card cyber-reveal">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-chip"/></svg></span></span>
+              <span class="cyber-card__title" data-i18n="exp2Title">Software Developer · Credisan — Cooperativa Ailos</span>
+            </div>
+            <div class="cyber-card__body">
+              <p class="cyber-card__subtitle" data-i18n="exp2When">Mar 2019 — Jul 2023</p>
+              <p>São João da Boa Vista, SP</p>
+              <ul>
+                <li data-i18n="exp2b1">Developed and maintained the Credisan Finance app in Flutter (Android &amp; iOS), published on Google Play and the App Store with CI/CD.</li>
+                <li data-i18n="exp2b2">Integrated Pix, Open Finance and DDA (Débito Direto Autorizado) into secure, real-time financial flows.</li>
+              </ul>
+            </div>
+            <div class="cyber-card__footer chip-row">
+              <span class="cyber-chip">Flutter</span><span class="cyber-chip">Dart</span><span class="cyber-chip">Pix</span><span class="cyber-chip">Android</span><span class="cyber-chip">iOS</span><span class="cyber-chip">Git</span><span class="cyber-chip">.NET</span><span class="cyber-chip">C#</span><span class="cyber-chip">VB.NET</span>
+            </div>
           </article>
-          <article class="card">
-            <p class="when" data-i18n="exp3When">Jan 2019 — Sep 2021</p>
-            <h3 data-i18n="exp3Title">Jr. Mobile Developer · WM Digital Techs</h3>
-            <p class="org">Vargem Grande do Sul, SP</p>
-            <ul>
-              <li data-i18n="exp3b1">Food delivery Android app.</li>
-              <li data-i18n="exp3b2">Portal Amazonas — Flutter app for Android and iOS.</li>
-            </ul>
-            <p class="tags">Flutter · Android · iOS</p>
+          <article class="cyber-card job-card cyber-reveal">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-chip"/></svg></span></span>
+              <span class="cyber-card__title" data-i18n="exp3Title">Jr. Mobile Developer · WM Digital Techs</span>
+            </div>
+            <div class="cyber-card__body">
+              <p class="cyber-card__subtitle" data-i18n="exp3When">Jan 2019 — Sep 2021</p>
+              <p>Vargem Grande do Sul, SP</p>
+              <ul>
+                <li data-i18n="exp3b1">Food delivery Android app.</li>
+                <li data-i18n="exp3b2">Portal Amazonas — Flutter app for Android and iOS.</li>
+              </ul>
+            </div>
+            <div class="cyber-card__footer chip-row">
+              <span class="cyber-chip">Flutter</span><span class="cyber-chip">Android</span><span class="cyber-chip">iOS</span><span class="cyber-chip">Git</span>
+            </div>
           </article>
-          <article class="card">
-            <p class="when" data-i18n="exp4When">Dec 2016 — Feb 2019</p>
-            <h3 data-i18n="exp4Title">IT Intern → Junior Systems Analyst · Perfect Flight</h3>
-            <p class="org">São João da Boa Vista, SP</p>
-            <ul>
-              <li data-i18n="exp4b1">Institutional website and geo platform.</li>
-              <li data-i18n="exp4b2">Promoted from intern to junior analyst over 2+ years.</li>
-            </ul>
-            <p class="tags">PHP · MySQL · Git</p>
+          <article class="cyber-card job-card cyber-reveal">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-terminal"/></svg></span></span>
+              <span class="cyber-card__title" data-i18n="exp4Title">IT Intern → Junior Systems Analyst · Perfect Flight</span>
+            </div>
+            <div class="cyber-card__body">
+              <p class="cyber-card__subtitle" data-i18n="exp4When">Dec 2016 — Feb 2019</p>
+              <p>São João da Boa Vista, SP</p>
+              <ul>
+                <li data-i18n="exp4b1">Institutional website and geo platform.</li>
+                <li data-i18n="exp4b2">Promoted from intern to junior analyst over 2+ years.</li>
+              </ul>
+            </div>
+            <div class="cyber-card__footer chip-row">
+              <span class="cyber-chip">PHP</span><span class="cyber-chip">MySQL</span><span class="cyber-chip">Git</span>
+            </div>
           </article>
         </div>
       </section>
 
-      <section id="career" aria-labelledby="career-h" tabindex="-1">
-        <h2 id="career-h"><span class="slash">//</span> <span data-i18n="careerTitle">Career Path</span></h2>
-        <figure class="timeline">
-          <img src="images/career-timeline.svg" width="1200" height="420" loading="lazy" data-i18n-src="careerSrc" data-i18n-alt="careerAlt" alt="Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Perfect Flight (2016-2019), WM Digital Techs (2019-2021) overlapping Credisan/Ailos (2019-2023), then Webmotors (2023-present)." />
-        </figure>
+      <section class="section-block" id="career" aria-labelledby="career-h" tabindex="-1">
+        <h2 id="career-h" class="cyber-heading"><span data-i18n="careerTitle">Career Path</span></h2>
+        <ol class="cyber-timeline" role="list">
+          <li class="cyber-timeline__item cyber-timeline__item--done">
+            <time class="cyber-timeline__time" datetime="2016">2016–2018</time>
+            <p class="cyber-timeline__title" data-i18n="career1Title">Undergraduate · UNIFEOB</p>
+            <p class="timeline-note" data-i18n="career1Note">Systems Analysis and Development, while interning at Perfect Flight.</p>
+          </li>
+          <li class="cyber-timeline__item cyber-timeline__item--done">
+            <time class="cyber-timeline__time" datetime="2018">2018–2019</time>
+            <p class="cyber-timeline__title" data-i18n="career2Title">Post-grad · IFSP</p>
+            <p class="timeline-note" data-i18n="career2Note">Mobile Applications Development.</p>
+          </li>
+          <li class="cyber-timeline__item cyber-timeline__item--done">
+            <time class="cyber-timeline__time" datetime="2019">2019–2023</time>
+            <p class="cyber-timeline__title" data-i18n="career3Title">Mobile and finance apps</p>
+            <p class="timeline-note" data-i18n="career3Note">WM Digital Techs, then Credisan / Ailos with Pix, Open Finance and DDA.</p>
+          </li>
+          <li class="cyber-timeline__item cyber-timeline__item--done">
+            <time class="cyber-timeline__time" datetime="2022">2022–2023</time>
+            <p class="cyber-timeline__title" data-i18n="career4Title">Post-grad · Senac</p>
+            <p class="timeline-note" data-i18n="career4Note">Cloud Computing.</p>
+          </li>
+          <li class="cyber-timeline__item" aria-current="step">
+            <time class="cyber-timeline__time" datetime="2023">2023 — now</time>
+            <p class="cyber-timeline__title" data-i18n="career5Title">Software Engineer · Webmotors</p>
+            <p class="timeline-note" data-i18n="career5Note">Cockpit Wallet, .NET 10 migration, Amazon Bedrock and AgentCore.</p>
+          </li>
+          <li class="cyber-timeline__item cyber-timeline__item--done">
+            <time class="cyber-timeline__time" datetime="2025">2025</time>
+            <p class="cyber-timeline__title" data-i18n="career6Title">Post-grad · FAMEF</p>
+            <p class="timeline-note" data-i18n="career6Note">Database Administration.</p>
+          </li>
+        </ol>
       </section>
 
-      <section id="stack" aria-labelledby="stack-h" tabindex="-1">
-        <h2 id="stack-h"><span class="slash">//</span> <span data-i18n="stackTitle">Stack</span></h2>
+      <section class="section-block" id="stack" aria-labelledby="stack-h" tabindex="-1">
+        <h2 id="stack-h" class="cyber-heading"><span data-i18n="stackTitle">Stack</span></h2>
+        <div class="cyber-hud stack-panel">
+          <p class="cyber-hud__label" data-i18n="orbitKicker">Connected stack map</p>
+          <p class="cyber-hud__meta" data-i18n="orbitTitle">Technology orbit</p>
+          <ul class="cyber-tree stack-tree" role="list" aria-label="Technology stack" data-i18n-aria-label="stackAria">
+            <li>
+              <details open>
+                <summary class="cyber-tree__row"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-cpu"/></svg></span><span class="cyber-tree__label" data-i18n="orbitCore">Core runtime</span> <span class="cyber-tree__meta">.NET · C#</span></summary>
+                <ul role="list">
+                  <li>
+                    <details open>
+                      <summary class="cyber-tree__row"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-server"/></svg></span><span class="cyber-tree__label" data-i18n="stackGroupBackend">Backend</span></summary>
+                      <ul role="list">
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">ASP.NET Core</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Worker Service</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">REST APIs</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Microservices</span></span></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details>
+                      <summary class="cyber-tree__row"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-cloud"/></svg></span><span class="cyber-tree__label" data-i18n="stackGroupCloud">Cloud</span></summary>
+                      <ul role="list">
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">AWS</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Amazon ECS</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">CloudFormation</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Lambda</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">S3</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">SQS</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">SNS</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">CloudFront</span></span></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details>
+                      <summary class="cyber-tree__row"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-zap"/></svg></span><span class="cyber-tree__label" data-i18n="stackGroupAi">AI tools</span></summary>
+                      <ul role="list">
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Amazon Bedrock</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">AgentCore</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Claude Code</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Cursor AI</span></span></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details>
+                      <summary class="cyber-tree__row"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-database"/></svg></span><span class="cyber-tree__label" data-i18n="stackGroupData">Data</span></summary>
+                      <ul role="list">
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">PostgreSQL</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Databricks</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">SQL Server</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">MySQL</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">DynamoDB</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">MongoDB</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Firebird</span></span></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details>
+                      <summary class="cyber-tree__row"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-git-branch"/></svg></span><span class="cyber-tree__label" data-i18n="stackGroupDevops">DevOps &amp; CI</span></summary>
+                      <ul role="list">
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Docker</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Jenkins</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">GitHub Actions</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">GitLab CI</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Git</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">GitHub</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Jira</span></span></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details>
+                      <summary class="cyber-tree__row"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-eye"/></svg></span><span class="cyber-tree__label" data-i18n="stackGroupObservability">Observability</span></summary>
+                      <ul role="list">
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Datadog</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Grafana</span></span></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details>
+                      <summary class="cyber-tree__row"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-chip"/></svg></span><span class="cyber-tree__label" data-i18n="stackGroupMobile">Mobile</span></summary>
+                      <ul role="list">
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Flutter</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Dart</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">TypeScript</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Android</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">iOS</span></span></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details>
+                      <summary class="cyber-tree__row"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-check"/></svg></span><span class="cyber-tree__label" data-i18n="stackGroupQuality">Quality</span></summary>
+                      <ul role="list">
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">xUnit</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">SonarQube</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Clean Code</span></span></li>
+                        <li><span class="cyber-tree__row"><span class="cyber-tree__label">Infrastructure as Code</span></span></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-        <article class="stack-orbit-panel" aria-labelledby="orbit-title">
-          <header class="orbit-header">
-            <p data-i18n="orbitKicker">Connected stack map</p>
-            <h3 id="orbit-title" data-i18n="orbitTitle">Technology orbit</h3>
-          </header>
-          <div class="orbit-canvas">
-            <div class="orbit-map">
-              <svg class="orbit-connectors orbit-connectors-wide" viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true">
-                <path class="orbit-wire orbit-wire-cyan" d="M440 350H390L365 325V270H300"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M500 320V255"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M560 350H610L635 325V270H700"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M420 400H300"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M580 400H700"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M440 450H390L365 475V530H300"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M500 480V545"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M560 450H610L635 475V530H700"></path>
-                <circle class="orbit-wire-dot" cx="500" cy="400" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="365" cy="325" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="255" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="635" cy="325" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="300" cy="400" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="700" cy="400" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="365" cy="475" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="545" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="635" cy="475" r="4"></circle>
-              </svg>
-              <svg class="orbit-connectors orbit-connectors-tablet" viewBox="0 0 1000 1300" preserveAspectRatio="none" aria-hidden="true">
-                <path class="orbit-wire orbit-wire-cyan" d="M500 135V1170"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M500 300H480L460 320"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M500 300H520L540 320"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M500 565H480L460 585"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M500 565H520L540 585"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M500 830H480L460 850"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M500 830H520L540 850"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M500 1095H480L460 1115"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M500 1095H520L540 1115"></path>
-                <circle class="orbit-wire-dot" cx="500" cy="300" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="565" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="830" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="1095" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="460" cy="320" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="540" cy="320" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="460" cy="585" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="540" cy="585" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="460" cy="850" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="540" cy="850" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="460" cy="1115" r="4"></circle>
-                <circle class="orbit-wire-dot" cx="540" cy="1115" r="4"></circle>
-              </svg>
-              <svg class="orbit-connectors orbit-connectors-compact" viewBox="0 0 1000 2040" preserveAspectRatio="none" aria-hidden="true">
-                <path class="orbit-wire orbit-wire-cyan" d="M500 140V1930"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M500 295H420L395 315H80"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M500 525H580L605 545H920"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M500 755H420L395 775H80"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M500 985H580L605 1005H920"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M500 1215H420L395 1235H80"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M500 1445H580L605 1465H920"></path>
-                <path class="orbit-wire orbit-wire-magenta" d="M500 1675H420L395 1695H80"></path>
-                <path class="orbit-wire orbit-wire-cyan" d="M500 1905H580L605 1925H920"></path>
-                <circle class="orbit-wire-dot" cx="500" cy="295" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="525" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="755" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="985" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="1215" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="1445" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="1675" r="5"></circle>
-                <circle class="orbit-wire-dot" cx="500" cy="1905" r="5"></circle>
-              </svg>
-              <div class="orbit-ring orbit-ring-one" aria-hidden="true"></div>
-              <div class="orbit-ring orbit-ring-two" aria-hidden="true"></div>
-              <div class="orbit-satellite-grid">
-                <div class="orbit-core">
-                  <div class="orbit-core-content">
-                    <span data-i18n="orbitCore">Core runtime</span>
-                    <strong>.NET</strong>
-                    <strong>C#</strong>
-                  </div>
+      <section class="section-block" id="projects" aria-labelledby="projects-h" tabindex="-1">
+        <h2 id="projects-h" class="cyber-heading"><span data-i18n="projTitle">Some projects</span></h2>
+        <div class="project-grid">
+          <article class="cyber-card project-card project-card-lead cyber-reveal">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-file-code"/></svg></span></span>
+              <div class="project-heading">
+                <div class="project-title-row">
+                  <h3 class="cyber-card__title">Feira Boa</h3>
+                  <span class="cyber-badge cyber-badge--online" data-i18n="projectLive">Live</span>
                 </div>
-                <section class="orbit-satellite orbit-satellite-backend" aria-labelledby="orbit-backend-title">
-                  <div class="orbit-satellite-content">
-                    <h4 id="orbit-backend-title" data-i18n="stackGroupBackend">Backend</h4>
-                    <ul><li>ASP.NET Core</li><li>Worker Service</li><li>REST APIs</li><li>Microservices</li></ul>
-                  </div>
-                </section>
-                <section class="orbit-satellite orbit-satellite-cloud" aria-labelledby="orbit-cloud-title">
-                  <div class="orbit-satellite-content">
-                    <h4 id="orbit-cloud-title" data-i18n="stackGroupCloud">Cloud</h4>
-                    <ul><li>AWS</li><li>Amazon ECS</li><li>CloudFormation</li><li>Lambda</li><li>S3</li><li>SQS</li><li>SNS</li><li>CloudFront</li></ul>
-                  </div>
-                </section>
-                <section class="orbit-satellite orbit-satellite-ai" aria-labelledby="orbit-ai-title">
-                  <div class="orbit-satellite-content">
-                    <h4 id="orbit-ai-title" data-i18n="stackGroupAi">AI tools</h4>
-                    <ul><li>Amazon Bedrock</li><li>AgentCore</li><li>Claude Code</li><li>Cursor AI</li></ul>
-                  </div>
-                </section>
-                <section class="orbit-satellite orbit-satellite-data" aria-labelledby="orbit-data-title">
-                  <div class="orbit-satellite-content">
-                    <h4 id="orbit-data-title" data-i18n="stackGroupData">Data</h4>
-                    <ul><li>PostgreSQL</li><li>Databricks</li><li>SQL Server</li><li>MySQL</li><li>DynamoDB</li><li>MongoDB</li><li>Firebird</li></ul>
-                  </div>
-                </section>
-                <section class="orbit-satellite orbit-satellite-delivery" aria-labelledby="orbit-delivery-title">
-                  <div class="orbit-satellite-content">
-                    <h4 id="orbit-delivery-title" data-i18n="stackGroupDevops">DevOps &amp; CI</h4>
-                    <ul><li>Docker</li><li>Jenkins</li><li>GitHub Actions</li><li>GitLab CI</li><li>Git</li><li>GitHub</li><li>Jira</li></ul>
-                  </div>
-                </section>
-                <section class="orbit-satellite orbit-satellite-observability" aria-labelledby="orbit-observability-title">
-                  <div class="orbit-satellite-content">
-                    <h4 id="orbit-observability-title" data-i18n="stackGroupObservability">Observability</h4>
-                    <ul><li>Datadog</li><li>Grafana</li></ul>
-                  </div>
-                </section>
-                <section class="orbit-satellite orbit-satellite-mobile" aria-labelledby="orbit-mobile-title">
-                  <div class="orbit-satellite-content">
-                    <h4 id="orbit-mobile-title" data-i18n="stackGroupMobile">Mobile</h4>
-                    <ul><li>Flutter</li><li>Dart</li><li>TypeScript</li><li>Android</li><li>iOS</li><li>Google Play Store</li><li>Apple App Store</li></ul>
-                  </div>
-                </section>
-                <section class="orbit-satellite orbit-satellite-quality" aria-labelledby="orbit-quality-title">
-                  <div class="orbit-satellite-content">
-                    <div>
-                      <h4 id="orbit-quality-title" data-i18n="stackGroupQuality">Quality</h4>
-                      <ul><li>xUnit</li><li>SonarQube</li></ul>
-                    </div>
-                    <div>
-                      <h4 data-i18n="stackGroupConcepts">Concepts</h4>
-                      <ul><li>Distributed Systems</li><li>Serverless Architecture</li><li>Clean Code</li><li>Infrastructure as Code</li></ul>
-                    </div>
-                  </div>
-                </section>
+                <p class="cyber-card__subtitle" data-i18n="proj1Kicker">Grocery flyer comparison</p>
               </div>
             </div>
-          </div>
-        </article>
-      </section>
-
-      <section id="projects" aria-labelledby="projects-h" tabindex="-1">
-        <h2 id="projects-h"><span class="slash">//</span> <span data-i18n="projTitle">Some projects</span></h2>
-        <div class="cards project-grid">
-          <article class="card project-card project-card-featured project-card-lead">
-            <header class="project-card-header">
-              <p class="project-kicker" data-i18n="projectCaseStudy">Case study</p>
-              <h3>Feira Boa</h3>
-            </header>
-            <dl class="project-facts">
-              <div><dt data-i18n="projectUseCaseLabel">Use case</dt><dd data-i18n="proj1UseCase">Compare official flyers and catalogs from regional supermarkets.</dd></div>
-              <div><dt data-i18n="projectBuildLabel">Built</dt><dd data-i18n="proj1Build">Search and filters by product, store and price, with favorites and optional price alerts.</dd></div>
-              <div><dt data-i18n="projectOutcomeLabel">Outcome</dt><dd data-i18n="proj1Outcome">Public, installable PWA on Cloudflare Pages; TypeScript, MIT.</dd></div>
-            </dl>
-            <dl class="project-telemetry" aria-label="Project telemetry">
-              <div><dt data-i18n="telemetryAccess">Access</dt><dd>PUBLIC</dd></div>
-              <div><dt data-i18n="telemetryMode">Mode</dt><dd>PWA</dd></div>
-              <div><dt data-i18n="telemetryLicense">License</dt><dd>MIT</dd></div>
-            </dl>
-            <footer class="project-actions">
-              <a href="https://feira-boa.pages.dev" data-i18n="proj1Live">Live demo</a>
-              <a href="https://github.com/wendreof/feira-boa" data-i18n="proj1Source">Feira Boa source</a>
-            </footer>
-          </article>
-          <article class="card project-card project-card-featured">
-            <header class="project-card-header">
-              <p class="project-kicker" data-i18n="projectCaseStudy">Case study</p>
-              <h3>Credisan Finance</h3>
-            </header>
-            <dl class="project-facts">
-              <div><dt data-i18n="projectRoleLabel">Role</dt><dd data-i18n="proj3Role">Software Developer</dd></div>
-              <div><dt data-i18n="projectBuildLabel">Built</dt><dd data-i18n="proj3Build">Flutter app for Android and iOS, integrating Pix, Open Finance and DDA.</dd></div>
-              <div><dt data-i18n="projectOutcomeLabel">Outcome</dt><dd data-i18n="proj3Outcome">Published on Google Play and the App Store with CI/CD.</dd></div>
-            </dl>
-            <dl class="project-telemetry" aria-label="Project telemetry">
-              <div><dt data-i18n="telemetryPlatform">Platform</dt><dd>iOS / Android</dd></div>
-              <div><dt data-i18n="telemetryPayments">Payments</dt><dd>PIX / Open Finance</dd></div>
-              <div><dt data-i18n="telemetryDistribution">Distribution</dt><dd>App Stores</dd></div>
-            </dl>
-            <footer class="project-actions">
-              <a href="https://play.google.com/store/apps/details?id=br.com.credisan">Google Play</a>
-              <a href="https://apps.apple.com/br/app/credisan-pix/id1531922714">App Store</a>
-            </footer>
-          </article>
-          <article class="card project-card">
-            <h3>Ufo Theme</h3>
-            <p class="project-summary" data-i18n="proj2">Five VS Code themes: Varginha, Alien Green, Dark Blue, Dark and Light.</p>
-            <dl class="project-telemetry" aria-label="Project telemetry">
-              <div><dt data-i18n="telemetryOutput">Output</dt><dd>5 Themes</dd></div>
-              <div><dt data-i18n="telemetryTarget">Target</dt><dd>VS Code</dd></div>
-            </dl>
-            <footer class="project-actions">
-              <a href="https://marketplace.visualstudio.com/items?itemName=wendreof.ufo" data-i18n="proj2Marketplace">Ufo Theme Marketplace</a>
-              <a href="https://github.com/wendreof/ufo-theme" data-i18n="proj2Source">Ufo Theme source</a>
-            </footer>
-          </article>
-          <article class="card project-card">
-            <h3>WealthTrack</h3>
-            <p class="project-summary" data-i18n="proj4">Personal finance project in TypeScript, in active development.</p>
-            <dl class="project-telemetry" aria-label="Project telemetry">
-              <div><dt data-i18n="telemetryStatus">Status</dt><dd>ACTIVE</dd></div>
-              <div><dt data-i18n="telemetryLanguage">Language</dt><dd>TypeScript</dd></div>
-            </dl>
-            <footer class="project-actions">
-              <a href="https://github.com/wendreof/WealthTrack" data-i18n="proj4Source">WealthTrack source</a>
-            </footer>
-          </article>
-        </div>
-      </section>
-
-      <section id="education" aria-labelledby="education-h" tabindex="-1">
-        <h2 id="education-h"><span class="slash">//</span> <span data-i18n="eduTitle">Education</span></h2>
-        <div class="cards edu-grid">
-          <article class="card">
-            <p class="when">2025</p>
-            <h3 data-i18n="edu1">Post-grad · Database Administration</h3>
-            <p class="org">FAMEF</p>
-          </article>
-          <article class="card">
-            <p class="when">2022–2023</p>
-            <h3 data-i18n="edu2">Post-grad · Cloud Computing</h3>
-            <p class="org">Centro Universitário Senac SP</p>
-          </article>
-          <article class="card">
-            <p class="when">2018–2019</p>
-            <h3 data-i18n="edu3">Post-grad · Mobile Applications Development</h3>
-            <p class="org">IFSP</p>
-          </article>
-          <article class="card">
-            <p class="when">2016–2018</p>
-            <h3 data-i18n="edu4">Technologist · Systems Analysis and Development</h3>
-            <p class="org">UNIFEOB</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="activity" aria-labelledby="activity-h" tabindex="-1">
-        <h2 id="activity-h"><span class="slash">//</span> <span data-i18n="activityTitle">Activity</span></h2>
-        <div class="activity-grid">
-          <article class="card activity-card">
-            <header class="activity-card-head">
-              <p class="activity-source">WakaTime</p>
-              <h3 data-i18n="activityWakaTitle">Coding time</h3>
-            </header>
-            <dl class="activity-metrics">
-              <div>
-                <dt data-i18n="activityCodeTime">Total code time</dt>
-                <dd data-wakatime-code-time>4,886 hrs 19 mins</dd>
+            <div class="cyber-card__body">
+              <p data-i18n="proj1Summary">Compare official flyers and catalogs from regional supermarkets, with search and filters by product, store and price, favorites, and optional price alerts. Public, installable PWA on Cloudflare Pages.</p>
+              <div class="chip-row">
+                <span class="cyber-chip">PWA</span>
+                <span class="cyber-chip">TypeScript</span>
+                <span class="cyber-chip">MIT</span>
               </div>
-              <div>
-                <dt data-i18n="activityAiCodeTime">AI code time</dt>
-                <dd data-wakatime-ai-time>6 hrs 28 mins</dd>
-              </div>
-            </dl>
-            <p class="activity-updated"><span data-i18n="activityUpdated">Updated</span> <time datetime="2026-12-27T10:14:27Z" data-wakatime-updated>2026-12-27 10:14 UTC</time></p>
-            <p class="activity-note" data-i18n="activityFallback">Latest saved snapshot stays visible if refresh is unavailable.</p>
-          </article>
-          <article class="card activity-card">
-            <header class="activity-card-head">
-              <p class="activity-source">GitHub</p>
-              <h3 data-i18n="activityGithubTitle">Public profile stats</h3>
-            </header>
-            <dl class="activity-metrics">
-              <div>
-                <dt data-i18n="activityPublicRepos">Public repositories</dt>
-                <dd data-github-repos>70</dd>
-              </div>
-              <div>
-                <dt data-i18n="activityFollowers">Followers</dt>
-                <dd data-github-followers>63</dd>
-              </div>
-            </dl>
-            <p class="activity-updated"><span data-i18n="activityUpdated">Updated</span> <time datetime="2026-12-27T21:10:42Z" data-github-updated>2026-12-27 21:10 UTC</time></p>
-            <a class="activity-profile-link" href="https://github.com/wendreof" data-i18n="activityGithubLink">View GitHub profile ↗</a>
-          </article>
-        </div>
-      </section>
-
-      <section id="credentials" aria-labelledby="cred-h" tabindex="-1">
-        <h2 id="cred-h"><span class="slash">//</span> <span data-i18n="credTitle">Credentials &amp; Awards</span></h2>
-        <div class="award-feature">
-          <img class="award-trophy" src="images/awards/legacy-award.jpeg" width="660" height="1000" loading="lazy" data-i18n-alt="awardImageAlt" alt="Webmotors Legacy Award trophy for the Innovation category." />
-          <div>
-            <p class="award-kicker" data-i18n="awardKicker">Award · Innovation Category</p>
-            <h3 class="award-title" data-i18n="credTrophyTitle">Legacy Award — Innovation Category</h3>
-            <p class="award-meta" data-i18n="awardMeta">Webmotors · Financial Year 2025</p>
-            <p class="award-desc" data-i18n="awardDesc">Innovation category honoree at Webmotors in fiscal year 2025 — recognized in the company's Legacy Award program.</p>
-            <div class="award-chips">
-              <span data-i18n="awardChipInnovation">Innovation</span>
-              <span>Webmotors</span>
-              <span data-i18n="awardFiscalYear">Financial Year 2025</span>
             </div>
-            <p class="tags award-links"><a class="award-link" href="https://www.linkedin.com/in/wendreof" data-i18n="awardLink">LinkedIn profile ↗</a></p>
+            <div class="cyber-card__footer project-actions">
+              <a class="cyber-btn cyber-btn--sm cyber-btn--filled" href="https://feira-boa.pages.dev"><span data-i18n="proj1Live">Live demo</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+              <a class="cyber-btn cyber-btn--sm" href="https://github.com/wendreof/feira-boa"><span data-i18n="proj1Source">Feira Boa source</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
+          </article>
+          <article class="cyber-card project-card cyber-reveal">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-chip"/></svg></span></span>
+              <div class="project-heading">
+                <div class="project-title-row">
+                  <h3 class="cyber-card__title">Credisan Finance</h3>
+                  <span class="cyber-badge" data-i18n="projectCaseStudy">Case study</span>
+                </div>
+                <p class="cyber-card__subtitle" data-i18n="proj3Kicker">Android and iOS finance app</p>
+              </div>
+            </div>
+            <div class="cyber-card__body">
+              <p data-i18n="proj3Summary">Software Developer on the Flutter finance app for Android and iOS, integrating Pix, Open Finance and DDA. Published on Google Play and the App Store with CI/CD.</p>
+              <div class="chip-row">
+                <span class="cyber-chip">Flutter</span>
+                <span class="cyber-chip">Pix</span>
+                <span class="cyber-chip">Open Finance</span>
+                <span class="cyber-chip">Android</span>
+                <span class="cyber-chip">iOS</span>
+                <span class="cyber-chip">Git</span>
+              </div>
+            </div>
+            <div class="cyber-card__footer project-actions">
+              <a class="cyber-btn cyber-btn--sm" href="https://play.google.com/store/apps/details?id=br.com.credisan">Google Play <span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+              <a class="cyber-btn cyber-btn--sm" href="https://apps.apple.com/br/app/credisan-pix/id1531922714">App Store <span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
+          </article>
+          <article class="cyber-card project-card cyber-reveal">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-eye"/></svg></span></span>
+              <div class="project-heading">
+                <h3 class="cyber-card__title">Ufo Theme</h3>
+                <p class="cyber-card__subtitle" data-i18n="proj2Kicker">VS Code color themes</p>
+              </div>
+            </div>
+            <div class="cyber-card__body">
+              <p data-i18n="proj2">Five VS Code themes: Varginha, Alien Green, Dark Blue, Dark and Light.</p>
+              <div class="chip-row"><span class="cyber-chip">5 Themes</span><span class="cyber-chip">VS Code</span></div>
+            </div>
+            <div class="cyber-card__footer project-actions">
+              <a class="cyber-btn cyber-btn--sm" href="https://marketplace.visualstudio.com/items?itemName=wendreof.ufo"><span data-i18n="proj2Marketplace">Ufo Theme Marketplace</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+              <a class="cyber-btn cyber-btn--sm" href="https://github.com/wendreof/ufo-theme"><span data-i18n="proj2Source">Ufo Theme source</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
+          </article>
+          <article class="cyber-card project-card cyber-reveal">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-chart-bar"/></svg></span></span>
+              <div class="project-heading">
+                <div class="project-title-row">
+                  <h3 class="cyber-card__title">WealthTrack</h3>
+                  <span class="cyber-badge cyber-badge--yellow" data-i18n="projectActive">Active</span>
+                </div>
+                <p class="cyber-card__subtitle" data-i18n="proj4Kicker">In development</p>
+              </div>
+            </div>
+            <div class="cyber-card__body">
+              <p data-i18n="proj4">Personal finance project in TypeScript, in active development.</p>
+              <div class="chip-row"><span class="cyber-chip">TypeScript</span></div>
+            </div>
+            <div class="cyber-card__footer project-actions">
+              <a class="cyber-btn cyber-btn--sm" href="https://github.com/wendreof/WealthTrack"><span data-i18n="proj4Source">WealthTrack source</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="education" aria-labelledby="education-h" tabindex="-1">
+        <h2 id="education-h" class="cyber-heading"><span data-i18n="eduTitle">Education</span></h2>
+        <div class="edu-grid">
+          <article class="cyber-card cyber-reveal edu-card">
+            <div class="cyber-card__header"><span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-database"/></svg></span></span><span class="cyber-card__title" data-i18n="edu1">Post-grad · Database Administration</span></div>
+            <div class="cyber-card__body"><p class="cyber-card__subtitle">2025</p><p>FAMEF</p></div>
+            <div class="cyber-card__footer">
+              <button class="cyber-btn cyber-btn--sm edu-diploma-trigger" type="button" popovertarget="edu-diploma-1" popovertargetaction="show" aria-expanded="false" aria-controls="edu-diploma-1" data-i18n-aria-label="edu1Preview" aria-label="Preview Database Administration diploma"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-eye"/></svg></span><span data-i18n="eduDiplomaPreview">Preview diploma</span></button>
+            </div>
+            <div id="edu-diploma-1" class="edu-diploma-preview" popover="auto">
+              <img src="images/certificates/famef-database-redacted.jpeg" width="1123" height="711" loading="lazy" data-i18n-alt="certDatabaseAlt" alt="FAMEF postgraduate certificate in Database Administration. Personal ID redacted." />
+              <a class="cyber-btn cyber-btn--sm" href="images/certificates/famef-database-redacted.jpeg" target="_blank" rel="noopener"><span data-i18n="certDatabaseLink">View Database Administration certificate</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
+          </article>
+          <article class="cyber-card cyber-reveal edu-card">
+            <div class="cyber-card__header"><span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-cloud"/></svg></span></span><span class="cyber-card__title" data-i18n="edu2">Post-grad · Cloud Computing</span></div>
+            <div class="cyber-card__body"><p class="cyber-card__subtitle">2022–2023</p><p>Centro Universitário Senac SP</p></div>
+            <div class="cyber-card__footer">
+              <button class="cyber-btn cyber-btn--sm edu-diploma-trigger" type="button" popovertarget="edu-diploma-2" popovertargetaction="show" aria-expanded="false" aria-controls="edu-diploma-2" data-i18n-aria-label="edu2Preview" aria-label="Preview Cloud Computing diploma"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-eye"/></svg></span><span data-i18n="eduDiplomaPreview">Preview diploma</span></button>
+            </div>
+            <div id="edu-diploma-2" class="edu-diploma-preview" popover="auto">
+              <img src="images/certificates/senac-cloud-redacted.jpeg" width="974" height="498" loading="lazy" data-i18n-alt="certCloudAlt" alt="Senac postgraduate certificate in Cloud Computing. Personal details redacted." />
+              <a class="cyber-btn cyber-btn--sm" href="images/certificates/senac-cloud-redacted.jpeg" target="_blank" rel="noopener"><span data-i18n="certCloudLink">View Cloud Computing certificate</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
+          </article>
+          <article class="cyber-card cyber-reveal edu-card">
+            <div class="cyber-card__header"><span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-chip"/></svg></span></span><span class="cyber-card__title" data-i18n="edu3">Post-grad · Mobile Applications Development</span></div>
+            <div class="cyber-card__body"><p class="cyber-card__subtitle">2018–2019</p><p>IFSP</p></div>
+            <div class="cyber-card__footer">
+              <button class="cyber-btn cyber-btn--sm edu-diploma-trigger" type="button" popovertarget="edu-diploma-3" popovertargetaction="show" aria-expanded="false" aria-controls="edu-diploma-3" data-i18n-aria-label="edu3Preview" aria-label="Preview Mobile Applications diploma"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-eye"/></svg></span><span data-i18n="eduDiplomaPreview">Preview diploma</span></button>
+            </div>
+            <div id="edu-diploma-3" class="edu-diploma-preview" popover="auto">
+              <img src="images/certificates/ifsp-mobile-redacted.jpeg" width="1286" height="909" loading="lazy" data-i18n-alt="certMobileAlt" alt="IFSP postgraduate certificate in Mobile Applications Development. Personal details redacted." />
+              <a class="cyber-btn cyber-btn--sm" href="images/certificates/ifsp-mobile-redacted.jpeg" target="_blank" rel="noopener"><span data-i18n="certMobileLink">View Mobile Applications certificate</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
+          </article>
+          <article class="cyber-card cyber-reveal edu-card">
+            <div class="cyber-card__header"><span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-code"/></svg></span></span><span class="cyber-card__title" data-i18n="edu4">Undergraduate · Systems Analysis and Development</span></div>
+            <div class="cyber-card__body"><p class="cyber-card__subtitle">2016–2018</p><p>UNIFEOB</p></div>
+            <div class="cyber-card__footer">
+              <button class="cyber-btn cyber-btn--sm edu-diploma-trigger" type="button" popovertarget="edu-diploma-4" popovertargetaction="show" aria-expanded="false" aria-controls="edu-diploma-4" data-i18n-aria-label="edu4Preview" aria-label="Preview Systems Analysis diploma"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-eye"/></svg></span><span data-i18n="eduDiplomaPreview">Preview diploma</span></button>
+            </div>
+            <div id="edu-diploma-4" class="edu-diploma-preview" popover="auto">
+              <img src="images/certificates/unifeob-systems-redacted.jpeg" width="1280" height="905" loading="lazy" data-i18n-alt="certSystemsAlt" alt="UNIFEOB undergraduate certificate in Systems Analysis and Development. Personal ID redacted." />
+              <a class="cyber-btn cyber-btn--sm" href="images/certificates/unifeob-systems-redacted.jpeg" target="_blank" rel="noopener"><span data-i18n="certSystemsLink">View Systems Analysis certificate</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="activity" aria-labelledby="activity-h" tabindex="-1">
+        <h2 id="activity-h" class="cyber-heading"><span data-i18n="activityTitle">Activity</span></h2>
+        <div class="activity-loading" role="status">
+          <span class="cyber-spinner cyber-spinner--sm" aria-hidden="true"></span>
+          <span data-i18n="activityLoading">Refreshing activity snapshot</span>
+        </div>
+        <div class="activity-grid" data-activity-grid aria-busy="true">
+          <article class="cyber-card activity-card">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-clock"/></svg></span></span>
+              <span class="cyber-card__title" data-i18n="activityWakaTitle">Coding time</span>
+              <span class="cyber-badge">WakaTime</span>
+            </div>
+            <div class="cyber-card__body activity-live">
+              <dl class="cyber-stat-group activity-metrics">
+                <div class="cyber-stat cyber-stat--tile">
+                  <dt class="cyber-stat__label" data-i18n="activityCodeTime">Total code time</dt>
+                  <dd class="cyber-stat__value" data-wakatime-code-time>4,891 hrs 11 mins</dd>
+                </div>
+                <div class="cyber-stat cyber-stat--tile">
+                  <dt class="cyber-stat__label" data-i18n="activityAiCodeTime">AI code time</dt>
+                  <dd class="cyber-stat__value" data-wakatime-ai-time>11 hrs 12 mins</dd>
+                </div>
+              </dl>
+              <figure class="activity-chart">
+                <figcaption data-i18n="activityWakaChart">Coding time in hours</figcaption>
+                <div class="activity-chart__plot" id="waka-chart"></div>
+              </figure>
+              <p class="activity-updated"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-clock"/></svg></span> <span data-i18n="activityUpdated">Updated</span> <time datetime="2026-12-28T11:25:55Z" data-wakatime-updated>2026-12-28 11:25 UTC</time></p>
+            </div>
+            <div class="cyber-skeleton cyber-skeleton--lines" style="--skeleton-lines: 3" aria-hidden="true"></div>
+          </article>
+          <article class="cyber-card activity-card">
+            <div class="cyber-card__header">
+              <span class="cyber-card__icon" aria-hidden="true"><span class="cyber-icon cyber-icon--md"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-chart-bar"/></svg></span></span>
+              <span class="cyber-card__title" data-i18n="activityGithubTitle">Public profile stats</span>
+              <span class="cyber-badge">GitHub</span>
+            </div>
+            <div class="cyber-card__body activity-live">
+              <dl class="cyber-stat-group activity-metrics">
+                <div class="cyber-stat cyber-stat--tile">
+                  <dt class="cyber-stat__label" data-i18n="activityPublicRepos">Public repositories</dt>
+                  <dd class="cyber-stat__value" data-github-repos>70</dd>
+                </div>
+                <div class="cyber-stat cyber-stat--tile">
+                  <dt class="cyber-stat__label" data-i18n="activityFollowers">Followers</dt>
+                  <dd class="cyber-stat__value" data-github-followers>63</dd>
+                </div>
+              </dl>
+              <figure class="activity-chart">
+                <figcaption data-i18n="activityGithubChart">Public GitHub counts</figcaption>
+                <div class="activity-chart__plot" id="github-chart"></div>
+              </figure>
+              <p class="activity-updated"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-clock"/></svg></span> <span data-i18n="activityUpdated">Updated</span> <time datetime="2026-12-28T11:26:01Z" data-github-updated>2026-12-28 11:26 UTC</time></p>
+              <a class="cyber-btn cyber-btn--sm" href="https://github.com/wendreof"><span data-i18n="activityGithubLink">View GitHub profile</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
+            <div class="cyber-skeleton cyber-skeleton--lines" style="--skeleton-lines: 3" aria-hidden="true"></div>
+          </article>
+        </div>
+        <div class="cyber-alert cyber-alert--info" role="status">
+          <div class="cyber-alert__body" data-i18n="activityFallback">Latest saved snapshot stays visible if refresh is unavailable.</div>
+        </div>
+      </section>
+
+      <section class="section-block" id="credentials" aria-labelledby="cred-h" tabindex="-1">
+        <h2 id="cred-h" class="cyber-heading"><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-award"/></svg></span> <span data-i18n="credTitle">Credentials &amp; Awards</span></h2>
+        <div class="cyber-neon-border">
+          <div class="cyber-hud award-panel">
+            <img class="award-trophy" src="images/awards/legacy-award.jpeg" width="660" height="1000" loading="lazy" data-i18n-alt="awardImageAlt" alt="Webmotors Legacy Award trophy for the Innovation category." />
+            <div class="award-copy">
+              <p class="cyber-badge cyber-badge--magenta" data-i18n="awardKicker">Award · Innovation Category</p>
+              <h3 data-i18n="credTrophyTitle">Legacy Award — Innovation Category</h3>
+              <p data-i18n="awardMeta">Webmotors · Financial Year 2025</p>
+              <p data-i18n="awardDesc">Innovation category honoree at Webmotors in fiscal year 2025 — recognized in the company's Legacy Award program.</p>
+              <div class="award-chips">
+                <span class="cyber-chip cyber-chip--magenta" data-i18n="awardChipInnovation">Innovation</span>
+                <span class="cyber-chip">Webmotors</span>
+                <span class="cyber-chip" data-i18n="awardFiscalYear">Financial Year 2025</span>
+              </div>
+              <a class="cyber-btn cyber-btn--sm" href="https://www.linkedin.com/in/wendreof"><span data-i18n="awardLink">LinkedIn profile</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
+            </div>
           </div>
         </div>
-        <h3 class="certificate-heading" data-i18n="certDocsTitle">Certificates</h3>
-        <div class="cards certificate-grid">
-          <article class="card certificate-card">
-            <img src="images/certificates/senac-cloud-redacted.jpeg" width="974" height="498" loading="lazy" data-i18n-alt="certCloudAlt" alt="Senac postgraduate certificate in Cloud Computing. Personal details redacted." />
-            <h3 data-i18n="certCloudTitle">Postgraduate · Cloud Computing</h3>
-            <p class="org" data-i18n="certCloudMeta">Centro Universitário Senac SP · 2023</p>
-            <p class="tags"><a href="images/certificates/senac-cloud-redacted.jpeg" target="_blank" rel="noopener" data-i18n="certCloudLink">View Cloud Computing certificate ↗</a></p>
-          </article>
-          <article class="card certificate-card">
-            <img src="images/certificates/famef-database-redacted.jpeg" width="1123" height="711" loading="lazy" data-i18n-alt="certDatabaseAlt" alt="FAMEF postgraduate certificate in Database Administration. Personal ID redacted." />
-            <h3 data-i18n="certDatabaseTitle">Postgraduate · Database Administration</h3>
-            <p class="org" data-i18n="certDatabaseMeta">FAMEF · 2025</p>
-            <p class="tags"><a href="images/certificates/famef-database-redacted.jpeg" target="_blank" rel="noopener" data-i18n="certDatabaseLink">View Database Administration certificate ↗</a></p>
-          </article>
-          <article class="card certificate-card">
-            <img src="images/certificates/ifsp-mobile-redacted.jpeg" width="1286" height="909" loading="lazy" data-i18n-alt="certMobileAlt" alt="IFSP postgraduate certificate in Mobile Applications Development. Personal details redacted." />
-            <h3 data-i18n="certMobileTitle">Postgraduate · Mobile Applications Development</h3>
-            <p class="org" data-i18n="certMobileMeta">IFSP · 2018–2019</p>
-            <p class="tags"><a href="images/certificates/ifsp-mobile-redacted.jpeg" target="_blank" rel="noopener" data-i18n="certMobileLink">View Mobile Applications certificate ↗</a></p>
-          </article>
-          <article class="card certificate-card">
-            <img src="images/certificates/unifeob-systems-redacted.jpeg" width="1280" height="905" loading="lazy" data-i18n-alt="certSystemsAlt" alt="UNIFEOB technologist certificate in Systems Analysis and Development. Personal ID redacted." />
-            <h3 data-i18n="certSystemsTitle">Technologist · Systems Analysis and Development</h3>
-            <p class="org" data-i18n="certSystemsMeta">UNIFEOB · 2016–2018</p>
-            <p class="tags"><a href="images/certificates/unifeob-systems-redacted.jpeg" target="_blank" rel="noopener" data-i18n="certSystemsLink">View Systems Analysis certificate ↗</a></p>
-          </article>
-          <article class="card certificate-card">
-            <img src="images/certificates/csharp-foundational.jpeg" width="1233" height="826" loading="lazy" data-i18n-alt="certCsAlt" alt="freeCodeCamp certificate for Foundational C# with Microsoft, awarded March 9, 2024." />
-            <h3 data-i18n="credCsTitle">Foundational C# with Microsoft</h3>
-            <p class="org" data-i18n="certCsMeta">freeCodeCamp · March 2024</p>
-            <p data-i18n="credCsDesc">Microsoft Learn training + freeCodeCamp certification exam.</p>
-            <p class="tags">
-              <a href="images/certificates/csharp-foundational.jpeg" target="_blank" rel="noopener" data-i18n="certCsImageLink">View certificate image ↗</a>
-              · <a href="https://freecodecamp.org/certification/wendreof/foundational-c-sharp-with-microsoft" target="_blank" rel="noopener" data-i18n="certCsVerifyLink">Verify online ↗</a>
-            </p>
-          </article>
-          <article class="card certificate-card english-certificate-card">
-            <svg class="cred-icon" width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#d7ff00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="16"/><ellipse cx="24" cy="24" rx="7" ry="16"/><path d="M8.5 24h31M11 15.5h26M11 32.5h26"/></svg>
-            <h3 data-i18n="credEngTitle">English Certifications</h3>
-            <p class="org">Kultivi · IFSP</p>
-            <ul class="cred-list">
-              <li data-i18n="credEng1">English Course — Kultivi, Apr 2023</li>
-              <li data-i18n="credEng2">English Conversation — IFSP, Jun 2019</li>
-            </ul>
-            <p class="tags"><a href="https://www.linkedin.com/in/wendreof/details/certifications/" data-i18n="viewCred">View credential</a></p>
-          </article>
-        </div>
+
         <p class="elsewhere">
-          <span class="lbl2" data-i18n="elsewhere">Verified on</span>
+          <span data-i18n="elsewhere">Verified on</span>
           <a href="https://www.linkedin.com/in/wendreof">LinkedIn</a>
           <a href="https://github.com/wendreof">GitHub</a>
         </p>
-        <p class="location language-summary"><span data-i18n="langTitle">Languages</span>: <span data-i18n="langList">Portuguese (native) · English (professional)</span></p>
+        <p class="language-summary"><span data-i18n="langTitle">Languages</span>: <span data-i18n="langList">Portuguese (native) · English (professional)</span></p>
       </section>
     </div>
-    <section class="closing-cta wrap" aria-labelledby="closing-cta-title">
+
+    <section class="wrap closing-panel cyber-hud" aria-labelledby="closing-cta-title">
       <div>
-        <p class="closing-kicker" data-i18n="closingKicker">Open to conversations</p>
+        <p class="cyber-hud__label" data-i18n="closingKicker">Open to conversations</p>
         <h2 id="closing-cta-title" data-i18n="closingTitle">Let’s build reliable systems.</h2>
-        <p class="closing-copy" data-i18n="closingCopy">Talk with me about backend systems and applied AI.</p>
+        <p data-i18n="closingCopy">Talk with me about backend systems and applied AI.</p>
       </div>
-      <a class="btn solid closing-cta-action" href="https://www.linkedin.com/in/wendreof" data-i18n="closingAction">Connect on LinkedIn ↗</a>
+      <a class="cyber-btn cyber-btn--filled" href="https://www.linkedin.com/in/wendreof"><span data-i18n="closingAction">Connect on LinkedIn</span><span class="cyber-icon cyber-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="./vendor/cybercore-icons.svg#cyber-icon-external-link"/></svg></span></a>
     </section>
   </main>
-  <footer>
+
+  <footer class="site-footer">
     <div class="wrap footer-status">
-      <p data-i18n-html="footer"><span class="online">▮ SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a></p>
-      <button class="hud-control motion-toggle" type="button" aria-pressed="false" data-motion-toggle>
-        <span class="hud-control-dot" aria-hidden="true"></span><span data-i18n="motionPause">Pause motion</span>
-      </button>
+      <p data-i18n-html="footer"><span class="cyber-status"><span class="cyber-status__dot" aria-hidden="true"></span> SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a></p>
+      <label class="cyber-switch">
+        <input type="checkbox" role="switch" data-motion-toggle />
+        <span class="cyber-switch__track"></span>
+        <span class="cyber-switch__label" data-i18n="motionPause">Pause motion</span>
+      </label>
     </div>
   </footer>
 
-  <dialog class="command-palette" id="command-palette" aria-labelledby="command-palette-title">
-    <div class="command-head">
-      <p id="command-palette-title" data-i18n="commandTitle">Navigation console</p>
-      <form method="dialog"><button class="command-close" type="submit" aria-label="Close" data-i18n-aria-label="commandClose">Esc</button></form>
+  <dialog class="cyber-dialog cyber-command command-dialog" id="command-palette" aria-labelledby="command-palette-title">
+    <p class="cyber-sr-only" id="command-palette-title" data-i18n="commandTitle">Navigation console</p>
+    <div class="cyber-command__search">
+      <input class="cyber-command__input" id="command-input" type="search" autocomplete="off" data-i18n-placeholder="commandPlaceholder" placeholder="Jump to a section..." />
     </div>
-    <label class="command-input-wrap" for="command-input">
-      <span aria-hidden="true">&gt;</span>
-      <input id="command-input" type="search" autocomplete="off" data-i18n-placeholder="commandPlaceholder" placeholder="Jump to a section..." />
-    </label>
-    <nav class="command-results" aria-label="Command results">
-      <a href="#top"><span>00</span><span data-i18n="navOverview">Overview</span><kbd>Enter</kbd></a>
-      <a href="#experience"><span>01</span><span data-i18n="navExperience">Experience</span><kbd>Enter</kbd></a>
-      <a href="#career"><span>02</span><span data-i18n="navCareer">Career Path</span><kbd>Enter</kbd></a>
-      <a href="#stack"><span>03</span><span data-i18n="navStack">Stack</span><kbd>Enter</kbd></a>
-      <a href="#projects"><span>04</span><span data-i18n="navProjects">Some projects</span><kbd>Enter</kbd></a>
-      <a href="#education"><span>05</span><span data-i18n="navEducation">Education</span><kbd>Enter</kbd></a>
-      <a href="#activity"><span>06</span><span data-i18n="navActivity">Activity</span><kbd>Enter</kbd></a>
-      <a href="#credentials"><span>07</span><span data-i18n="navCred">Credentials</span><kbd>Enter</kbd></a>
-    </nav>
+    <div class="cyber-command__list" id="command-results">
+      <div class="cyber-command__group">
+        <div class="cyber-command__heading" data-i18n="siteMapTitle">On this page</div>
+        <a class="cyber-command__item" href="#top"><span data-i18n="navOverview">Overview</span></a>
+        <a class="cyber-command__item" href="#experience"><span data-i18n="navExperience">Experience</span></a>
+        <a class="cyber-command__item" href="#career"><span data-i18n="navCareer">Career Path</span></a>
+        <a class="cyber-command__item" href="#stack"><span data-i18n="navStack">Stack</span></a>
+        <a class="cyber-command__item" href="#projects"><span data-i18n="navProjects">Some projects</span></a>
+        <a class="cyber-command__item" href="#education"><span data-i18n="navEducation">Education</span></a>
+        <a class="cyber-command__item" href="#activity"><span data-i18n="navActivity">Activity</span></a>
+        <a class="cyber-command__item" href="#credentials"><span data-i18n="navCred">Credentials</span></a>
+      </div>
+    </div>
+    <p class="cyber-command__empty" data-i18n="commandEmpty">No section matches.</p>
+    <div class="cyber-command__footer">
+      <span><kbd class="cyber-kbd">Esc</kbd> <span data-i18n="commandClose">Close</span></span>
+    </div>
   </dialog>
-  <div class="cursor-glow" aria-hidden="true"></div>
 
+  <script src="./vendor/cybercore-charts.umd.min.js"></script>
   <script>
     var dict = {
       en: {
-        siteMapTitle: "On this page", siteMapMenu: "Menu", navOverview: "Overview", navExperience: "Experience", navCareer: "Career Path",
+        skipToContent: "Skip to main content", siteMapTitle: "On this page", siteMapMenu: "Menu",
+        navPrimary: "Primary", careerHighlights: "Career highlights", stackAria: "Technology stack",
+        navOverview: "Overview", navExperience: "Experience", navCareer: "Career Path",
         navStack: "Stack", navProjects: "Some projects", navEducation: "Education", navActivity: "Activity",
-        techHighlights: "Featured technologies",
+        techHighlights: "Featured technologies", marqueePause: "Stop feed",
         systemStatus: "SYSTEM ONLINE", motionPause: "Pause motion", motionResume: "Resume motion",
         commandMenu: "Command", commandTitle: "Navigation console", commandClose: "Close", commandPlaceholder: "Jump to a section...",
-        telemetryAccess: "Access", telemetryMode: "Mode", telemetryLicense: "License", telemetryPlatform: "Platform",
-        telemetryPayments: "Payments", telemetryDistribution: "Distribution", telemetryOutput: "Output", telemetryTarget: "Target",
-        telemetryStatus: "Status", telemetryLanguage: "Language",
-        pdfBtn: "Résumé (PDF)",
-        heroTitle: 'Software Engineer<span class="dot">.</span><br />Applied AI Engineer<span class="dot">.</span>',
+        commandEmpty: "No section matches.",
+        pdfBtn: "Résumé (PDF)", aboutTitle: "Identity",
+        heroTitle: "Software Engineer<span>.</span>",
         heroLocation: "Greater Campinas, Brazil · Turning AI Into Reliable UX",
         about: 'Software engineer with <strong>9+ years</strong> building products in <strong>.NET, C# and AWS</strong>. At <strong>Webmotors</strong> I work on Cockpit, University and Subscription — backend services used by thousands of users, the Cockpit Wallet, and a migration of legacy systems to <strong>.NET 10</strong>. Before that, at <strong>Credisan (Cooperativa Ailos)</strong>, I shipped a Flutter finance app to Google Play and the App Store and integrated <strong>Pix, Open Finance and DDA</strong>.',
         expTitle: "Experience", exp1When: "Jul 2023 — Present", exp1Title: "Software Engineer · Webmotors", orgSP: "São Paulo, Brazil",
@@ -599,67 +682,72 @@
         exp3b1: "Food delivery Android app.", exp3b2: "Portal Amazonas — Flutter app for Android and iOS.",
         exp4When: "Dec 2016 — Feb 2019", exp4Title: "IT Intern → Junior Systems Analyst · Perfect Flight",
         exp4b1: "Institutional website and geo platform.", exp4b2: "Promoted from intern to junior analyst over 2+ years.",
-        careerTitle: "Career Path", stackTitle: "Stack", orbitKicker: "Connected stack map",
+        careerTitle: "Career Path",
+        career1Title: "Undergraduate · UNIFEOB", career1Note: "Systems Analysis and Development, while interning at Perfect Flight.",
+        career2Title: "Post-grad · IFSP", career2Note: "Mobile Applications Development.",
+        career3Title: "Mobile and finance apps", career3Note: "WM Digital Techs, then Credisan / Ailos with Pix, Open Finance and DDA.",
+        career4Title: "Post-grad · Senac", career4Note: "Cloud Computing.",
+        career5Title: "Software Engineer · Webmotors", career5Note: "Cockpit Wallet, .NET 10 migration, Amazon Bedrock and AgentCore.",
+        career6Title: "Post-grad · FAMEF", career6Note: "Database Administration.",
+        stackTitle: "Stack", orbitKicker: "Connected stack map",
         orbitCore: "Core runtime", orbitTitle: "Technology orbit",
-        careerSrc: "images/career-timeline.svg",
-        careerAlt: "Career timeline from 2016 to today. Study: Technologist at UNIFEOB (2016-2018), Mobile post-grad at IFSP (2018-2019), Cloud post-grad at Senac (2022-2023), Databases post-grad at FAMEF (2025). Work: Perfect Flight (2016-2019), WM Digital Techs (2019-2021) overlapping Credisan/Ailos (2019-2023), then Webmotors (2023-present).",
         stackGroupBackend: "Backend", stackGroupCloud: "Cloud", stackGroupAi: "AI tools", stackGroupData: "Data",
         stackGroupDevops: "DevOps & CI", stackGroupObservability: "Observability", stackGroupMobile: "Mobile",
-        stackGroupQuality: "Quality", stackGroupConcepts: "Concepts",
-        projTitle: "Some projects", projectCaseStudy: "Case study", projectUseCaseLabel: "Use case", projectRoleLabel: "Role",
-        projectBuildLabel: "Built", projectOutcomeLabel: "Outcome",
-        proj1UseCase: "Compare official flyers and catalogs from regional supermarkets.",
-        proj1Build: "Search and filters by product, store and price, with favorites and optional price alerts.",
-        proj1Outcome: "Public, installable PWA on Cloudflare Pages; TypeScript, MIT.",
+        stackGroupQuality: "Quality",
+        projTitle: "Some projects", projectCaseStudy: "Case study", projectLive: "Live", projectActive: "Active",
+        proj1Kicker: "Grocery flyer comparison",
+        proj1Summary: "Compare official flyers and catalogs from regional supermarkets, with search and filters by product, store and price, favorites, and optional price alerts. Public, installable PWA on Cloudflare Pages.",
         proj1Live: "Live demo", proj1Source: "Feira Boa source",
+        proj2Kicker: "VS Code color themes",
         proj2: "Five VS Code themes: Varginha, Alien Green, Dark Blue, Dark and Light.",
         proj2Marketplace: "Ufo Theme Marketplace", proj2Source: "Ufo Theme source",
-        proj3Role: "Software Developer",
-        proj3Build: "Flutter app for Android and iOS, integrating Pix, Open Finance and DDA.",
-        proj3Outcome: "Published on Google Play and the App Store with CI/CD.",
+        proj3Kicker: "Android and iOS finance app",
+        proj3Summary: "Software Developer on the Flutter finance app for Android and iOS, integrating Pix, Open Finance and DDA. Published on Google Play and the App Store with CI/CD.",
+        proj4Kicker: "In development",
         proj4: "Personal finance project in TypeScript, in active development.",
         proj4Source: "WealthTrack source",
         activityTitle: "Activity", activityWakaTitle: "Coding time", activityCodeTime: "Total code time",
         activityAiCodeTime: "AI code time", activityUpdated: "Updated", activityFallback: "Latest saved snapshot stays visible if refresh is unavailable.",
+        activityLoading: "Refreshing activity snapshot",
+        activityWakaChart: "Coding time in hours", activityWakaChartAria: "WakaTime coding hours: total code time and AI code time",
+        activityWakaChartCode: "Code", activityWakaChartAi: "AI",
         activityGithubTitle: "Public profile stats", activityPublicRepos: "Public repositories", activityFollowers: "Followers",
-        activityGithubLink: "View GitHub profile ↗",
+        activityGithubChartRepos: "Repos", activityGithubChartFollowers: "Followers",
+        activityGithubChart: "Public GitHub counts", activityGithubChartAria: "GitHub public repositories and followers",
+        activityGithubLink: "View GitHub profile",
         eduTitle: "Education",
-        edu1: "Post-grad · Database Administration", edu2: "Post-grad · Cloud Computing", edu3: "Post-grad · Mobile Applications Development", edu4: "Technologist · Systems Analysis and Development",
-        moreTitle: "Recognition & Languages", awardTitle: "Legacy Award — Innovation Category", certLabel: "Certification",
+        edu1: "Post-grad · Database Administration", edu2: "Post-grad · Cloud Computing", edu3: "Post-grad · Mobile Applications Development", edu4: "Undergraduate · Systems Analysis and Development",
+        eduDiplomaPreview: "Preview diploma",
+        edu1Preview: "Preview Database Administration diploma", edu2Preview: "Preview Cloud Computing diploma", edu3Preview: "Preview Mobile Applications diploma", edu4Preview: "Preview Systems Analysis diploma",
         langTitle: "Languages", langList: "Portuguese (native) · English (professional)",
         navCred: "Credentials", statYears: "Years shipping", statTechs: "Technologies", statEmp: "Employers", statEducation: "Academic qualifications",
-        credTitle: "Credentials & Awards", credTrophyTitle: "Legacy Award — Innovation Category", credTrophyDesc: "Innovation category honoree at Webmotors.",
-        certDocsTitle: "Certificates",
-        certCloudTitle: "Postgraduate · Cloud Computing", certCloudMeta: "Centro Universitário Senac SP · 2023", certCloudLink: "View Cloud Computing certificate ↗", certCloudAlt: "Senac postgraduate certificate in Cloud Computing. Personal details redacted.",
-        certDatabaseTitle: "Postgraduate · Database Administration", certDatabaseMeta: "FAMEF · 2025", certDatabaseLink: "View Database Administration certificate ↗", certDatabaseAlt: "FAMEF postgraduate certificate in Database Administration. Personal ID redacted.",
-        certMobileTitle: "Postgraduate · Mobile Applications Development", certMobileMeta: "IFSP · 2018–2019", certMobileLink: "View Mobile Applications certificate ↗", certMobileAlt: "IFSP postgraduate certificate in Mobile Applications Development. Personal details redacted.",
-        certSystemsTitle: "Technologist · Systems Analysis and Development", certSystemsMeta: "UNIFEOB · 2016–2018", certSystemsLink: "View Systems Analysis certificate ↗", certSystemsAlt: "UNIFEOB technologist certificate in Systems Analysis and Development. Personal ID redacted.",
-        certCsMeta: "freeCodeCamp · March 2024", certCsAlt: "freeCodeCamp certificate for Foundational C# with Microsoft, awarded March 9, 2024.",
-        certCsImageLink: "View certificate image ↗", certCsVerifyLink: "Verify online ↗",
-        viewCred: "View credential", credCsTitle: "Foundational C# with Microsoft", credCsDesc: "Microsoft Learn training + freeCodeCamp certification exam.",
-        credEngTitle: "English Certifications", credEng1: "English Course — Kultivi, Apr 2023", credEng2: "English Conversation — IFSP, Jun 2019",
+        credTitle: "Credentials & Awards", credTrophyTitle: "Legacy Award — Innovation Category",
+        certCloudLink: "View Cloud Computing certificate", certCloudAlt: "Senac postgraduate certificate in Cloud Computing. Personal details redacted.",
+        certDatabaseLink: "View Database Administration certificate", certDatabaseAlt: "FAMEF postgraduate certificate in Database Administration. Personal ID redacted.",
+        certMobileLink: "View Mobile Applications certificate", certMobileAlt: "IFSP postgraduate certificate in Mobile Applications Development. Personal details redacted.",
+        certSystemsLink: "View Systems Analysis certificate", certSystemsAlt: "UNIFEOB undergraduate certificate in Systems Analysis and Development. Personal ID redacted.",
         elsewhere: "Verified on",
         awardKicker: "Award · Innovation Category", awardMeta: "Webmotors · Financial Year 2025",
         awardFiscalYear: "Financial Year 2025", awardImageAlt: "Webmotors Legacy Award trophy for the Innovation category.",
         awardDesc: "Innovation category honoree at Webmotors in fiscal year 2025 — recognized in the company's Legacy Award program.",
-        awardChipInnovation: "Innovation", awardLink: "LinkedIn profile ↗",
+        awardChipInnovation: "Innovation", awardLink: "LinkedIn profile",
         closingKicker: "Open to conversations", closingTitle: "Let's build reliable systems.",
-        closingCopy: "Talk with me about backend systems and applied AI.", closingAction: "Connect on LinkedIn ↗",
-        footer: '<span class="online">▮ SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a>',
+        closingCopy: "Talk with me about backend systems and applied AI.", closingAction: "Connect on LinkedIn",
+        footer: '<span class="cyber-status"><span class="cyber-status__dot" aria-hidden="true"></span> SYSTEM ONLINE</span> · Wendreo Fernandes · Greater Campinas, Brazil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a>',
         title: "Wendreo Fernandes — Software Engineer @ Webmotors",
-        metaDesc: "Software Engineer @ Webmotors • Applied AI Engineer Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil."
+        metaDesc: "Software Engineer @ Webmotors. Turning AI Into Reliable UX. Backend systems with .NET, C# and AWS. Greater Campinas, Brazil."
       },
       pt: {
-        siteMapTitle: "Nesta página", siteMapMenu: "Menu", navOverview: "Visão geral", navExperience: "Experiência", navCareer: "Trajetória",
+        skipToContent: "Ir para o conteúdo", siteMapTitle: "Nesta página", siteMapMenu: "Menu",
+        navPrimary: "Principal", careerHighlights: "Destaques da carreira", stackAria: "Stack de tecnologias",
+        navOverview: "Visão geral", navExperience: "Experiência", navCareer: "Trajetória",
         navStack: "Tecnologias", navProjects: "Alguns projetos", navEducation: "Formação", navActivity: "Atividade",
-        techHighlights: "Tecnologias em destaque",
+        techHighlights: "Tecnologias em destaque", marqueePause: "Pausar faixa",
         systemStatus: "SISTEMA ONLINE", motionPause: "Pausar movimento", motionResume: "Retomar movimento",
         commandMenu: "Comandos", commandTitle: "Console de navegação", commandClose: "Fechar", commandPlaceholder: "Ir para uma seção...",
-        telemetryAccess: "Acesso", telemetryMode: "Modo", telemetryLicense: "Licença", telemetryPlatform: "Plataforma",
-        telemetryPayments: "Pagamentos", telemetryDistribution: "Distribuição", telemetryOutput: "Saída", telemetryTarget: "Destino",
-        telemetryStatus: "Status", telemetryLanguage: "Linguagem",
-        pdfBtn: "Currículo (PDF)",
-        heroTitle: 'Engenheiro de Software<span class="dot">.</span><br />Engenheiro de IA Aplicada<span class="dot">.</span>',
+        commandEmpty: "Nenhuma seção corresponde.",
+        pdfBtn: "Currículo (PDF)", aboutTitle: "Identidade",
+        heroTitle: "Engenheiro de Software<span>.</span>",
         heroLocation: "Grande Campinas, Brasil · Transformando IA em Experiências Confiáveis",
         about: 'Engenheiro de software com <strong>mais de 9 anos</strong> construindo produtos em <strong>.NET, C# e AWS</strong>. Na <strong>Webmotors</strong> trabalho com Cockpit, University e Subscription — serviços de backend usados por milhares de usuários, a Cockpit Wallet e a migração de sistemas legados para o <strong>.NET 10</strong>. Antes, na <strong>Credisan (Cooperativa Ailos)</strong>, publiquei o app financeiro em Flutter na Google Play e na App Store e integrei <strong>Pix, Open Finance e DDA</strong>.',
         expTitle: "Experiência", exp1When: "Jul 2023 — Presente", exp1Title: "Engenheiro de Software · Webmotors", orgSP: "São Paulo, Brasil",
@@ -673,56 +761,61 @@
         exp3b1: "Aplicativo de entrega de comida para Android.", exp3b2: "Portal Amazonas — app Flutter para Android e iOS.",
         exp4When: "Dez 2016 — Fev 2019", exp4Title: "Estagiário de TI → Analista de Sistemas Júnior · Perfect Flight",
         exp4b1: "Site institucional e plataforma de geolocalização.", exp4b2: "Promovido de estagiário a analista júnior em mais de 2 anos.",
-        careerTitle: "Trajetória", stackTitle: "Stack", orbitKicker: "Mapa conectado da stack",
+        careerTitle: "Trajetória",
+        career1Title: "Graduação · UNIFEOB", career1Note: "Análise e Desenvolvimento de Sistemas, em paralelo ao estágio na Perfect Flight.",
+        career2Title: "Pós-graduação · IFSP", career2Note: "Desenvolvimento de Aplicações Móveis.",
+        career3Title: "Apps mobile e financeiros", career3Note: "WM Digital Techs e, em seguida, Credisan / Ailos com Pix, Open Finance e DDA.",
+        career4Title: "Pós-graduação · Senac", career4Note: "Computação em Nuvem.",
+        career5Title: "Engenheiro de Software · Webmotors", career5Note: "Cockpit Wallet, migração para .NET 10, Amazon Bedrock e AgentCore.",
+        career6Title: "Pós-graduação · FAMEF", career6Note: "Administração de Banco de Dados.",
+        stackTitle: "Stack", orbitKicker: "Mapa conectado da stack",
         orbitCore: "Runtime principal", orbitTitle: "Órbita tecnológica",
-        careerSrc: "images/career-timeline-pt.svg",
-        careerAlt: "Linha do tempo da carreira, de 2016 até hoje. Formação: tecnólogo em Análise e Desenvolvimento de Sistemas na UNIFEOB (2016–2018), pós-graduação em Desenvolvimento de Aplicações Móveis no IFSP (2018–2019), Computação em Nuvem no Senac (2022–2023) e Administração de Banco de Dados na FAMEF (2025). Experiência: Perfect Flight (2016–2019), WM Digital Techs (2019–2021), em paralelo à Credisan/Ailos (2019–2023), e Webmotors (2023–atual).",
         stackGroupBackend: "Back-end", stackGroupCloud: "Nuvem", stackGroupAi: "Ferramentas de IA", stackGroupData: "Dados",
         stackGroupDevops: "DevOps e CI", stackGroupObservability: "Observabilidade", stackGroupMobile: "Dispositivos móveis",
-        stackGroupQuality: "Qualidade", stackGroupConcepts: "Conceitos",
-        projTitle: "Alguns projetos", projectCaseStudy: "Estudo de caso", projectUseCaseLabel: "Objetivo", projectRoleLabel: "Atuação",
-        projectBuildLabel: "Desenvolvimento", projectOutcomeLabel: "Resultado",
-        proj1UseCase: "Comparar folhetos e catálogos oficiais de redes de supermercados da região.",
-        proj1Build: "Busca e filtros por produto, loja e preço, favoritos e alertas de preço opcionais.",
-        proj1Outcome: "PWA público e instalável no Cloudflare Pages; TypeScript, MIT.",
+        stackGroupQuality: "Qualidade",
+        projTitle: "Alguns projetos", projectCaseStudy: "Estudo de caso", projectLive: "No ar", projectActive: "Ativo",
+        proj1Kicker: "Comparação de folhetos",
+        proj1Summary: "Comparar folhetos e catálogos oficiais de redes de supermercados da região, com busca e filtros por produto, loja e preço, favoritos e alertas de preço opcionais. PWA público e instalável no Cloudflare Pages.",
         proj1Live: "Demo ao vivo", proj1Source: "Código-fonte do Feira Boa",
+        proj2Kicker: "Temas de cores para VS Code",
         proj2: "Cinco temas para VS Code: Varginha, Alien Green, Dark Blue, Dark e Light.",
         proj2Marketplace: "Marketplace do Ufo Theme", proj2Source: "Código-fonte do Ufo Theme",
-        proj3Role: "Desenvolvedor de Software",
-        proj3Build: "App Flutter para Android e iOS, com integração a Pix, Open Finance e DDA.",
-        proj3Outcome: "Publicado na Google Play e na App Store com CI/CD.",
+        proj3Kicker: "App financeiro Android e iOS",
+        proj3Summary: "Desenvolvedor de Software no app financeiro em Flutter para Android e iOS, com integração a Pix, Open Finance e DDA. Publicado na Google Play e na App Store com CI/CD.",
+        proj4Kicker: "Em desenvolvimento",
         proj4: "Projeto de finanças pessoais em TypeScript, em desenvolvimento ativo.",
         proj4Source: "Código-fonte do WealthTrack",
         activityTitle: "Atividade", activityWakaTitle: "Tempo de programação", activityCodeTime: "Tempo total de código",
         activityAiCodeTime: "Tempo de código com IA", activityUpdated: "Atualizado", activityFallback: "O último resumo salvo continua visível se a atualização falhar.",
+        activityLoading: "Atualizando o resumo de atividade",
+        activityWakaChart: "Tempo de programação em horas", activityWakaChartAria: "Horas de programação no WakaTime: tempo total de código e tempo de código com IA",
+        activityWakaChartCode: "Código", activityWakaChartAi: "IA",
         activityGithubTitle: "Estatísticas do perfil público", activityPublicRepos: "Repositórios públicos", activityFollowers: "Seguidores",
-        activityGithubLink: "Ver perfil no GitHub ↗",
+        activityGithubChartRepos: "Repositórios", activityGithubChartFollowers: "Seguidores",
+        activityGithubChart: "Contagens públicas do GitHub", activityGithubChartAria: "Repositórios públicos e seguidores no GitHub",
+        activityGithubLink: "Ver perfil no GitHub",
         eduTitle: "Formação",
-        edu1: "Pós-graduação · Administração de Banco de Dados", edu2: "Pós-graduação · Computação em Nuvem", edu3: "Pós-graduação · Desenvolvimento de Aplicações Móveis", edu4: "Tecnólogo · Análise e Desenvolvimento de Sistemas",
-        moreTitle: "Reconhecimentos e idiomas", awardTitle: "Prêmio Legado — Categoria Inovação", certLabel: "Certificação",
+        edu1: "Pós-graduação · Administração de Banco de Dados", edu2: "Pós-graduação · Computação em Nuvem", edu3: "Pós-graduação · Desenvolvimento de Aplicações Móveis", edu4: "Graduação · Análise e Desenvolvimento de Sistemas",
+        eduDiplomaPreview: "Pré-visualizar diploma",
+        edu1Preview: "Pré-visualizar diploma de Administração de Banco de Dados", edu2Preview: "Pré-visualizar diploma de Computação em Nuvem", edu3Preview: "Pré-visualizar diploma de Aplicações Móveis", edu4Preview: "Pré-visualizar diploma de Análise de Sistemas",
         langTitle: "Idiomas", langList: "Português (nativo) · Inglês (profissional)",
         navCred: "Credenciais", statYears: "Anos de experiência", statTechs: "Tecnologias", statEmp: "Empresas", statEducation: "Formações acadêmicas",
-        credTitle: "Credenciais e prêmios", credTrophyTitle: "Prêmio Legado — Categoria Inovação", credTrophyDesc: "Homenageado na categoria Inovação na Webmotors.",
-        certDocsTitle: "Certificados",
-        certCloudTitle: "Pós-graduação · Computação em Nuvem", certCloudMeta: "Centro Universitário Senac SP · 2023", certCloudLink: "Ver certificado de Computação em Nuvem ↗", certCloudAlt: "Certificado de pós-graduação do Senac em Computação em Nuvem. Dados pessoais ocultados.",
-        certDatabaseTitle: "Pós-graduação · Administração de Banco de Dados", certDatabaseMeta: "FAMEF · 2025", certDatabaseLink: "Ver certificado de Administração de Banco de Dados ↗", certDatabaseAlt: "Certificado de pós-graduação da FAMEF em Administração de Banco de Dados. Documento de identificação ocultado.",
-        certMobileTitle: "Pós-graduação · Desenvolvimento de Aplicações Móveis", certMobileMeta: "IFSP · 2018–2019", certMobileLink: "Ver certificado de Aplicações Móveis ↗", certMobileAlt: "Certificado de pós-graduação do IFSP em Desenvolvimento de Aplicações Móveis. Dados pessoais ocultados.",
-        certSystemsTitle: "Tecnólogo · Análise e Desenvolvimento de Sistemas", certSystemsMeta: "UNIFEOB · 2016–2018", certSystemsLink: "Ver certificado de Análise de Sistemas ↗", certSystemsAlt: "Certificado de tecnólogo da UNIFEOB em Análise e Desenvolvimento de Sistemas. Documento de identificação ocultado.",
-        viewCred: "Ver credencial", credCsTitle: "Fundamentos de C# com Microsoft", credCsDesc: "Treinamento Microsoft Learn + exame de certificação freeCodeCamp.",
-        certCsMeta: "freeCodeCamp · mar. 2024", certCsAlt: "Certificado freeCodeCamp do curso Fundamentos de C# com Microsoft, emitido em 9 de março de 2024.",
-        certCsImageLink: "Ver imagem do certificado ↗", certCsVerifyLink: "Verificar online ↗",
-        credEngTitle: "Certificados de Inglês", credEng1: "Curso de Inglês — Kultivi, abr 2023", credEng2: "Conversação em Inglês — IFSP, jun 2019",
+        credTitle: "Credenciais e prêmios", credTrophyTitle: "Prêmio Legado — Categoria Inovação",
+        certCloudLink: "Ver certificado de Computação em Nuvem", certCloudAlt: "Certificado de pós-graduação do Senac em Computação em Nuvem. Dados pessoais ocultados.",
+        certDatabaseLink: "Ver certificado de Administração de Banco de Dados", certDatabaseAlt: "Certificado de pós-graduação da FAMEF em Administração de Banco de Dados. Documento de identificação ocultado.",
+        certMobileLink: "Ver certificado de Aplicações Móveis", certMobileAlt: "Certificado de pós-graduação do IFSP em Desenvolvimento de Aplicações Móveis. Dados pessoais ocultados.",
+        certSystemsLink: "Ver certificado de Análise de Sistemas", certSystemsAlt: "Certificado de graduação da UNIFEOB em Análise e Desenvolvimento de Sistemas. Documento de identificação ocultado.",
         elsewhere: "Verificado em",
         awardKicker: "Prêmio · Categoria Inovação", awardMeta: "Webmotors · Ano Fiscal 2025",
         awardFiscalYear: "Ano Fiscal 2025",
         awardDesc: "Homenageado na categoria Inovação da Webmotors no ano fiscal de 2025 — reconhecido pelo programa Prêmio Legado da empresa.",
         awardImageAlt: "Troféu do Prêmio Legado da Webmotors na categoria Inovação.",
-        awardChipInnovation: "Inovação", awardLink: "Perfil no LinkedIn ↗",
+        awardChipInnovation: "Inovação", awardLink: "Perfil no LinkedIn",
         closingKicker: "Aberto a conversas", closingTitle: "Vamos construir sistemas confiáveis.",
-        closingCopy: "Converse comigo sobre sistemas backend e IA aplicada.", closingAction: "Conecte-se pelo LinkedIn ↗",
-        footer: '<span class="online">▮ SISTEMA ONLINE</span> · Wendreo Fernandes · Grande Campinas, Brasil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a>',
+        closingCopy: "Converse comigo sobre sistemas backend e IA aplicada.", closingAction: "Conecte-se pelo LinkedIn",
+        footer: '<span class="cyber-status"><span class="cyber-status__dot" aria-hidden="true"></span> SISTEMA ONLINE</span> · Wendreo Fernandes · Grande Campinas, Brasil · <a href="https://www.linkedin.com/in/wendreof/">linkedin.com/in/wendreof</a>',
         title: "Wendreo Fernandes — Engenheiro de Software @ Webmotors",
-        metaDesc: "Engenheiro de Software @ Webmotors • Engenheiro de IA Aplicada transformando IA em experiências confiáveis. Sistemas de backend com .NET, C# e AWS. Grande Campinas, Brasil."
+        metaDesc: "Engenheiro de Software @ Webmotors. Transformando IA em experiências confiáveis. Sistemas de backend com .NET, C# e AWS. Grande Campinas, Brasil."
       }
     };
 
@@ -749,66 +842,45 @@
         var k = el.getAttribute("data-i18n-placeholder");
         if (d[k]) el.setAttribute("placeholder", d[k]);
       });
-      document.querySelectorAll("[data-i18n-src]").forEach(function (el) {
-        var k = el.getAttribute("data-i18n-src");
-        if (d[k]) el.setAttribute("src", d[k]);
-      });
       document.title = d.title;
       var meta = document.querySelector('meta[name="description"]');
       if (meta) meta.setAttribute("content", d.metaDesc);
-      document.querySelectorAll(".lang-btn").forEach(function (b) {
-        b.setAttribute("aria-pressed", b.getAttribute("data-set-lang") === l ? "true" : "false");
+      document.querySelectorAll('input[name="lang"]').forEach(function (input) {
+        input.checked = input.value === l;
       });
       if (typeof updateMotionLabel === "function") updateMotionLabel(d);
+      if (typeof renderActivityCharts === "function") renderActivityCharts();
       try { localStorage.setItem("lang", l); } catch (e) {}
     }
 
-    document.querySelectorAll(".lang-btn").forEach(function (b) {
-      b.addEventListener("click", function () { setLang(b.getAttribute("data-set-lang")); });
+    document.querySelectorAll('input[name="lang"]').forEach(function (input) {
+      input.addEventListener("change", function () { if (input.checked) setLang(input.value); });
     });
+
+    var activityCharts = { waka: null, github: null };
 
     var saved = null;
     try { saved = localStorage.getItem("lang"); } catch (e) {}
     setLang(saved === "pt" ? "pt" : "en");
 
-    var sectionIds = ["experience", "career", "stack", "projects", "education", "activity", "credentials"];
-    sectionIds.forEach(function (id, index) {
-      var heading = document.querySelector("#" + id + " > h2");
-      if (!heading || heading.querySelector(".section-index")) return;
-      var marker = document.createElement("span");
-      marker.className = "section-index";
-      marker.setAttribute("aria-hidden", "true");
-      marker.textContent = String(index + 1).padStart(2, "0");
-      heading.insertBefore(marker, heading.firstChild);
-    });
-
-    var hudCards = document.querySelectorAll(".card");
-    hudCards.forEach(function (card, index) {
-      var status = "STABLE";
-      if (card.classList.contains("project-card-featured")) status = "FEATURED";
-      else if (card.classList.contains("certificate-card")) status = "VERIFIED";
-      else if (card.classList.contains("activity-card")) status = "LIVE";
-      card.setAttribute("data-card-id", "MOD/" + String(index + 1).padStart(2, "0"));
-      card.setAttribute("data-card-status", status);
-    });
-
     var motionToggle = document.querySelector("[data-motion-toggle]");
     function updateMotionLabel(d) {
       if (!motionToggle) return;
-      var paused = document.documentElement.classList.contains("motion-paused");
+      var paused = document.documentElement.getAttribute("data-motion") === "reduce";
       var label = paused ? d.motionResume : d.motionPause;
-      var text = motionToggle.querySelector("[data-i18n]");
+      var text = document.querySelector(".cyber-switch__label");
       if (text) text.textContent = label;
-      motionToggle.setAttribute("aria-pressed", paused ? "true" : "false");
-      motionToggle.setAttribute("aria-label", label);
+      motionToggle.checked = paused;
     }
     if (motionToggle) {
       var pausedOnLoad = false;
       try { pausedOnLoad = localStorage.getItem("motion") === "paused"; } catch (e) {}
-      if (pausedOnLoad) document.documentElement.classList.add("motion-paused");
+      if (pausedOnLoad) document.documentElement.setAttribute("data-motion", "reduce");
       updateMotionLabel(dict[saved === "pt" ? "pt" : "en"]);
-      motionToggle.addEventListener("click", function () {
-        var paused = document.documentElement.classList.toggle("motion-paused");
+      motionToggle.addEventListener("change", function () {
+        var paused = motionToggle.checked;
+        if (paused) document.documentElement.setAttribute("data-motion", "reduce");
+        else document.documentElement.removeAttribute("data-motion");
         try { localStorage.setItem("motion", paused ? "paused" : "active"); } catch (e) {}
         updateMotionLabel(dict[document.documentElement.lang === "pt-BR" ? "pt" : "en"]);
       });
@@ -824,6 +896,7 @@
         if (commandInput) {
           commandInput.value = "";
           commandInput.focus();
+          commandInput.dispatchEvent(new Event("input"));
         }
       }
     }
@@ -841,46 +914,34 @@
     if (commandInput) {
       commandInput.addEventListener("input", function () {
         var query = commandInput.value.trim().toLowerCase();
-        document.querySelectorAll(".command-results a").forEach(function (link) {
+        document.querySelectorAll(".cyber-command__item").forEach(function (link) {
           link.hidden = query && link.textContent.toLowerCase().indexOf(query) === -1;
         });
       });
     }
-    document.querySelectorAll(".command-results a").forEach(function (link) {
+    document.querySelectorAll(".cyber-command__item").forEach(function (link) {
       link.addEventListener("click", function () {
         if (commandDialog && commandDialog.open) commandDialog.close();
       });
     });
 
-    var cursorGlow = document.querySelector(".cursor-glow");
-    if (cursorGlow && window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      window.addEventListener("pointermove", function (event) {
-        cursorGlow.style.transform = "translate3d(" + (event.clientX - 208) + "px, " + (event.clientY - 208) + "px, 0)";
-      }, { passive: true });
-    }
-
-    var siteMap = document.querySelector(".site-map");
-    var siteMapLinks = document.querySelector("#site-map-links");
-    var siteMapBreakpoint = window.matchMedia("(min-width: 1400px)");
-    function updateSiteMapLayout() {
-      if (siteMapBreakpoint.matches || !("popover" in HTMLElement.prototype)) {
-        siteMapLinks.removeAttribute("popover");
-        siteMap.classList.remove("is-collapsed");
-        return;
-      }
-      siteMapLinks.setAttribute("popover", "auto");
-      siteMap.classList.add("is-collapsed");
-    }
-    updateSiteMapLayout();
-    siteMapBreakpoint.addEventListener("change", updateSiteMapLayout);
-
-    // Highlight the section crossing the center of the viewport.
-    var navLinks = document.querySelectorAll("nav a[href^='#']");
-    navLinks.forEach(function (link) {
+    var siteMenu = document.querySelector("#site-menu");
+    document.querySelectorAll(".cyber-nav__link, .cyber-nav__actions a").forEach(function (link) {
       link.addEventListener("click", function () {
-        if ("popover" in HTMLElement.prototype && siteMapLinks.matches(":popover-open")) siteMapLinks.hidePopover();
+        if (siteMenu && "popover" in HTMLElement.prototype && siteMenu.matches(":popover-open")) siteMenu.hidePopover();
       });
     });
+
+    var siteNav = document.querySelector(".site-nav");
+    function syncHeaderOffset() {
+      if (!siteNav) return;
+      document.documentElement.style.setProperty("--header-offset", Math.ceil(siteNav.getBoundingClientRect().height + 8) + "px");
+    }
+    syncHeaderOffset();
+    if (siteNav && "ResizeObserver" in window) new ResizeObserver(syncHeaderOffset).observe(siteNav);
+    window.addEventListener("resize", syncHeaderOffset);
+
+    var navLinks = document.querySelectorAll(".cyber-nav__link[href^='#']");
     var sections = Array.prototype.map.call(navLinks, function (link) {
       return document.querySelector(link.getAttribute("href"));
     }).filter(Boolean);
@@ -889,11 +950,8 @@
         entries.forEach(function (entry) {
           if (!entry.isIntersecting) return;
           navLinks.forEach(function (link) {
-            if (link.getAttribute("href") === "#" + entry.target.id) {
-              link.setAttribute("aria-current", "location");
-            } else {
-              link.removeAttribute("aria-current");
-            }
+            if (link.getAttribute("href") === "#" + entry.target.id) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
           });
         });
       }, { rootMargin: "-45% 0px -45% 0px", threshold: 0 });
@@ -906,13 +964,7 @@
       });
     }
 
-    // Scroll reveal + animated counters (transform/opacity only, reduced-motion safe)
     var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var revealEls = document.querySelectorAll("h2, .card, figure, table.edu, .about, .stats, .award-feature");
-    revealEls.forEach(function (el, i) {
-      el.classList.add("reveal");
-      el.style.setProperty("--d", ((i % 4) * 0.08) + "s");
-    });
     function animateCount(el) {
       var target = parseInt(el.getAttribute("data-count"), 10) || 0;
       if (reduceMotion) { el.textContent = target; return; }
@@ -931,18 +983,13 @@
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
           if (!e.isIntersecting) return;
-          e.target.classList.add("in");
           e.target.querySelectorAll("[data-count]").forEach(animateCount);
           io.unobserve(e.target);
         });
-      }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
-      revealEls.forEach(function (el) { io.observe(el); });
-      counters.forEach(function (el) {
-        var stat = el.closest(".stats");
-        if (stat && !stat.classList.contains("reveal")) io.observe(stat);
-      });
+      }, { threshold: 0.12 });
+      var stats = document.querySelector(".stats-grid");
+      if (stats) io.observe(stats);
     } else {
-      revealEls.forEach(function (el) { el.classList.add("in"); });
       counters.forEach(animateCount);
     }
 
@@ -966,30 +1013,189 @@
         });
     }
 
+    function currentDict() {
+      return dict[document.documentElement.lang === "pt-BR" ? "pt" : "en"] || dict.en;
+    }
+
+    function durationToHours(value) {
+      var hours = 0;
+      var days = String(value).match(/([0-9,]+)\s+days?/i);
+      var hrs = String(value).match(/([0-9,]+)\s+hrs?/i);
+      var mins = String(value).match(/([0-9,]+)\s+mins?/i);
+      var secs = String(value).match(/([0-9,]+)\s+secs?/i);
+      if (days) hours += Number(days[1].replace(/,/g, "")) * 24;
+      if (hrs) hours += Number(hrs[1].replace(/,/g, ""));
+      if (mins) hours += Number(mins[1].replace(/,/g, "")) / 60;
+      if (secs) hours += Number(secs[1].replace(/,/g, "")) / 3600;
+      return Math.round(hours * 100) / 100;
+    }
+
+    function upsertBarChart(key, selector, data, ariaLabel) {
+      if (!window.CyberCharts || !document.querySelector(selector)) return;
+      if (activityCharts[key]) {
+        activityCharts[key].update(data);
+        activityCharts[key].setOptions({ ariaLabel: ariaLabel });
+        return;
+      }
+      activityCharts[key] = CyberCharts.createChart("bar", selector, {
+        data: data,
+        orientation: "horizontal",
+        showValues: true,
+        responsive: true,
+        theme: "accent",
+        ariaLabel: ariaLabel
+      });
+    }
+
+    function renderActivityCharts() {
+      var d = currentDict();
+      var codeTime = document.querySelector("[data-wakatime-code-time]");
+      var aiTime = document.querySelector("[data-wakatime-ai-time]");
+      var repos = document.querySelector("[data-github-repos]");
+      var followers = document.querySelector("[data-github-followers]");
+      if (!codeTime || !aiTime || !repos || !followers) return;
+      upsertBarChart("waka", "#waka-chart", [
+        { x: d.activityWakaChartCode, y: durationToHours(codeTime.textContent) },
+        { x: d.activityWakaChartAi, y: durationToHours(aiTime.textContent), theme: "magenta" }
+      ], d.activityWakaChartAria);
+      upsertBarChart("github", "#github-chart", [
+        { x: d.activityGithubChartRepos, y: Number(repos.textContent) },
+        { x: d.activityGithubChartFollowers, y: Number(followers.textContent), theme: "magenta" }
+      ], d.activityGithubChartAria);
+    }
+
     function applyActivityStats(snapshot) {
       var stats = snapshot.stats;
       document.querySelector("[data-wakatime-code-time]").textContent = stats.wakatime.codeTime;
       document.querySelector("[data-wakatime-ai-time]").textContent = stats.wakatime.aiCodeTime;
       document.querySelector("[data-github-repos]").textContent = String(stats.github.publicRepos);
       document.querySelector("[data-github-followers]").textContent = String(stats.github.followers);
-
       var wakaTime = document.querySelector("[data-wakatime-updated]");
       wakaTime.dateTime = snapshot.wakaUpdated.toISOString();
       wakaTime.textContent = snapshot.wakaUpdated.toISOString().slice(0, 16).replace("T", " ") + " UTC";
       var githubTime = document.querySelector("[data-github-updated]");
       githubTime.dateTime = snapshot.githubUpdated.toISOString();
       githubTime.textContent = snapshot.githubUpdated.toISOString().slice(0, 16).replace("T", " ") + " UTC";
+      renderActivityCharts();
+    }
+
+    function finishActivityLoad() {
+      var grid = document.querySelector("[data-activity-grid]");
+      if (grid) grid.setAttribute("aria-busy", "false");
+      renderActivityCharts();
     }
 
     readActivityStats("https://raw.githubusercontent.com/wendreof/wendreof/master/activity-stats.json")
-      .catch(function (remoteError) {
-        console.warn("Live activity refresh failed; trying the cached snapshot.", remoteError);
-        return readActivityStats("./activity-stats.json");
-      })
+      .catch(function () { return readActivityStats("./activity-stats.json"); })
       .then(applyActivityStats)
-      .catch(function (error) {
-        console.warn("Using the embedded activity snapshot.", error);
+      .catch(function () {})
+      .then(finishActivityLoad);
+
+    (function setupDiplomaPreviews() {
+      if (!("popover" in HTMLElement.prototype)) return;
+      var hoverQuery = window.matchMedia("(hover: hover) and (pointer: fine)");
+
+      function placePreview(preview) {
+        window.requestAnimationFrame(function () {
+          var pad = 8;
+          var box = preview.getBoundingClientRect();
+          var dx = 0;
+          var dy = 0;
+          if (box.bottom > window.innerHeight - pad) dy = window.innerHeight - pad - box.bottom;
+          if (box.top + dy < pad) dy = pad - box.top;
+          if (box.right > window.innerWidth - pad) dx = window.innerWidth - pad - box.right;
+          if (box.left + dx < pad) dx = pad - box.left;
+          preview.style.translate = dx || dy ? dx + "px " + dy + "px" : "";
+        });
+      }
+
+      document.addEventListener("toggle", function (event) {
+        var preview = event.target;
+        if (!preview.classList || !preview.classList.contains("edu-diploma-preview")) return;
+        var trigger = document.querySelector('[aria-controls="' + preview.id + '"]');
+        if (trigger) trigger.setAttribute("aria-expanded", event.newState === "open" ? "true" : "false");
+        if (event.newState === "open") placePreview(preview);
+        if (event.newState === "closed") preview.style.translate = "";
+      }, true);
+
+      var hoverLocked = false;
+      var eduGrid = document.querySelector(".edu-grid");
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") hoverLocked = true;
+      }, true);
+      if (eduGrid) {
+        eduGrid.addEventListener("pointerleave", function () { hoverLocked = false; });
+      }
+
+      document.querySelectorAll(".edu-card").forEach(function (card) {
+        var trigger = card.querySelector(".edu-diploma-trigger");
+        var preview = trigger && document.getElementById(trigger.getAttribute("popovertarget"));
+        if (!trigger || !preview) return;
+        var showTimer = 0;
+        var hideTimer = 0;
+        var suppressHover = false;
+
+        function isOpen() {
+          return preview.matches(":popover-open");
+        }
+
+        function openPreview() {
+          if (isOpen()) return;
+          try {
+            preview.showPopover({ source: trigger });
+          } catch (err) {
+            preview.showPopover();
+          }
+        }
+
+        function closePreview() {
+          if (isOpen()) preview.hidePopover();
+        }
+
+        function scheduleHide() {
+          window.clearTimeout(showTimer);
+          window.clearTimeout(hideTimer);
+          hideTimer = window.setTimeout(function () {
+            if (card.matches(":hover") || preview.matches(":hover") || card.contains(document.activeElement) || preview.contains(document.activeElement)) return;
+            closePreview();
+          }, 160);
+        }
+
+        card.addEventListener("pointerenter", function (event) {
+          if (!hoverQuery.matches || event.pointerType !== "mouse" || suppressHover || hoverLocked) return;
+          window.clearTimeout(hideTimer);
+          window.clearTimeout(showTimer);
+          showTimer = window.setTimeout(openPreview, 180);
+        });
+        card.addEventListener("pointerleave", function (event) {
+          if (event.pointerType !== "mouse") return;
+          suppressHover = false;
+          scheduleHide();
+        });
+        preview.addEventListener("pointerenter", function () {
+          window.clearTimeout(hideTimer);
+        });
+        preview.addEventListener("pointerleave", function (event) {
+          if (event.pointerType !== "mouse") return;
+          scheduleHide();
+        });
+        trigger.addEventListener("focus", function () {
+          if (!suppressHover) openPreview();
+        });
+        card.addEventListener("focusout", function (event) {
+          if (card.contains(event.relatedTarget) || preview.contains(event.relatedTarget)) return;
+          suppressHover = false;
+          closePreview();
+        });
+        preview.addEventListener("focusout", function (event) {
+          if (card.contains(event.relatedTarget) || preview.contains(event.relatedTarget)) return;
+          closePreview();
+        });
+        preview.addEventListener("toggle", function (event) {
+          if (event.newState === "closed" && (card.matches(":hover") || document.activeElement === trigger)) suppressHover = true;
+        });
       });
+    })();
   </script>
 </body>
 </html>
