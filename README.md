@@ -48,9 +48,9 @@ wendreo@webmotors:~/production$ _
 **⏱ WakaTime**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C897%20hrs%2032%20mins-blue?style=flat-square)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C897%20hrs%2032%20mins-0B0D14?labelColor=FF2D95&style=flat-square)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2049%20mins-blue?style=flat-square)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2049%20mins-0B0D14?labelColor=FF2D95&style=flat-square)
 
 
  Last Updated on 30/12/2026 10:42:25 UTC
