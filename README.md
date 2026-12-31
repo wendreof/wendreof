@@ -144,9 +144,9 @@ In development. Personal finance project in TypeScript, in active development.
 **WakaTime**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C899%20hrs%202%20mins-blue?style=flat-square)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C899%20hrs%202%20mins-0D0E14?labelColor=96D4FF&style=flat-square)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-19%20hrs%2035%20mins-blue?style=flat-square)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-19%20hrs%2035%20mins-0D0E14?labelColor=96D4FF&style=flat-square)
 
 
  Last Updated on 31/12/2026 10:51:22 UTC
