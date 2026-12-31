@@ -1,20 +1,20 @@
-<svg width="1200" height="580" viewBox="0 0 1200 580" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="510" viewBox="0 0 1200 510" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="580" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0b0d14"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d0e14"/>
       <stop offset="0.55" stop-color="#101423"/>
       <stop offset="1" stop-color="#0d1020"/>
     </linearGradient>
     <radialGradient id="glowC" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 40) rotate(55) scale(340 440)">
-      <stop stop-color="#00f0ff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop stop-color="#96d4ff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#96d4ff" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowM" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1100 540) rotate(-120) scale(320 400)">
       <stop stop-color="#ff2d95" stop-opacity="0.12"/>
       <stop offset="1" stop-color="#ff2d95" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="frame">
-      <rect x="1" y="1" width="1198" height="578" rx="16"/>
+      <rect x="1" y="1" width="1198" height="508" rx="16"/>
     </clipPath>
     <style>
       @media (prefers-reduced-motion: no-preference) {
@@ -38,29 +38,28 @@
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="1200" height="580" fill="url(#bg)"/>
-    <rect width="1200" height="580" fill="url(#glowC)"/>
-    <rect width="1200" height="580" fill="url(#glowM)"/>
+    <rect width="1200" height="510" fill="url(#bg)"/>
+    <rect width="1200" height="510" fill="url(#glowC)"/>
+    <rect width="1200" height="510" fill="url(#glowM)"/>
 
-    <text x="64" y="56" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#00f0ff" class="stack-heading">TECNOLOGIAS // FERRAMENTAS EM PRODUÇÃO</text>
-    <text x="1136" y="56" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#8a90b0" class="stack-heading">43 TECNOLOGIAS · 9 GRUPOS</text>
+    <text x="64" y="56" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#96d4ff" class="stack-heading">TECNOLOGIAS // FERRAMENTAS EM PRODUÇÃO</text>
+    <text x="1136" y="56" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#8a90b0" class="stack-heading">43 TECNOLOGIAS · 8 GRUPOS</text>
 
     <g stroke="#1a2035" stroke-width="1" opacity="0.7">
       <path d="M64 132 H1136"/><path d="M64 182 H1136"/><path d="M64 232 H1136"/><path d="M64 282 H1136"/>
-      <path d="M64 332 H1136"/><path d="M64 382 H1136"/><path d="M64 432 H1136"/><path d="M64 482 H1136"/>
+      <path d="M64 332 H1136"/><path d="M64 382 H1136"/><path d="M64 432 H1136"/>
     </g>
 
     <!-- BACKEND cyan -->
     <g class="stack-row r1">
-      <text x="64" y="114" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ Back-end</text>
+      <text x="64" y="114" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#96d4ff">▸ Back-end</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
-        <g><rect x="300" y="92" width="68" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="334" y="114">.NET</text></g>
-        <g><rect x="378" y="92" width="68" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="412" y="114">C#</text></g>
-        <g><rect x="456" y="92" width="116" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="514" y="114">TypeScript</text></g>
-        <g><rect x="582" y="92" width="132" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="648" y="114">ASP.NET Core</text></g>
-        <g><rect x="724" y="92" width="148" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="798" y="114">Worker Service</text></g>
-        <g><rect x="882" y="92" width="108" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="936" y="114">REST APIs</text></g>
-        <g><rect x="1000" y="92" width="140" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="1070" y="114">Microservices</text></g>
+        <g><rect x="300" y="92" width="68" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="334" y="114">.NET</text></g>
+        <g><rect x="378" y="92" width="68" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="412" y="114">C#</text></g>
+        <g><rect x="456" y="92" width="132" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="522" y="114">ASP.NET Core</text></g>
+        <g><rect x="598" y="92" width="148" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="672" y="114">Worker Service</text></g>
+        <g><rect x="756" y="92" width="108" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="810" y="114">REST APIs</text></g>
+        <g><rect x="874" y="92" width="140" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="944" y="114">Microservices</text></g>
       </g>
     </g>
 
@@ -68,25 +67,25 @@
     <g class="stack-row r2">
       <text x="64" y="164" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#ff2d95">▸ Nuvem</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
-        <g><rect x="300" y="142" width="68" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="334" y="164">AWS</text></g>
-        <g><rect x="380" y="142" width="116" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="438" y="164">Amazon ECS</text></g>
-        <g><rect x="508" y="142" width="148" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="582" y="164">CloudFormation</text></g>
-        <g><rect x="668" y="142" width="84" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="710" y="164">Lambda</text></g>
-        <g><rect x="764" y="142" width="68" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="798" y="164">S3</text></g>
-        <g><rect x="844" y="142" width="68" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="878" y="164">SQS</text></g>
-        <g><rect x="924" y="142" width="68" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="958" y="164">SNS</text></g>
-        <g><rect x="1004" y="142" width="116" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="1062" y="164">CloudFront</text></g>
+        <g><rect x="300" y="142" width="68" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="334" y="164">AWS</text></g>
+        <g><rect x="380" y="142" width="116" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="438" y="164">Amazon ECS</text></g>
+        <g><rect x="508" y="142" width="148" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="582" y="164">CloudFormation</text></g>
+        <g><rect x="668" y="142" width="84" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="710" y="164">Lambda</text></g>
+        <g><rect x="764" y="142" width="68" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="798" y="164">S3</text></g>
+        <g><rect x="844" y="142" width="68" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="878" y="164">SQS</text></g>
+        <g><rect x="924" y="142" width="68" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="958" y="164">SNS</text></g>
+        <g><rect x="1004" y="142" width="116" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="1062" y="164">CloudFront</text></g>
       </g>
     </g>
 
     <!-- AI cyan -->
     <g class="stack-row r3">
-      <text x="64" y="214" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ Ferramentas de IA</text>
+      <text x="64" y="214" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#96d4ff">▸ Ferramentas de IA</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
-        <g><rect x="300" y="192" width="148" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="374" y="214">Amazon Bedrock</text></g>
-        <g><rect x="460" y="192" width="116" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="518" y="214">AgentCore</text></g>
-        <g><rect x="588" y="192" width="124" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="650" y="214">Claude Code</text></g>
-        <g><rect x="724" y="192" width="108" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="778" y="214">Cursor AI</text></g>
+        <g><rect x="300" y="192" width="148" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="374" y="214">Amazon Bedrock</text></g>
+        <g><rect x="460" y="192" width="116" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="518" y="214">AgentCore</text></g>
+        <g><rect x="588" y="192" width="124" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="650" y="214">Claude Code</text></g>
+        <g><rect x="724" y="192" width="108" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="778" y="214">Cursor AI</text></g>
       </g>
     </g>
 
@@ -94,27 +93,27 @@
     <g class="stack-row r4">
       <text x="64" y="264" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#d7ff00">▸ Dados</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
-        <g><rect x="300" y="242" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="358" y="264">SQL Server</text></g>
-        <g><rect x="428" y="242" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="486" y="264">PostgreSQL</text></g>
-        <g><rect x="556" y="242" width="76" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="594" y="264">MySQL</text></g>
-        <g><rect x="644" y="242" width="108" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="698" y="264">DynamoDB</text></g>
-        <g><rect x="764" y="242" width="92" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="810" y="264">MongoDB</text></g>
-        <g><rect x="868" y="242" width="100" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="918" y="264">Firebird</text></g>
-        <g><rect x="980" y="242" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="1038" y="264">Databricks</text></g>
+        <g><rect x="300" y="242" width="116" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="358" y="264">PostgreSQL</text></g>
+        <g><rect x="428" y="242" width="116" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="486" y="264">Databricks</text></g>
+        <g><rect x="556" y="242" width="116" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="614" y="264">SQL Server</text></g>
+        <g><rect x="684" y="242" width="76" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="722" y="264">MySQL</text></g>
+        <g><rect x="772" y="242" width="108" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="826" y="264">DynamoDB</text></g>
+        <g><rect x="892" y="242" width="92" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="938" y="264">MongoDB</text></g>
+        <g><rect x="996" y="242" width="100" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="1046" y="264">Firebird</text></g>
       </g>
     </g>
 
     <!-- DEVOPS cyan -->
     <g class="stack-row r5">
-      <text x="64" y="314" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ DevOps e CI</text>
+      <text x="64" y="314" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#96d4ff">▸ DevOps e CI</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
-        <g><rect x="300" y="292" width="84" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="342" y="314">Docker</text></g>
-        <g><rect x="396" y="292" width="92" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="442" y="314">Jenkins</text></g>
-        <g><rect x="500" y="292" width="148" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="574" y="314">GitHub Actions</text></g>
-        <g><rect x="660" y="292" width="100" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="710" y="314">GitLab CI</text></g>
-        <g><rect x="772" y="292" width="68" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="806" y="314">Git</text></g>
-        <g><rect x="852" y="292" width="84" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="894" y="314">GitHub</text></g>
-        <g><rect x="948" y="292" width="68" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="982" y="314">Jira</text></g>
+        <g><rect x="300" y="292" width="84" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="342" y="314">Docker</text></g>
+        <g><rect x="396" y="292" width="92" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="442" y="314">Jenkins</text></g>
+        <g><rect x="500" y="292" width="148" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="574" y="314">GitHub Actions</text></g>
+        <g><rect x="660" y="292" width="100" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="710" y="314">GitLab CI</text></g>
+        <g><rect x="772" y="292" width="68" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="806" y="314">Git</text></g>
+        <g><rect x="852" y="292" width="84" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="894" y="314">GitHub</text></g>
+        <g><rect x="948" y="292" width="68" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="982" y="314">Jira</text></g>
       </g>
     </g>
 
@@ -122,8 +121,8 @@
     <g class="stack-row r6">
       <text x="64" y="364" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#ff2d95">▸ Observabilidade</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
-        <g><rect x="300" y="342" width="92" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="346" y="364">Datadog</text></g>
-        <g><rect x="404" y="342" width="92" height="34" rx="6" fill="#0b0d14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="450" y="364">Grafana</text></g>
+        <g><rect x="300" y="342" width="92" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="346" y="364">Datadog</text></g>
+        <g><rect x="404" y="342" width="92" height="34" rx="6" fill="#0d0e14" stroke="#ff2d95" stroke-opacity="0.55"/><text x="450" y="364">Grafana</text></g>
       </g>
     </g>
 
@@ -131,38 +130,28 @@
     <g class="stack-row r7">
       <text x="64" y="414" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#d7ff00">▸ Dispositivos móveis</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
-        <g><rect x="300" y="392" width="92" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="346" y="414">Flutter</text></g>
-        <g><rect x="404" y="392" width="68" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="438" y="414">Dart</text></g>
-        <g><rect x="484" y="392" width="92" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="530" y="414">Android</text></g>
-        <g><rect x="588" y="392" width="68" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="622" y="414">iOS</text></g>
-        <g><rect x="668" y="392" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="726" y="414">Play Store</text></g>
-        <g><rect x="796" y="392" width="116" height="34" rx="6" fill="#0b0d14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="854" y="414">App Store</text></g>
+        <g><rect x="300" y="392" width="92" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="346" y="414">Flutter</text></g>
+        <g><rect x="404" y="392" width="68" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="438" y="414">Dart</text></g>
+        <g><rect x="484" y="392" width="116" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="542" y="414">TypeScript</text></g>
+        <g><rect x="612" y="392" width="92" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="658" y="414">Android</text></g>
+        <g><rect x="716" y="392" width="68" height="34" rx="6" fill="#0d0e14" stroke="#d7ff00" stroke-opacity="0.55"/><text x="750" y="414">iOS</text></g>
       </g>
     </g>
 
     <!-- QUALITY cyan -->
     <g class="stack-row r8">
-      <text x="64" y="464" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#00f0ff">▸ Qualidade</text>
+      <text x="64" y="464" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#96d4ff">▸ Qualidade</text>
       <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#e8ecf4" text-anchor="middle">
-        <g><rect x="300" y="442" width="76" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="338" y="464">xUnit</text></g>
-        <g><rect x="388" y="442" width="108" height="34" rx="6" fill="#0b0d14" stroke="#00f0ff" stroke-opacity="0.55"/><text x="442" y="464">SonarQube</text></g>
-      </g>
-    </g>
-
-    <!-- CONCEPTS muted dashed -->
-    <g class="stack-row r9">
-      <text x="64" y="514" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#8a90b0">▸ Conceitos</text>
-      <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#a8b3cf" text-anchor="middle">
-        <g><rect x="300" y="492" width="180" height="34" rx="6" fill="none" stroke="#8a90b0" stroke-opacity="0.7" stroke-dasharray="5 4"/><text x="390" y="514">Sistemas Distribuídos</text></g>
-        <g><rect x="492" y="492" width="220" height="34" rx="6" fill="none" stroke="#8a90b0" stroke-opacity="0.7" stroke-dasharray="5 4"/><text x="602" y="514">Arquitetura sem servidor</text></g>
-        <g><rect x="724" y="492" width="116" height="34" rx="6" fill="none" stroke="#8a90b0" stroke-opacity="0.7" stroke-dasharray="5 4"/><text x="782" y="514">Código Limpo</text></g>
-        <g><rect x="852" y="492" width="212" height="34" rx="6" fill="none" stroke="#8a90b0" stroke-opacity="0.7" stroke-dasharray="5 4"/><text x="958" y="514">Infraestrutura como Código</text></g>
+        <g><rect x="300" y="442" width="76" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="338" y="464">xUnit</text></g>
+        <g><rect x="388" y="442" width="108" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="442" y="464">SonarQube</text></g>
+        <g><rect x="508" y="442" width="132" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="574" y="464">Código Limpo</text></g>
+        <g><rect x="652" y="442" width="236" height="34" rx="6" fill="#0d0e14" stroke="#96d4ff" stroke-opacity="0.55"/><text x="770" y="464">Infraestrutura como Código</text></g>
       </g>
     </g>
 
   </g>
 
-  <rect x="1" y="1" width="1198" height="578" rx="16" stroke="#1a2035" stroke-width="2"/>
-  <path d="M1 60 V17 Q1 1 17 1 H70" stroke="#00f0ff" stroke-width="2.5" fill="none"/>
+  <rect x="1" y="1" width="1198" height="508" rx="16" stroke="#1a2035" stroke-width="2"/>
+  <path d="M1 60 V17 Q1 1 17 1 H70" stroke="#96d4ff" stroke-width="2.5" fill="none"/>
   <path d="M1130 1 H1183 Q1199 1 1199 17 V60" stroke="#ff2d95" stroke-width="2.5" fill="none"/>
 </svg>

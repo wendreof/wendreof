@@ -44,7 +44,7 @@ jobs:
           SHOW_AI_CODE_TIME: "true"
           SHOW_TOTAL_CODE_TIME: "true"
           BADGE_STYLE: "flat-square"
-          BAR_COLOR: "#00f0ff"
+          BAR_COLOR: "#96d4ff"
           TEXT_PRIMARY_COLOR: "#e8ecf4"
           TEXT_SECONDARY_COLOR: "#8a90b0"
 
@@ -57,7 +57,7 @@ jobs:
           # so sync to origin/master before committing the badge theming.
           git fetch origin master
           git reset --hard FETCH_HEAD
-          sed -i 's/-blue?style=/-0B0D14?labelColor=FF2D95\&style=/g' README.md
+          sed -i 's/-blue?style=/-0D0E14?labelColor=96D4FF\&style=/g' README.md
           node scripts/update-activity-stats.mjs
           if git diff --quiet -- README.md activity-stats.json; then echo "Activity stats are current"; exit 0; fi
           git config user.name "github-actions[bot]"

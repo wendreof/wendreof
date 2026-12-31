@@ -16,7 +16,7 @@ GitHub profile repo: `README.md` renders at github.com/wendreof. Everything trac
 ## README rendering (GitHub sanitizer)
 
 - `<style>`/`<script>` are stripped. Panels live in code blocks, tables, or SVG images under `images/`. Verified live 2026-12-27: GitHub also strips inline `style` attributes entirely (heading `//` accents and stack category colors render uncolored) — put color in badge/SVG parameters instead, never in `style=`.
-- Palette: bg `#0B0D14`, panel `#1A2035`, cyan `#00F0FF`, magenta `#FF2D95`, acid `#D7FF00`, text `#E8ECF4`, muted `#8A90B0`.
+- Palette: bg `#0D0E14`, panel `#1A2035`, ice `#96D4FF`, magenta `#FF2D95`, acid `#D7FF00`, text `#E8ECF4`, muted `#8A90B0`.
 - Badge URL encoding: `C#` → `C%23`, `+` → `%2B`, spaces → `%20`. Services that are globally down stay out: `github-profile-trophy.vercel.app`, `github-readme-activity-graph.vercel.app` (402).
 - GitHub's markdown-preview API rejects POSTs (WAF 403) — verify rendering by serving the repo over HTTP and screenshotting; `file://` is blocked in Playwright.
 
