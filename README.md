@@ -17,13 +17,13 @@
 
 </div>
 
-# Wendreo Fernandes
+# <img src="images/heading-accent.svg" alt="" width="32" height="17" /> Wendreo Fernandes
 
 Software Engineer · Greater Campinas, Brazil · Turning AI Into Reliable UX
 
 **Featured technologies:** `.NET` · `C#` · `AWS` · `Amazon Bedrock` · `TypeScript` · `Flutter` · `PostgreSQL` · `Databricks`
 
-## Identity
+## <img src="images/heading-accent.svg" alt="" width="32" height="17" /> Identity
 
 Software engineer with **9+ years** building products in **.NET, C# and AWS**. At **Webmotors** I work on Cockpit, University and Subscription — backend services used by thousands of users, the Cockpit Wallet, and a migration of legacy systems to **.NET 10**. Before that, at **Credisan (Cooperativa Ailos)**, I shipped a Flutter finance app to Google Play and the App Store and integrated **Pix, Open Finance and DDA**.
 
@@ -38,7 +38,7 @@ Software Engineer @ Webmotors
 |:--:|:--:|:--:|:--:|
 | 9+ | +43 | 4 | 4 |
 
-## Experience
+## <img src="images/heading-accent.svg" alt="" width="32" height="17" /> Experience
 
 ### Software Engineer · Webmotors
 
@@ -77,7 +77,7 @@ Dec 2016 — Feb 2019 · São João da Boa Vista, SP
 
 `PHP` · `MySQL` · `Git`
 
-## Career Path
+## <img src="images/heading-accent.svg" alt="" width="32" height="17" /> Career Path
 
 <img src="images/career-timeline.svg" alt="Career timeline from 2016 to today. Study: Undergraduate in Systems Analysis and Development at UNIFEOB (2016-2018), post-grad in Mobile Applications Development at IFSP (2018-2019), post-grad in Cloud Computing at Centro Universitário Senac SP (2022-2023), post-grad in Database Administration at FAMEF (2025). Work: Perfect Flight, IT Intern then Junior Systems Analyst (2016-2019); WM Digital Techs, Junior Mobile Developer (2019-2021), overlapping Credisan/Ailos (2019-2023); then Webmotors (2023-present) — Cockpit Wallet, .NET 10 migration, Amazon Bedrock and AgentCore." width="100%" />
 
@@ -88,7 +88,7 @@ Dec 2016 — Feb 2019 · São João da Boa Vista, SP
 5. **2023 — now · Software Engineer · Webmotors** — Cockpit Wallet, .NET 10 migration, Amazon Bedrock and AgentCore.
 6. **2025 · Post-grad · FAMEF** — Database Administration.
 
-## Stack
+## <img src="images/heading-accent.svg" alt="" width="32" height="17" /> Stack
 
 <img src="images/stack.svg" alt="Stack panel. Core: .NET, C#. Backend: ASP.NET Core, Worker Service, REST APIs, Microservices. Cloud: AWS, Amazon ECS, CloudFormation, Lambda, S3, SQS, SNS, CloudFront. AI tools: Amazon Bedrock, AgentCore, Claude Code, Cursor AI. Data: PostgreSQL, Databricks, SQL Server, MySQL, DynamoDB, MongoDB, Firebird. DevOps and CI: Docker, Jenkins, GitHub Actions, GitLab CI, Git, GitHub, Jira. Observability: Datadog, Grafana. Mobile: Flutter, Dart, TypeScript, Android, iOS. Quality: xUnit, SonarQube, Clean Code, Infrastructure as Code." width="100%" />
 
@@ -102,7 +102,7 @@ Dec 2016 — Feb 2019 · São João da Boa Vista, SP
 - **Mobile:** Flutter · Dart · TypeScript · Android · iOS
 - **Quality:** xUnit · SonarQube · Clean Code · Infrastructure as Code
 
-## Some projects
+## <img src="images/heading-accent.svg" alt="" width="32" height="17" /> Some projects
 
 ### Feira Boa · Live
 
@@ -128,14 +128,14 @@ In development. Personal finance project in TypeScript, in active development.
 
 `TypeScript` · [Source](https://github.com/wendreof/WealthTrack)
 
-## Education
+## <img src="images/heading-accent.svg" alt="" width="32" height="17" /> Education
 
 - **Post-grad · Database Administration** — 2025 · FAMEF · [View diploma](images/certificates/famef-database-redacted.jpeg)
 - **Post-grad · Cloud Computing** — 2022–2023 · Centro Universitário Senac SP · [View diploma](images/certificates/senac-cloud-redacted.jpeg)
 - **Post-grad · Mobile Applications Development** — 2018–2019 · IFSP · [View diploma](images/certificates/ifsp-mobile-redacted.jpeg)
 - **Undergraduate · Systems Analysis and Development** — 2016–2018 · UNIFEOB · [View diploma](images/certificates/unifeob-systems-redacted.jpeg)
 
-## Activity
+## <img src="images/heading-accent.svg" alt="" width="32" height="17" /> Activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=wendreof&hide_border=true&background=0D0E14&border=1A2035&ring=96D4FF&fire=FF2D95&currStreakNum=E8ECF4&sideNums=E8ECF4&currStreakLabel=96D4FF&sideLabels=8A90B0&dates=8A90B0" alt="GitHub streak for Wendreo Fernandes" />
@@ -168,7 +168,7 @@ Snapshot on 2026-12-30: 70 public repositories · 63 followers.
 </picture>
 </div>
 
-## Credentials & Awards
+## <img src="images/heading-accent.svg" alt="" width="32" height="17" /> Credentials & Awards
 
 <img src="images/awards/legacy-award.jpeg" alt="Webmotors Legacy Award trophy for the Innovation category." width="220" />
 
@@ -192,6 +192,6 @@ Talk with me about backend systems and applied AI.
 
 <img src="https://komarev.com/ghpvc/?username=wendreof&color=96d4ff" alt="Profile views" />
 
-SYSTEM ONLINE · Wendreo Fernandes · Greater Campinas, Brazil · [linkedin.com/in/wendreof](https://www.linkedin.com/in/wendreof/)
+🟢 SYSTEM ONLINE · Wendreo Fernandes · Greater Campinas, Brazil · [linkedin.com/in/wendreof](https://www.linkedin.com/in/wendreof/)
 
 </div>
